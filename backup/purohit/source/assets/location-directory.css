@@ -1,0 +1,8 @@
+/* Match the existing footer without a new section or layout shift. */
+.location-directory details{min-width:0}
+.location-directory summary{cursor:pointer;font-size:.93rem;color:inherit;overflow-wrap:anywhere}
+.location-directory summary:hover,.location-directory summary:focus-visible{color:var(--accent)}
+.location-list{list-style:none;padding:10px 0 0 10px;max-height:290px;overflow:auto;overscroll-behavior:contain;border-left:1px solid rgba(255,255,255,.18);scrollbar-width:thin}
+.location-list li{margin-bottom:7px!important}
+.location-list a{font-size:.88rem;line-height:1.4;overflow-wrap:anywhere}
+.location-list a[aria-current="page"]{color:var(--accent);font-weight:600}

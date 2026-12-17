@@ -1,0 +1,10 @@
+/* V5.3: contact-page FAQs use existing site tokens and native details. */
+.schema-contact-faq .faq-contact-list{display:grid;gap:12px;max-width:900px;margin:0 auto}
+.schema-contact-faq details{background:var(--surface);border:1px solid var(--border);border-radius:12px}
+.schema-contact-faq summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;cursor:pointer;font-weight:600;color:var(--heading);list-style:none}
+.schema-contact-faq summary::-webkit-details-marker{display:none}
+.schema-contact-faq summary::after{content:'+';color:var(--hl);font-size:1.3rem;flex:none}
+.schema-contact-faq details[open] summary::after{content:'−'}
+.schema-contact-faq details[open]{border-color:var(--hl)}
+.schema-contact-faq details p{margin:0;padding:0 20px 18px;color:var(--muted)}
+.schema-contact-faq summary:focus-visible{outline:2px solid var(--hl);outline-offset:3px;border-radius:10px}

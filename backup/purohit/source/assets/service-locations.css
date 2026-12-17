@@ -1,0 +1,91 @@
+/* V5.2: Static service-area directory. Scoped to this section only. */
+.service-areas-section {
+  box-sizing:border-box;
+  width:100%;
+  padding:clamp(40px,5vw,72px) 0;
+  background:var(--surface-2,#fcf7f2);
+  color:var(--text,#111);
+  border-top:1px solid var(--border,#efe3d7);
+  border-bottom:1px solid var(--border,#efe3d7);
+}
+.service-areas-section *, .service-areas-section *::before, .service-areas-section *::after {box-sizing:border-box}
+.service-areas-inner {
+  width:100%;max-width:1280px;margin:0 auto;padding:0 20px;
+}
+.service-areas-heading {
+  margin:0 0 clamp(22px,3vw,36px);
+  text-align:center;
+  color:var(--heading,#7d0f17);
+  font-family:var(--font-head,inherit);
+  font-size:clamp(1.55rem,3vw,2.3rem);
+  line-height:1.3;
+}
+.service-areas-grid {
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:12px;
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.service-areas-grid li {min-width:0;display:flex;margin:0;padding:0;list-style:none}
+.service-areas-grid .service-area-card {
+  display:flex;
+  width:100%;
+  min-height:58px;
+  align-items:center;
+  gap:10px;
+  text-align:start;
+  padding:13px 14px;
+  margin:0;
+  border:1px solid var(--border,#efe3d7);
+  border-radius:12px;
+  background:var(--surface,#fff);
+  color:var(--text,#111);
+  text-decoration:none;
+  font-family:inherit;
+  font-size:.93rem;
+  font-weight:500;
+  line-height:1.45;
+  box-shadow:0 3px 14px rgba(125,15,23,.04);
+  transition:background .2s,color .2s,border-color .2s,box-shadow .2s,transform .2s;
+}
+/* Small CSS-only map marker; no icon or script dependency. */
+.service-area-pin {
+  position:relative;display:block;flex:0 0 12px;width:12px;height:12px;
+  color:var(--hl,#7d0f17);border:solid 2px currentColor;border-radius:50% 50% 50% 0;
+  transform:rotate(-45deg);margin:0 0 3px 1px;
+}
+.service-area-pin::after {
+  content:"";position:absolute;inset:2px;border-radius:50%;background:currentColor;
+}
+.service-area-name {flex:1;min-width:0;overflow-wrap:anywhere}
+.service-area-arrow {
+  display:block;flex:0 0 7px;width:7px;height:7px;
+  border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;
+  transform:rotate(45deg);opacity:.62;color:var(--hl,#7d0f17);
+}
+.service-areas-grid .service-area-card:hover,
+.service-areas-grid .service-area-card:focus-visible,
+.service-areas-grid .service-area-card[aria-current="page"] {
+  border-color:var(--hl,#7d0f17);
+  background:var(--hl-soft,rgba(125,15,23,.08));
+  color:var(--hl,#7d0f17);
+  box-shadow:var(--shadow,0 7px 16px rgba(125,15,23,.08));
+}
+.service-areas-grid .service-area-card:hover {transform:translateY(-2px)}
+.service-areas-grid .service-area-card:focus-visible {
+  outline:2px solid var(--hl,#7d0f17);outline-offset:3px;
+}
+@media(max-width:1199px) {.service-areas-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:767px) {.service-areas-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
+@media(max-width:575px) {
+  .service-areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .service-areas-inner{padding:0 16px}
+  .service-areas-grid .service-area-card{min-height:58px;padding:11px 10px;gap:7px;font-size:.87rem}
+  .service-area-arrow{flex-basis:5px;width:5px;height:5px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .service-areas-grid .service-area-card {transition:none}
+  .service-areas-grid .service-area-card:hover{transform:none}
+}

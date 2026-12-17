@@ -1,0 +1,69 @@
+/* V5 additions only; existing site and service styles remain intact. */
+.nav-locations{position:relative}
+.nav-locations summary{cursor:pointer;display:flex;align-items:center;gap:5px;white-space:nowrap;font-size:.98rem;font-weight:500;padding:10px 14px;color:inherit;list-style:none;border-radius:30px}
+.nav-locations summary::-webkit-details-marker{display:none}
+.nav-locations summary:hover,.nav-locations[open] summary,.nav-locations.current summary{color:var(--hl)}
+.nav .location-nav-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;position:absolute;top:100%;right:0;width:min(510px,85vw);max-height:min(65vh,420px);overflow:auto;overscroll-behavior:contain;padding:12px;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow-lg);z-index:60}
+.nav .location-nav-list a{display:block;overflow-wrap:anywhere;border-radius:9px;padding:8px 10px;font-size:.9rem}
+.nav .location-nav-list a::after{display:none}
+.location-nav-list a[aria-current=page]{color:var(--hl);background:var(--hl-soft);font-weight:600}
+.mobile-nav .nav-locations summary{padding:14px 16px;font-size:1.05rem;gap:14px}
+.mobile-nav .nav-locations summary i:first-child{color:var(--accent);width:20px}
+.mobile-nav .nav-locations summary i:last-child{margin-left:auto}
+.mobile-nav .location-nav-list{max-height:300px;overflow:auto;overscroll-behavior:contain;border-left:1px solid var(--border);margin:0 0 8px 20px;padding-left:7px}
+.mobile-nav .location-nav-list a{font-size:.92rem;padding:8px 12px}
+.nav-locations summary:focus-visible,.location-directory summary:focus-visible{outline:2px solid var(--hl);outline-offset:2px}
+.location-crumb{padding:12px 0;font-size:.87rem;background:var(--surface-2);color:var(--muted)}
+.location-crumb .container{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.location-crumb a{color:var(--hl)}
+.location-crumb i{font-size:.7rem}
+.location-guidance{margin-top:16px}
+.location-guidance h3{color:var(--heading);font-size:1.1rem;margin-bottom:8px}
+.contact-page-heading{padding:36px 0 15px;text-align:center;background:var(--surface-2)}
+.contact-page-heading h1{font-size:clamp(1.8rem,4vw,3rem);color:var(--heading);margin:0 0 12px}
+.contact-page-heading p{max-width:720px;margin:0 auto 14px}
+.contact-page-map{width:100%;height:280px;border:0;border-radius:16px;margin-top:16px}
+@media (min-width:1025px) and (max-width:1450px){.nav>ul{gap:0}.nav>ul>li>a,.nav-locations summary{padding:10px 7px;font-size:.9rem}.header-book{padding:10px 14px}}
+@media (min-width:1025px) and (max-width:1180px){.header .logo-text strong{font-size:1rem}.header .logo-text small{font-size:.69rem}.header .logo-mark{width:42px;height:42px}.header .header-book{padding:9px 11px}}
+/* The added seventh nav item needs the existing compact mobile menu at narrow laptop widths. */
+@media (min-width:1025px) and (max-width:1180px){.header .nav,.header .header-book{display:none}.header .menu-toggle{display:grid}}
+
+/* V5.1 — unified navigation alignment, applied to all page types and languages.
+   Inline links and the native details summary previously used different box
+   formatting, which placed the Service Areas text on a lower baseline. */
+.header .nav { flex:0 0 auto; }
+.header .nav > ul { display:flex; align-items:center; gap:0; flex-wrap:nowrap; }
+.header .nav > ul > li { display:flex; align-items:center; flex:0 0 auto; }
+.header .nav > ul > li > a,
+.header .nav > ul > li > .nav-locations > summary {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  vertical-align:middle;
+  height:44px;
+  min-height:44px;
+  line-height:1.25;
+  padding:0 7px;
+  font-size:.9rem;
+  font-weight:500;
+  white-space:nowrap;
+}
+.header .nav > ul > li > .nav-locations > summary { position:relative; gap:6px; }
+.header .nav > ul > li > .nav-locations > summary i { font-size:.75em; line-height:1; }
+.header .nav > ul > li > a::after { bottom:5px; }
+.header .nav .location-nav-list { top:calc(100% + 4px); }
+.nav-locations:not([open]) > .location-nav-list { display:none; }
+.header .header-actions { flex:0 0 auto; align-items:center; }
+@media (min-width:1181px) {
+  .header .container { gap:clamp(10px,1.1vw,16px); }
+  .header .header-book { padding:10px 14px; }
+}
+/* Fit-based fallback: never force desktop links into a space too narrow after
+   font loading, browser zoom, or locale changes. Uses the existing mobile menu. */
+.header.nav-compact .nav,
+.header.nav-compact .header-book { display:none; }
+.header.nav-compact .menu-toggle { display:grid; }
+.header.nav-compact .logo { flex:1 1 auto; min-width:0; }
+.header.nav-compact .logo-text { min-width:0; }
+.header.nav-compact .logo-text strong,
+.header.nav-compact .logo-text small { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }

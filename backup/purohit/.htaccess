@@ -1,0 +1,24 @@
+# Apache/cPanel configuration: native directory URLs for all pages.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Consolidate explicitly requested index.html URLs into their directory URLs.
+# THE_REQUEST prevents redirect loops on DirectoryIndex internal resolution.
+RewriteCond %{THE_REQUEST} \s/+((?:en/|hi/)?(?:(?:services|locations)/[a-z0-9-]+/|contact/)?)index\.html(?:[?\s]) [NC]
+RewriteRule ^((?:en/|hi/)?(?:(?:services|locations)/[a-z0-9-]+/|contact/)?)index\.html$ /$1 [R=301,L,NE]
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json application/xml image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType application/javascript "access plus 7 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType image/x-icon "access plus 30 days"
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

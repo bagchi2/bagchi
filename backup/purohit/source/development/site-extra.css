@@ -1,0 +1,66 @@
+/* Progressive enhancement and accessibility fixes; original CSS stays above. */
+html:not(.js) #preloader{display:none}
+#preloader{pointer-events:none;animation:loaderRelease .3s ease 1s forwards}
+@keyframes loaderRelease{to{opacity:0;visibility:hidden}}
+#preloader.hide{animation:none;opacity:0;visibility:hidden}
+.hero-swiper:not(.swiper-initialized) .hero-slide:not(:first-child){display:none}
+.hero-swiper:not(.swiper-initialized) .hero-slide:first-child{height:100%}
+.hero-swiper:not(.swiper-initialized) .hero-content>*{opacity:1;transform:none;filter:none}
+html:not(.js) [data-aos],html:not(.aos-ready) [data-aos]{opacity:1!important;transform:none!important}
+html:not(.js) .faq-a{max-height:none}
+html:not(.js) .faq-q .q-ic{display:none}
+html:not(.js) #enquiryForm,html:not(.js) #loadMore,html:not(.js) .filter-tools,html:not(.js) [data-js-only]{display:none}
+html:not(.js) .lang-switch:focus-within .lang-menu{opacity:1;visibility:visible;transform:none}
+html:not(.js) .lang-switch:hover .lang-menu{opacity:1;visibility:visible;transform:none}
+.services-swiper:not(.swiper-initialized) .swiper-wrapper{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 64px)/5);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory}
+.services-swiper:not(.swiper-initialized) .swiper-slide{width:auto;height:100%;scroll-snap-align:start}
+@media(max-width:1200px){.services-swiper:not(.swiper-initialized) .swiper-wrapper{grid-auto-columns:calc((100% - 32px)/3)}}
+@media(max-width:768px){.services-swiper:not(.swiper-initialized) .swiper-wrapper{grid-auto-columns:calc((100% - 16px)/2)}}
+@media(max-width:480px){.services-swiper:not(.swiper-initialized) .swiper-wrapper{grid-auto-columns:78%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.hero-content>*{opacity:1!important;transform:none!important;filter:none!important}#preloader{display:none!important}[data-aos]{opacity:1!important;transform:none!important}.g-item{opacity:1!important;transform:none!important}}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip-link{position:fixed;left:16px;top:8px;z-index:10000;background:var(--surface);padding:10px 16px;transform:translateY(-160%);border:2px solid var(--hl);border-radius:10px}
+.skip-link:focus{transform:none}
+.lang-menu a{display:flex;align-items:center;justify-content:space-between;width:100%;padding:10px 14px;border-radius:10px;font-size:.95rem;text-align:left}
+.lang-menu a:hover,.lang-menu a.active{background:var(--hl-soft);color:var(--hl)}
+.lang-menu a.active:after{content:'✓';font-weight:bold}
+#heroPause,#svcPause{flex:none}
+@media(max-width:768px){.hero-nav{display:flex}.hero-nav button{width:35px;height:35px;font-size:.9rem}.hero-controls .container{gap:8px;justify-content:center}.hero-pagination .swiper-pagination-bullet{width:23px}.hero-pagination{gap:5px}}
+.g-item:focus-visible::before,.g-item:focus-visible .g-cap{opacity:1;transform:none}
+.g-item button{position:absolute;inset:0;width:100%;height:100%;z-index:3;cursor:zoom-in}
+@media(hover:none){.g-item::before,.g-item .g-cap{opacity:1;transform:none}}
+.photo-disclosure{display:block;max-width:800px;margin:14px auto 0;text-align:center;font-size:.9rem;color:var(--muted)}
+.about-media .photo-disclosure{position:absolute;bottom:-16px;left:0;right:0;text-align:left;font-size:.77rem}
+.extra-section{padding:70px 0;background:var(--bg)}
+.extra-section.alt{background:var(--surface-2)}
+.extra-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.extra-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.extra-card h3{margin-bottom:12px}
+.extra-card p,.extra-note{color:var(--muted);font-size:.96rem}
+.extra-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:14px}
+.extra-buttons .btn{font-size:.9rem;padding:10px 17px;white-space:normal}
+.filter-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 25px}
+.extra-input{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:30px;padding:12px 18px;min-width:0;max-width:100%;font:inherit}
+#guideSearch,#faqSearch{width:100%;max-width:500px}
+.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.guide-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;scroll-margin-top:100px}
+.guide-card summary{padding:16px 20px;font-weight:600;cursor:pointer;color:var(--heading)}
+.guide-card[open]{border-color:var(--hl);box-shadow:var(--shadow)}
+.guide-content{padding:0 20px 20px}.guide-content p{margin:8px 0}.guide-content ul{padding-left:20px;color:var(--muted)}
+.festival-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px;align-items:stretch}.countdown-card{background:linear-gradient(135deg,#560a10,#7D0F17);color:#fff;border-radius:22px;padding:30px;display:flex;flex-direction:column;justify-content:center}.countdown-card h3{color:#fff;font-size:1.9rem;margin:12px 0}.countdown-digits{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}.countdown-digits>div{padding:12px 5px;background:#fff2;border-radius:12px;text-align:center}.countdown-digits strong{font-size:1.5rem;display:block;color:#ffd2b3}.countdown-digits small{font-size:.85rem}.festival-list{border:1px solid var(--border);border-radius:20px;background:var(--surface);overflow:hidden}.festival-list div{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:10px 16px;border-bottom:1px solid var(--border)}.festival-list div:last-child{border-bottom:0}.festival-list time{color:var(--hl);font-weight:600;flex:none}.festival-list a{color:var(--hl);font-weight:600}
+.form-consent{display:flex;gap:9px;margin-top:14px;align-items:flex-start;font-size:.91rem;color:var(--muted)}.form-consent input{accent-color:var(--hl);margin-top:6px;flex:none}
+#calendarSave{margin-top:14px;white-space:normal;font-size:.88rem}
+#consentError{color:var(--hl);font-size:.9rem}
+#liveStatus{position:fixed;bottom:100px;left:50%;transform:translate(-50%,30px);background:var(--surface);color:var(--text);box-shadow:var(--shadow-lg);border:1px solid var(--border);border-radius:14px;padding:12px 20px;opacity:0;visibility:hidden;z-index:300;max-width:90vw;transition:.2s}
+#liveStatus.visible{transform:translate(-50%,0);opacity:1;visibility:visible}
+.privacy-block details{border:1px solid var(--border);border-radius:15px;padding:20px}.privacy-block summary{font-weight:600;cursor:pointer;color:var(--heading)}
+.privacy-block p{margin-top:12px;color:var(--muted)}
+#qrImage{width:115px;height:115px;background:#fff;padding:6px;border-radius:8px;margin-top:12px}
+.mobile-booking{display:none}
+@media(max-width:767px){.extra-grid,.guide-grid,.festival-layout{grid-template-columns:1fr}.extra-section{padding:48px 0}.countdown-card{padding:20px}.extra-card{padding:20px}.mobile-booking{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--border);padding:8px 11px calc(8px + env(safe-area-inset-bottom));gap:8px;z-index:95;box-shadow:var(--shadow)}.mobile-booking a{flex:1;min-width:0;padding:10px 9px;font-size:.9rem}.float-wa,.to-top{bottom:75px}.float-call{bottom:135px}body{padding-bottom:65px}.about-media .photo-disclosure{bottom:-23px}}
+@media(max-width:360px){.hero-pagination .swiper-pagination-bullet{width:14px}.hero-nav button{width:30px;height:30px}.hero-nav{gap:4px}.festival-list div{font-size:.9rem}.countdown-digits strong{font-size:1.25rem}}
+@media print{body.print-guide *{visibility:hidden!important}body.print-guide .print-target,body.print-guide .print-target *{visibility:visible!important}body.print-guide .print-target{position:absolute;left:0;top:0;width:100%;border:none;box-shadow:none;padding:20px;background:white;color:black}body.print-guide .extra-buttons,body.print-guide .extra-buttons *{display:none!important}}
+/* Dark mode keeps the existing orange theme while improving button contrast. */
+[data-theme="dark"] .btn-primary,[data-theme="dark"] .icon-btn:hover,[data-theme="dark"] .ci-ic:not(.wa),[data-theme="dark"] .faq-item.open .q-ic{color:#201010}
+.btn-accent,.hero-nav button:hover{color:#2b100b}
