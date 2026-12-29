@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Pages carry a preview noindex tag. Remove it and set your production domain after customizing.
