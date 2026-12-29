@@ -1,0 +1,26 @@
+STATION RECORDS
+bharatlas, Indian Railways / CRIS, PM GatiShakti, Wikidata.
+https://bharatlas.com/releases/ir_stations — release 2026.12 (21 Dec 2026)
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Bagchi transforms original source point records into a compact JSON station-code dictionary.
+Selected source fields, matching confidence and documented aliases retained; no invented coordinate.
+The manifest describes original CRIS sources and their collection limitations.
+
+COMMUNITY SCHEDULE FACTS
+P. Radha Krishna / Neo2308 — https://github.com/Neo2308/indianrailways-gtfs
+Published GTFS snapshot 2026-08-30, declared end 2026-09-30.
+Commit b340b7048e99c18330ad333e8210d61161ac7a43.
+No explicit feed licence located. Commercial reuse permission not confirmed.
+Source archive is NOT redistributed. Transformed public factual schedule fields are not live data.
+Confirm authorization before commercial publication.
+
+SUPPLEMENTARY CLASS FACTS
+Indian Railways, Railway Board, Trains at a Glance 2026:
+https://rb.indianrailways.gov.in/show-directorate/preview/228
+Source publication policy: https://rb.indianrailways.gov.in/policies/copyright-policy
+Selected class facts only; individual source link accompanies each official record.
+Bhavya Rajdev, Indian Railways Schedule-Prices-Availability Data, October 2023:
+https://www.kaggle.com/datasets/bhavyarajdev/indian-railways-schedule-prices-availability-data
+Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Adapted to a set of historically observed travel class codes, matched by train number and endpoint pair.
+No source price, PNR, ticket availability, or personal information used.

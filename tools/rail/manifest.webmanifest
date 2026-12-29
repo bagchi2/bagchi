@@ -1,0 +1,22 @@
+{
+  "name": "Bagchi - Railway Tools",
+  "short_name": "Bagchi",
+  "start_url": "/tools/rail/",
+  "scope": "/tools/rail/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#213d77",
+  "icons": [
+    {
+      "src": "/tools/rail/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/tools/rail/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "/tools/rail/"
+}

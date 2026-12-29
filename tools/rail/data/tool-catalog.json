@@ -1,0 +1,1773 @@
+[
+  {
+    "category": "booking",
+    "slug": "train-ticket-booking-date-calculator",
+    "title": "Train Ticket Booking Date Calculator",
+    "fields": [
+      "origin",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "reservation-opening-time",
+    "title": "Reservation Opening Time",
+    "fields": [
+      "origin",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "booking-countdown",
+    "title": "Booking Countdown",
+    "fields": [
+      "origin",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "booking-window-checker",
+    "title": "Booking Window Checker",
+    "fields": [
+      "origin",
+      "arp",
+      "check"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "advance-reservation-period-calculator",
+    "title": "Advance Reservation Period Calculator",
+    "fields": [
+      "book",
+      "origin"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "maximum-booking-date",
+    "title": "Latest Journey Date in Booking Window",
+    "fields": [
+      "book",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "boarding-day-origin-date",
+    "title": "Origin Date from Boarding Day",
+    "fields": [
+      "boarding",
+      "day"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "round-trip-booking-dates",
+    "title": "Round Trip Booking Dates",
+    "fields": [
+      "origin",
+      "return",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "booking-day-of-week",
+    "title": "Booking Day of Week",
+    "fields": [
+      "origin",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "booking-preparation-reminder",
+    "title": "Booking Preparation Reminder",
+    "fields": [
+      "origin",
+      "arp",
+      "buffer"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "booking-age-of-ticket",
+    "title": "Ticket Age Calculator",
+    "fields": [
+      "book",
+      "check"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "booking",
+    "slug": "train-wise-booking-date",
+    "title": "Train-wise Booking Date",
+    "fields": [
+      "train",
+      "station",
+      "boarding",
+      "arp"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-booking-date-calculator",
+    "title": "Tatkal Booking Date Calculator",
+    "fields": [
+      "origin"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-booking-time-calculator",
+    "title": "Tatkal Booking Time Calculator",
+    "fields": [
+      "origin",
+      "ac"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "ac-tatkal-time",
+    "title": "AC Tatkal Opening Time",
+    "fields": [
+      "origin"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "non-ac-tatkal-time",
+    "title": "Non-AC Tatkal Opening Time",
+    "fields": [
+      "origin"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-countdown",
+    "title": "Tatkal Booking Countdown",
+    "fields": [
+      "origin",
+      "ac"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-boarding-date",
+    "title": "Tatkal Date from Boarding Day",
+    "fields": [
+      "boarding",
+      "day",
+      "ac"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-round-trip",
+    "title": "Round Trip Tatkal Dates",
+    "fields": [
+      "origin",
+      "return"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-fee-calculator",
+    "title": "Tatkal Surcharge Calculator",
+    "fields": [
+      "base",
+      "tclass"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-total-fare",
+    "title": "Tatkal Fare Estimate",
+    "fields": [
+      "base",
+      "tclass",
+      "extras",
+      "pax"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "tatkal",
+    "slug": "premium-tatkal-budget",
+    "title": "Premium Tatkal Budget Calculator",
+    "fields": [
+      "quote",
+      "pax",
+      "extras"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "tatkal",
+    "slug": "train-wise-tatkal-date",
+    "title": "Train-wise Tatkal Date",
+    "fields": [
+      "train",
+      "station",
+      "boarding",
+      "ac"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "chart",
+    "slug": "chart-preparation-time-calculator",
+    "title": "Chart Preparation Time Calculator",
+    "fields": [
+      "departure",
+      "clock",
+      "lead"
+    ],
+    "source": "chart"
+  },
+  {
+    "category": "chart",
+    "slug": "final-chart-time-calculator",
+    "title": "Final Chart Time Planner",
+    "fields": [
+      "departure",
+      "clock",
+      "buffer"
+    ],
+    "source": "chart"
+  },
+  {
+    "category": "chart",
+    "slug": "chart-countdown",
+    "title": "Chart Countdown",
+    "fields": [
+      "departure",
+      "clock",
+      "lead"
+    ],
+    "source": "chart"
+  },
+  {
+    "category": "chart",
+    "slug": "chart-to-departure-gap",
+    "title": "Chart to Departure Gap",
+    "fields": [
+      "start",
+      "end"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "chart",
+    "slug": "train-origin-chart-planner",
+    "title": "Train Origin Chart Planner",
+    "fields": [
+      "train",
+      "origin",
+      "lead"
+    ],
+    "source": "datachart"
+  },
+  {
+    "category": "chart",
+    "slug": "boarding-station-chart-planner",
+    "title": "Boarding Station Chart Planner",
+    "fields": [
+      "train",
+      "station",
+      "boarding",
+      "lead"
+    ],
+    "source": "datachart"
+  },
+  {
+    "category": "chart",
+    "slug": "train-chart-departure-reference",
+    "title": "Train Chart Departure Reference",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "chart",
+    "slug": "train-origin-date-reference",
+    "title": "Train Origin Date Reference",
+    "fields": [
+      "train",
+      "station",
+      "boarding"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "chart",
+    "slug": "train-charting-stop-reference",
+    "title": "Train Route Stops for Chart Planning",
+    "fields": [
+      "train"
+    ],
+    "source": "datachart"
+  },
+  {
+    "category": "refund",
+    "slug": "railway-refund-calculator",
+    "title": "Railway Refund Calculator",
+    "fields": [
+      "paid",
+      "deduction",
+      "nonrefund"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "ticket-cancellation-charge-calculator",
+    "title": "Ticket Cancellation Charge Calculator",
+    "fields": [
+      "fare",
+      "rate",
+      "minimum",
+      "pax",
+      "tax"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "partial-ticket-cancellation",
+    "title": "Partial Ticket Cancellation Calculator",
+    "fields": [
+      "fare",
+      "cancelled",
+      "deduction"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "cancellation-deadline",
+    "title": "Cancellation Deadline Planner",
+    "fields": [
+      "departure",
+      "clock",
+      "lead"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "cancellation-time-remaining",
+    "title": "Cancellation Time Remaining",
+    "fields": [
+      "departure",
+      "clock",
+      "lead"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "confirmed-tatkal-refund",
+    "title": "Confirmed Tatkal Voluntary Refund",
+    "fields": [
+      "paid"
+    ],
+    "source": "tatkalrefund"
+  },
+  {
+    "category": "refund",
+    "slug": "waitlisted-ticket-refund",
+    "title": "Waitlisted Ticket Refund Estimate",
+    "fields": [
+      "fare",
+      "pax",
+      "deduction"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "rac-ticket-refund",
+    "title": "RAC Ticket Refund Estimate",
+    "fields": [
+      "fare",
+      "pax",
+      "deduction",
+      "nonrefund"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "refund-percentage",
+    "title": "Refund Percentage Calculator",
+    "fields": [
+      "paid",
+      "received"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "refund",
+    "slug": "refund-shortfall",
+    "title": "Refund Shortfall Checker",
+    "fields": [
+      "expected",
+      "received"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "refund",
+    "slug": "failed-booking-reconciliation",
+    "title": "Failed Booking Payment Reconciliation",
+    "fields": [
+      "paid",
+      "received",
+      "nonrefund"
+    ],
+    "source": "refund"
+  },
+  {
+    "category": "refund",
+    "slug": "refund-tracking-date",
+    "title": "Refund Follow-up Date Planner",
+    "fields": [
+      "book",
+      "days"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "refund",
+    "slug": "cancel-or-rebook-cost",
+    "title": "Cancel and Rebook Cost Comparison",
+    "fields": [
+      "paid",
+      "received",
+      "quote"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "seat",
+    "slug": "train-berth-position-finder",
+    "title": "Train Berth Position Finder",
+    "fields": [
+      "layout",
+      "seat"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "lower-berth-finder",
+    "title": "Lower Berth Finder",
+    "fields": [
+      "layout"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "middle-berth-finder",
+    "title": "Middle Berth Finder",
+    "fields": [
+      "layout"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "upper-berth-finder",
+    "title": "Upper Berth Finder",
+    "fields": [
+      "layout"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "side-lower-berth-finder",
+    "title": "Side Lower Berth Finder",
+    "fields": [
+      "layout"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "side-upper-berth-finder",
+    "title": "Side Upper Berth Finder",
+    "fields": [
+      "layout"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "coach-berth-map",
+    "title": "Coach Berth Map",
+    "fields": [
+      "layout"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "coach-capacity-calculator",
+    "title": "Coach Capacity Calculator",
+    "fields": [
+      "layout",
+      "coaches"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "same-bay-checker",
+    "title": "Same Bay Seat Checker",
+    "fields": [
+      "layout",
+      "seat",
+      "seat2"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "berth-neighbour-finder",
+    "title": "Berth Neighbour Finder",
+    "fields": [
+      "layout",
+      "seat"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "group-coach-requirement",
+    "title": "Group Coach Requirement",
+    "fields": [
+      "layout",
+      "pax"
+    ],
+    "source": "coach"
+  },
+  {
+    "category": "seat",
+    "slug": "seat-occupancy-calculator",
+    "title": "Seat Occupancy Calculator",
+    "fields": [
+      "capacity",
+      "occupied"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "seat",
+    "slug": "vacant-seat-count-manual",
+    "title": "Manual Vacant Seat Count",
+    "fields": [
+      "capacity",
+      "occupied"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "seat",
+    "slug": "rac-sharing-planner",
+    "title": "RAC Sharing Planner",
+    "fields": [
+      "pax",
+      "sharing"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "pnr",
+    "slug": "pnr-format-checker",
+    "title": "PNR Format Checker",
+    "fields": [
+      "pnr"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "pnr",
+    "slug": "waiting-list-movement",
+    "title": "Waiting List Movement Calculator",
+    "fields": [
+      "initial",
+      "current"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "pnr",
+    "slug": "rac-movement",
+    "title": "RAC Position Movement",
+    "fields": [
+      "initial",
+      "current"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "pnr",
+    "slug": "waiting-list-progress",
+    "title": "Waiting List Movement Percentage",
+    "fields": [
+      "initial",
+      "current"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "directory",
+    "slug": "station-code-finder",
+    "title": "Railway Station Code Finder",
+    "fields": [
+      "query"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "station-name-finder",
+    "title": "Station Name by Code",
+    "fields": [
+      "station"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-number-finder",
+    "title": "Train Number Finder",
+    "fields": [
+      "query"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-name-finder",
+    "title": "Train Name by Number",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-route-finder",
+    "title": "Train Route Finder",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-time-table",
+    "title": "Train Time Table",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-between-stations",
+    "title": "Trains Between Stations",
+    "fields": [
+      "station",
+      "to"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "station-train-list",
+    "title": "Station Train List",
+    "fields": [
+      "station"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "station-arrival-timetable",
+    "title": "Station Scheduled Arrivals",
+    "fields": [
+      "station"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "station-departure-timetable",
+    "title": "Station Scheduled Departures",
+    "fields": [
+      "station"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "railway-zone-stations",
+    "title": "Railway Zone Station Finder",
+    "fields": [
+      "query"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "state-railway-stations",
+    "title": "Railway Stations by State",
+    "fields": [
+      "query"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "station-location-finder",
+    "title": "Station Location Finder",
+    "fields": [
+      "station"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-type-finder",
+    "title": "Train Type Finder",
+    "fields": [
+      "query"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "railway-zone-trains",
+    "title": "Trains by Railway Zone",
+    "fields": [
+      "query"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-class-reference",
+    "title": "Train Class Reference",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "return-train-reference",
+    "title": "Return Train Reference",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "fare",
+    "slug": "train-fare-estimator",
+    "title": "Train Fare Component Estimator",
+    "fields": [
+      "base",
+      "extras",
+      "tax",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "railway-travel-budget-calculator",
+    "title": "Railway Travel Budget Calculator",
+    "fields": [
+      "fare",
+      "pax",
+      "hotel",
+      "food",
+      "local",
+      "extras"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "group-travel-expense-calculator",
+    "title": "Group Travel Expense Calculator",
+    "fields": [
+      "paid",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "round-trip-fare-calculator",
+    "title": "Round Trip Fare Calculator",
+    "fields": [
+      "fare",
+      "quote",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "child-ticket-fare-estimator",
+    "title": "Child Ticket Fare Estimator",
+    "fields": [
+      "fare",
+      "children",
+      "rate"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "fare-class-comparison",
+    "title": "Fare Class Comparison",
+    "fields": [
+      "fare",
+      "quote"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "fare-increase-calculator",
+    "title": "Fare Increase Calculator",
+    "fields": [
+      "fare",
+      "rate"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "railway-gst-component",
+    "title": "Railway Tax Component Calculator",
+    "fields": [
+      "base",
+      "tax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "travel-budget-balance",
+    "title": "Travel Budget Balance",
+    "fields": [
+      "budget",
+      "paid"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "train-fare-per-km-reference",
+    "title": "Train Fare per KM Reference",
+    "fields": [
+      "train",
+      "fare"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "travel",
+    "slug": "train-journey-duration-calculator",
+    "title": "Train Journey Duration Calculator",
+    "fields": [
+      "start",
+      "end"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "connecting-train-time-calculator",
+    "title": "Connecting Train Time Calculator",
+    "fields": [
+      "start",
+      "end",
+      "buffer"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "train-arrival-time-calculator",
+    "title": "Train Arrival Time Calculator",
+    "fields": [
+      "start",
+      "hours",
+      "minutes"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "train-departure-time-planner",
+    "title": "Train Departure Time Planner",
+    "fields": [
+      "end",
+      "hours",
+      "minutes"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "station-arrival-planner",
+    "title": "Station Arrival Planner",
+    "fields": [
+      "departure",
+      "clock",
+      "buffer"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "train-average-speed",
+    "title": "Train Average Speed Calculator",
+    "fields": [
+      "distance",
+      "hours",
+      "minutes"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "railway-age-calculator",
+    "title": "Railway Passenger Age Calculator",
+    "fields": [
+      "birth",
+      "boarding"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "hotel-stay-duration",
+    "title": "Hotel Stay Duration Calculator",
+    "fields": [
+      "start",
+      "end"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "trip-days-calculator",
+    "title": "Trip Days Calculator",
+    "fields": [
+      "boarding",
+      "return"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "trip-daily-budget",
+    "title": "Daily Travel Budget",
+    "fields": [
+      "budget",
+      "days"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "travel-savings-planner",
+    "title": "Travel Savings Planner",
+    "fields": [
+      "budget",
+      "paid",
+      "days"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "railway-luggage-allowance",
+    "title": "Railway Luggage Allowance Calculator",
+    "fields": [
+      "lclass",
+      "pax",
+      "children"
+    ],
+    "source": "luggage"
+  },
+  {
+    "category": "travel",
+    "slug": "excess-luggage-calculator",
+    "title": "Excess Luggage Calculator",
+    "fields": [
+      "lclass",
+      "weight"
+    ],
+    "source": "luggage"
+  },
+  {
+    "category": "travel",
+    "slug": "train-distance-finder",
+    "title": "Train Distance Finder",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "travel",
+    "slug": "train-duration-reference",
+    "title": "Train Duration Reference",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "travel",
+    "slug": "scheduled-average-speed",
+    "title": "Scheduled Train Average Speed",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "travel",
+    "slug": "train-stop-count",
+    "title": "Train Schedule Stop Count",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "travel",
+    "slug": "scheduled-station-to-station-duration",
+    "title": "Scheduled Station-to-Station Duration",
+    "fields": [
+      "train",
+      "station",
+      "to"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "travel",
+    "slug": "station-nearby-finder",
+    "title": "Nearby Railway Station Finder",
+    "fields": [
+      "station"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-time-converter",
+    "title": "Railway 24-Hour Time Converter",
+    "fields": [
+      "clock"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "ist-time-zone-converter",
+    "title": "IST Time Zone Converter",
+    "fields": [
+      "start",
+      "offset"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "train-journey-day-date-finder",
+    "title": "Train Journey Day & Date Finder",
+    "fields": [
+      "origin",
+      "day"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "train-delay-duration-calculator",
+    "title": "Manual Train Delay Duration Calculator",
+    "fields": [
+      "start",
+      "end"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "luggage-weight-planner",
+    "title": "Luggage Weight Planner",
+    "fields": [
+      "weight",
+      "bags",
+      "limit"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "train-booking-calendar-reminder",
+    "title": "Train Booking Calendar Reminder",
+    "fields": [
+      "origin",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "utilities",
+    "slug": "train-journey-cost-per-km",
+    "title": "Train Journey Cost per Kilometre",
+    "fields": [
+      "paid",
+      "distance"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-ticket-redaction",
+    "title": "Railway Ticket Privacy Redaction",
+    "fields": [
+      "ticket"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "booking",
+    "slug": "railway-booking-calendar",
+    "title": "Railway Booking Calendar",
+    "fields": [
+      "month",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "tatkal",
+    "slug": "tatkal-booking-calendar",
+    "title": "Tatkal Booking Calendar",
+    "fields": [
+      "month",
+      "ac"
+    ],
+    "source": "tatkal"
+  },
+  {
+    "category": "booking",
+    "slug": "railway-festival-booking-planner",
+    "title": "Railway Festival Booking Planner",
+    "fields": [
+      "occasion",
+      "holiday",
+      "before",
+      "after",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "summer-vacation-railway-planner",
+    "title": "Summer Vacation Railway Planner",
+    "fields": [
+      "holiday",
+      "holidayEnd",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "multi-city-railway-booking-planner",
+    "title": "Multi-City Railway Booking Planner",
+    "fields": [
+      "bookingRows",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "family-railway-booking-planner",
+    "title": "Family Railway Booking Planner",
+    "fields": [
+      "origin",
+      "return",
+      "pax",
+      "children",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "multiple-train-booking-reminder",
+    "title": "Multiple Train Booking Reminder",
+    "fields": [
+      "bookingRows",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "booking",
+    "slug": "school-holiday-train-booking-planner",
+    "title": "School Holiday Train Booking Planner",
+    "fields": [
+      "holiday",
+      "holidayEnd",
+      "before",
+      "after",
+      "arp"
+    ],
+    "source": "arp"
+  },
+  {
+    "category": "travel",
+    "slug": "complete-railway-trip-planner",
+    "title": "Complete Railway Trip Planner",
+    "fields": [
+      "tripName",
+      "legRows",
+      "buffer",
+      "budget",
+      "railCost",
+      "hotel",
+      "food",
+      "local"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "multi-train-journey-planner",
+    "title": "Multi-Train Journey Planner",
+    "fields": [
+      "legRows",
+      "buffer"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "railway-layover-planner",
+    "title": "Railway Layover Planner",
+    "fields": [
+      "start",
+      "end",
+      "transfer",
+      "rest",
+      "buffer"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "overnight-train-journey-planner",
+    "title": "Overnight Train Journey Planner",
+    "fields": [
+      "start",
+      "end",
+      "buffer"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "railway-trip-packing-checklist",
+    "title": "Railway Trip Packing Checklist",
+    "fields": [
+      "items"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "train-travel-meal-planner",
+    "title": "Train Travel Meal Planner",
+    "fields": [
+      "start",
+      "end",
+      "pax",
+      "mealInterval",
+      "mealCost"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "family-train-travel-checklist",
+    "title": "Family Train Travel Checklist",
+    "fields": [
+      "items",
+      "pax",
+      "children"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "senior-citizen-train-travel-checklist",
+    "title": "Senior Citizen Train Travel Checklist",
+    "fields": [
+      "items",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "solo-train-travel-planner",
+    "title": "Solo Train Travel Planner",
+    "fields": [
+      "tripName",
+      "legRows",
+      "buffer",
+      "notes"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "travel",
+    "slug": "railway-journey-pdf-generator",
+    "title": "Railway Journey PDF Generator",
+    "fields": [
+      "tripName",
+      "legRows",
+      "buffer",
+      "notes"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "train-vs-flight-cost-calculator",
+    "title": "Train vs Flight Cost Calculator",
+    "fields": [
+      "railCost",
+      "railExtra",
+      "flightCost",
+      "otherExtra",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "train-vs-bus-cost-calculator",
+    "title": "Train vs Bus Cost Calculator",
+    "fields": [
+      "railCost",
+      "railExtra",
+      "busCost",
+      "otherExtra",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "train-vs-car-cost-calculator",
+    "title": "Train vs Car Cost Calculator",
+    "fields": [
+      "railCost",
+      "railExtra",
+      "carCost",
+      "otherExtra",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "railway-family-trip-cost-calculator",
+    "title": "Railway Family Trip Cost Calculator",
+    "fields": [
+      "pax",
+      "children",
+      "adultFare",
+      "childFare",
+      "hotel",
+      "food",
+      "local",
+      "activities"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "railway-tour-package-calculator",
+    "title": "Railway Tour Package Calculator",
+    "fields": [
+      "pax",
+      "railCost",
+      "hotel",
+      "food",
+      "local",
+      "activities",
+      "contingency"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "railway-travel-cost-comparison",
+    "title": "Railway Travel Cost Comparison",
+    "fields": [
+      "railCost",
+      "flightCost",
+      "busCost",
+      "carCost",
+      "pax"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "travel-agency-package-profit-calculator",
+    "title": "Travel Agency Package Profit Calculator",
+    "fields": [
+      "pax",
+      "railCost",
+      "hotel",
+      "food",
+      "local",
+      "activities",
+      "contingency",
+      "selling"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "travel-agency-package-quotation-generator",
+    "title": "Travel Agency Package Quotation Generator",
+    "fields": [
+      "tripName",
+      "pax",
+      "railCost",
+      "hotel",
+      "food",
+      "local",
+      "activities",
+      "contingency",
+      "markup",
+      "tax",
+      "notes"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "railway-tour-package-emi-calculator",
+    "title": "Railway Tour Package EMI Calculator",
+    "fields": [
+      "selling",
+      "deposit",
+      "apr",
+      "months"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "fare",
+    "slug": "travel-expense-settlement-calculator",
+    "title": "Travel Expense Settlement Calculator",
+    "fields": [
+      "paymentRows"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-ticket-text-reader",
+    "title": "Railway Ticket Text Reader",
+    "fields": [
+      "ticketText"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-ticket-pdf-reader",
+    "title": "Railway Ticket PDF Reader",
+    "fields": [
+      "pdf"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-ticket-information-extractor",
+    "title": "Railway Ticket Information Extractor",
+    "fields": [
+      "ticketText"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-ticket-details-formatter",
+    "title": "Railway Ticket Details Formatter",
+    "fields": [
+      "ticketText"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "train-journey-share-card-generator",
+    "title": "Train Journey Share Card Generator",
+    "fields": [
+      "journeyTitle",
+      "fromName",
+      "toName",
+      "departure",
+      "clock"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-ticket-qr-generator",
+    "title": "Railway Ticket QR Generator",
+    "fields": [
+      "qrText"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-passenger-list-generator",
+    "title": "Railway Passenger List Generator",
+    "fields": [
+      "passengerRows"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "utilities",
+    "slug": "railway-group-journey-pdf-generator",
+    "title": "Railway Group Journey PDF Generator",
+    "fields": [
+      "tripName",
+      "fromName",
+      "toName",
+      "departure",
+      "passengerRows",
+      "notes"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "directory",
+    "slug": "railway-station-distance-calculator",
+    "title": "Railway Station Distance Calculator",
+    "fields": [
+      "station",
+      "to"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-route-map-viewer",
+    "title": "Train Route Map Viewer",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "longest-scheduled-train-journey-finder",
+    "title": "Longest Scheduled Train Journey Finder",
+    "fields": [
+      "rankBy",
+      "topCount"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "shortest-scheduled-train-journey-finder",
+    "title": "Shortest Scheduled Train Journey Finder",
+    "fields": [
+      "rankBy",
+      "topCount"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "fastest-scheduled-train-finder",
+    "title": "Fastest Scheduled Train Finder",
+    "fields": [
+      "topCount"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "train-running-days-finder",
+    "title": "Train Running Days Finder",
+    "fields": [
+      "train"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "railway-junction-connection-finder",
+    "title": "Railway Junction Connection Finder",
+    "fields": [
+      "train",
+      "otherTrain",
+      "origin",
+      "otherOrigin",
+      "buffer"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "directory",
+    "slug": "trains-by-route-distance-finder",
+    "title": "Trains by Route Distance Finder",
+    "fields": [
+      "minKm",
+      "maxKm",
+      "topCount"
+    ],
+    "source": "data"
+  },
+  {
+    "category": "tourism",
+    "slug": "railway-holiday-itinerary-generator",
+    "title": "Railway Holiday Itinerary Generator",
+    "fields": [
+      "tripName",
+      "holiday",
+      "holidayEnd",
+      "destinations"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "tourism",
+    "slug": "hotel-check-in-alignment-planner",
+    "title": "Hotel Check-In Alignment Planner",
+    "fields": [
+      "start",
+      "end",
+      "checkin",
+      "checkout",
+      "transfer"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "tourism",
+    "slug": "railway-pilgrimage-trip-planner",
+    "title": "Railway Pilgrimage Trip Planner",
+    "fields": [
+      "tripName",
+      "holiday",
+      "holidayEnd",
+      "destinations",
+      "buffer"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "tourism",
+    "slug": "railway-honeymoon-trip-planner",
+    "title": "Railway Honeymoon Trip Planner",
+    "fields": [
+      "tripName",
+      "holiday",
+      "holidayEnd",
+      "destinations",
+      "hotelNight",
+      "nights",
+      "budget"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "tourism",
+    "slug": "railway-weekend-trip-planner",
+    "title": "Railway Weekend Trip Planner",
+    "fields": [
+      "holiday",
+      "destinations",
+      "railCost",
+      "hotel",
+      "food",
+      "local"
+    ],
+    "source": "manual"
+  },
+  {
+    "category": "tourism",
+    "slug": "railway-group-tour-capacity-planner",
+    "title": "Railway Group Tour Capacity Planner",
+    "fields": [
+      "pax",
+      "capacity",
+      "rooms",
+      "roomCapacity",
+      "vehicleCount",
+      "vehicleCapacity"
+    ],
+    "source": "manual"
+  }
+]
