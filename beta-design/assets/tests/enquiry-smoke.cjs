@@ -12,7 +12,7 @@ class E{
 function $(s){if(!nodes.has(s))nodes.set(s,new E());return nodes.get(s)}
 const steps=Array.from({length:5},()=>new E());const radios=['USD','GBP','INR'].map(value=>Object.assign(new E(),{value}));const budgetText=Array.from({length:4},(_,i)=>Object.assign(new E(),{dataset:{b:i}}));
 const form={querySelectorAll(s){if(s==='.qz')return steps;if(s==='[data-b]')return budgetText;if(s==='input[name=currency]')return radios;if(s==='input[name=budget]')return Array.from({length:4},()=>new E());return []},querySelector(s){return radios.find(r=>s.includes(r.value))||new E()},addEventListener(n,f){events[n]=f}};
-const c={console,Intl,Blob,URL,form,$,data,window:{PORTFOLIO_CONFIG:{defaultCurrency:'INR'}},FormData:class{get(k){return data[k]||''}},lastInput:'key',CONTACT_EMAIL:'',FORM_LIVE:false,SEND_LABEL:'Prepare enquiry',closeModal(){},setTimeout(fn){fn();},document:{createElement:()=>new E(),body:new E()},location:{href:''}};
+const c={console,Intl,Blob,URL,form,$,data,window:{PORTFOLIO_CONFIG:{defaultCurrency:'INR'}},FormData:class{get(k){return data[k]||''}},lastInput:'key',CONTACT_EMAIL:'',WHATSAPP_NUMBER:'',FORM_LIVE:false,SEND_LABEL:'Prepare enquiry',closeModal(){},setTimeout(fn){fn();},document:{createElement:()=>new E(),body:new E()},location:{href:''}};
 vm.createContext(c);vm.runInContext(source,c);
 function run(code){return vm.runInContext(code,c)}
 function submit(){events.submit({preventDefault(){}})}

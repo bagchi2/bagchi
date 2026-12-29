@@ -3,6 +3,9 @@
 window.PORTFOLIO_CONFIG = {
   // Leave blank until you have replaced original portfolio identity and metadata.
   siteUrl: "",
+  // WhatsApp number that receives enquiries: country code + number, digits only.
+  // Example for India: "919876543210"
+  whatsappNumber: "",
   contactEmail: "",
   contactName: "Rishi",
   // Optional URL receiving URL-encoded form-name, subject, fit, budget_label, name,
