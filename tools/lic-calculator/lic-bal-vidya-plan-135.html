@@ -252,7 +252,8 @@ function calculate(r,v){
 function details(r,esc){let x=r.verified||[],links=x.map(z=>'<li>'+esc(z.status+' — '+z.name+' · '+z.uin)+' <a target="_blank" rel="noopener" href="'+esc(z.url)+'">LIC document ↗</a></li>').join('');return '<section class="panel prose" style="margin-top:20px"><h2>Plan verification & calculation basis</h2><p>'+esc(r.rule?r.rule.description+' Exact formula UIN: '+r.rule.uin+'. All premium amounts remain user-supplied.':'This calculator uses amounts and rates from your documented policy or quote. No unverified plan-specific percentage or tariff has been prefilled.')+'</p>'+(r.rule?'<p><a href="'+esc(r.rule.url)+'" target="_blank" rel="noopener">Official brochure for this formula ↗</a></p>':'')+(links?'<ul>'+links+'</ul>':'<p>No exact plan-number match in the fetched official registers; confirm the plan number or rider UIN before entering values.</p>')+'<p>Listed UINs are registry records, not a determination of current sale availability, eligibility or policy entitlement.</p></section>';}
  root.PlanExtension={fields,calculate,details};
 })(typeof window==='undefined'?globalThis:window);
-</script><script id="pl-app">(function(){
+</script><script id="pl-app">window.BAGCHI_PLAN_UI={"fixed":{"label":"Plan 135 \u2014 confirm version on policy document","plan":"135","uin":""}};
+(function(){
 'use strict';
 const brandLogo=document.querySelector('link[rel=icon]').href;
 const E=window.PolicyEngine,C=window.CATALOG,conf=window.SITE_CONFIG,route=document.body.dataset.route,prefix=document.body.dataset.prefix,record=C.find(p=>p.route===route)||(route==='/'?{route:'/',title:'LIC Calculators & Policy Planning',category:'Overview',model:'home'}:null),app=document.getElementById('app'),hindi=route.startsWith('hi'),today=new Date().toISOString().slice(0,10);
@@ -356,7 +357,141 @@ function fields(model){
  }
 }
 const hindiLabels={uin:'पॉलिसी प्लान / UIN',age:'प्रवेश आयु',parentAge:'अभिभावक की आयु',sa:'बीमित राशि (₹)',term:'पॉलिसी अवधि (वर्ष)',ppt:'प्रीमियम भुगतान अवधि (वर्ष)',quote:'आधिकारिक वार्षिक प्रीमियम (₹)',freq:'भुगतान आवृत्ति',gender:'लिंग',smoker:'धूम्रपान',maturityBase:'अनुबंधित परिपक्वता राशि (₹)',vested:'अर्जित बोनस (₹)',bonusRate:'अनुमानित बोनस प्रति ₹1,000',futureYears:'भविष्य के बोनस वर्ष',fab:'अंतिम बोनस (अनुमान)',ga:'अन्य लाभ (₹)',survival:'पहले मिले लाभ (₹)',loan:'बकाया ऋण (₹)',option:'लाभ विकल्प'};
-function field(f){let id='f-'+f.key,label=hindi?(hindiLabels[f.key]||f.label):f.label,attrs=' id="'+id+'" name="'+esc(f.key)+'" '+(f.required?'required':'');
+// Bagchi plan-selection layer. Product identifiers and terms are documented; no invented tariff rates.
+const planUI=window.BAGCHI_PLAN_UI||{};
+const planChoices=planUI.options||[];
+const selectedPlan=val=>planChoices.find(x=>x.value===val);
+const planField=()=>{
+ if(planChoices.length)return S('uin',planUI.label||'Select LIC plan',planChoices.map(x=>[x.value,x.label]),planUI.default||planChoices[0].value,'Choose the policy version that matches your policy document.');
+ if(planUI.fixed)return {...T('uin','Policy plan / UIN',planUI.fixed.label,false),readonly:true};
+ return null;
+};
+const namedPresets={
+ '714':{term:20,ppt:20,min:12,max:35,rule:'same'},
+ '715':{term:21,ppt:21,min:15,max:35,rule:'same'},
+ '733':{term:21,ppt:18,min:13,max:25,rule:'minus3'},
+ '736':{term:21,ppt:15,terms:[16,21,25],rule:'labh'},
+ '717':{term:15,ppt:1,min:10,max:25,rule:'single'},
+ '745':{term:65,ppt:15,min:45,max:100,rule:'umang'}
+};
+const rupee=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2}).format(n);
+function setupPlanFields(defs){
+ const route=record.route;
+ if(route==='lic-surrender-value-calculator'){
+   return [S('uin','Select LIC plan',planChoices.map(x=>[x.value,x.label]),'736','Select the exact plan and UIN on your policy bond.'),
+    S('term','Policy term (years)',[[16,'16 years'],[21,'21 years'],[25,'25 years']],'21'),
+    {...N('ppt','Premium-paying term (years)',15,1,35,1),readonly:true},
+    N('annual','Eligible annual / single premium (₹)',48000,0.01,1e12,'any','Example amount; replace with eligible base premium excluding riders, taxes and extra premiums.'),
+    N('bonus','Actual vested bonus (₹)',308000,0,1e12,'any','Illustrative default. Enter the vested bonus shown by LIC (zero if none).'),
+    N('paidYears','Full years of premiums paid',7,1,35,1),
+    N('year','Current surrender policy year',7,1,100,1,'Policy year is not the same as number of years of premiums paid.'),
+    S('status','Policy status',[['inforce','In-force'],['paidup','Paid-up']]),
+    opt('ssv','LIC-confirmed gross SSV (₹)',0,'Optional. Leave zero if no confirmed gross SSV is available.')];
+ }
+ let f=planField();
+ if(f){const idx=defs.findIndex(x=>x.key==='uin');if(idx>=0)defs[idx]=f;else if(planChoices.length)defs.unshift(f);}
+ else defs=defs.filter(x=>x.key!=='uin');
+ if(record.route==='lic-policy-loan-calculator'){
+  let idx=defs.findIndex(f=>f.key==='ltv');
+  defs.splice(idx,0,S('loanStatus','Policy status',[['inforce','In-force'],['paidup','Paid-up']]),S('history','Premium payment history',[['two_plus','Two or more full years’ premiums paid'],['one_year','After first anniversary; one full year paid'],['before_first','Before first policy anniversary'],['unknown','Not sure']]),S('stillPaying','Premium-paying term status (Umang)',[['yes','Still within premium-paying term'],['no','Premium-paying term ended'],['unknown','Not sure']]));
+ }
+ return defs;
+}
+function attachPlanBehavior(form,defs){
+ const el=form.elements.uin;if(!el||el.tagName!=='SELECT')return;
+ const note=document.createElement('div');note.className='notice neutral';note.setAttribute('role','status');el.closest('.field').append(note);
+ const setTermOptions=(terms,def)=>{
+  let t=form.elements.term;if(!t)return;
+  if(t.tagName==='SELECT'){t.replaceChildren(...terms.map(v=>{let o=document.createElement('option');o.value=String(v);o.textContent=v+' years';return o;}));t.value=String(def);}
+  else {t.min=String(Math.min(...terms));t.max=String(Math.max(...terms));t.value=String(def);}
+ };
+ const update=(withDefaults)=>{
+  const sel=selectedPlan(el.value);if(!sel)return;
+  const code=sel.plan,preset=namedPresets[code];
+  note.textContent='';
+  const p=document.createElement('span');p.textContent=sel.uin?'Matching UIN: '+sel.uin+'. ':'';note.append(p);
+  if(sel.official){let a=document.createElement('a');a.href=sel.official;a.target='_blank';a.rel='noopener';a.textContent='Official LIC brochure ↗';note.append(a,document.createTextNode(' · '));}
+  if(sel.file&&sel.file!==record.route.split('/').pop()+'.html'){let a=document.createElement('a');a.href='./'+sel.file;a.textContent='Open dedicated plan calculator ↗';note.append(a);}
+  if(record.route==='lic-policy-loan-calculator'){
+    const cap=loanCap(form,sel);let ltv=form.elements.ltv;
+    let active=code==='745';form.elements.stillPaying.closest('.field').hidden=!active;
+    ltv.readOnly=cap!==null; if(cap!==null)ltv.value=String(cap);else if(withDefaults)ltv.value='';
+    note.append(document.createTextNode(cap===null?' Confirm the actual loan cap with LIC; no unverified percentage is assumed.':' Loan cap calculated from the documented policy status and payment history: '+cap+'%.'));
+    return;
+  }
+  if(record.route==='lic-surrender-value-calculator'){
+    const t=form.elements.term,pp=form.elements.ppt;
+    let actual=preset.terms||Array.from({length:preset.max-preset.min+1},(_,i)=>preset.min+i);
+    
+    if(withDefaults){setTermOptions(actual,preset.term);pp.value=preset.ppt;}
+    const term=+t.value;
+    if(preset.rule==='labh')pp.value={16:10,21:15,25:16}[term]||15;
+    if(preset.rule==='same')pp.value=term;
+    if(preset.rule==='minus3')pp.value=term-3;
+    if(preset.rule==='single')pp.value=1;
+    // Umang lets the policyholder choose the premium term; validate exact permitted pair at calculation.
+    pp.readOnly=preset.rule!=='umang';
+    if(preset.rule==='umang'){
+     if(![15,20,25,30].includes(+pp.value))pp.value=15;
+     note.append(document.createTextNode('Whole-life plan: term = 100 minus entry age. Choose PPT 15, 20, 25 or 30 years.'));
+    }
+    else note.append(document.createTextNode('Premium-paying term follows the policy rules.'));
+    if(preset.rule==='single')form.elements.paidYears.value=1;
+    if(+form.elements.paidYears.value>+pp.value)form.elements.paidYears.value=pp.value;
+    form.elements.paidYears.max=pp.value;form.elements.year.max=String(term-1);
+    if(+form.elements.year.value>=term)form.elements.year.value=term-1;
+    return;
+  }
+  if(preset&&withDefaults&&form.elements.term&&form.elements.ppt){form.elements.term.value=preset.term;form.elements.ppt.value=preset.ppt;}
+  if(sel.plan)note.append(document.createTextNode(' Use the policy quote or documented amounts where an automatic tariff is not available.'));
+ };
+ el.addEventListener('change',()=>update(true));
+ if(record.route==='lic-policy-loan-calculator')for(let key of ['loanStatus','history','stillPaying'])form.elements[key].addEventListener('change',()=>update(true));
+ if(record.route==='lic-surrender-value-calculator'){
+   form.elements.term.addEventListener('change',()=>update(false));
+   form.elements.ppt.addEventListener('change',()=>update(false));
+ }
+ form.addEventListener('reset',()=>setTimeout(()=>update(true),0));
+ update(true);
+}
+function loanCap(form,sel){
+ const code=sel?.plan,history=form.elements.history.value,status=form.elements.loanStatus.value;
+ if(!['736','714','715','745','864'].includes(code)||history==='unknown'||code==='745'&&form.elements.stillPaying.value!=='yes')return null;
+ if(history==='before_first'||code==='864'&&history!=='two_plus')return 0;
+ if(history==='one_year')return status==='inforce'?50:40;
+ if(code==='864')return status==='inforce'?90:80;
+ if(code==='736')return status==='inforce'?80:70;
+ return status==='inforce'?75:65;
+}
+function calculateSurrender(v){
+ const code=String(v.uin),terms=namedPresets[code],table=window.BAGCHI_GSV_TABLES[code];
+ if(!terms||!table)throw Error('Select a supported UIN.');
+ const t=+v.term,ppt=+v.ppt,paid=+v.paidYears,y=+v.year,p=+v.annual,bonus=+v.bonus,ssv=+v.ssv||0;
+ if(![t,ppt,paid,y].every(Number.isInteger)||paid<1||paid>ppt||y<1||y>=t||y<paid)throw Error('Check complete years paid, premium-paying term and surrender year. This tool applies before maturity.');
+ if(terms.rule==='labh'&&({16:10,21:15,25:16}[t]!==ppt))throw Error('Term and premium-paying term must be 16/10, 21/15 or 25/16.');
+ if(terms.rule==='same'&&ppt!==t||terms.rule==='minus3'&&ppt!==t-3||terms.rule==='single'&&(ppt!==1||paid!==1))throw Error('Premium-paying term does not match this policy.');
+ if(terms.rule==='umang'&&(![15,20,25,30].includes(ppt)||100-t>70-ppt||100-t<Math.max(0,18-ppt)))throw Error('Choose a valid Umang term and PPT for the entry age (100 minus policy term).');
+ if(!(p>0)||bonus<0||ssv<0)throw Error('Enter valid eligible premium, vested bonus and optional confirmed SSV.');
+ const eligible=code==='717'||paid>=2&&y>=2;
+ const pf=table.premium[t]?.[y],bf=table.bonus[t]?.[y];
+ if(pf===undefined||bf===undefined)throw Error('No verified factor for this term and surrender year. Confirm your policy schedule.');
+ const premiumPaid=code==='717'?p:p*paid,base=eligible?premiumPaid*pf/100:0,bonusPart=eligible?bonus*bf/100:0,gsv=base+bonusPart;
+ const ssvEligible=code==='717'||paid>=1&&y>=2;
+ const gross=Math.max(gsv,ssvEligible?ssv:0);
+ let cap=null;
+ if(y>=2&&paid>=1){
+  if(code==='717')cap=y<=5?50:y<=9?60:80;
+  else if(code==='745'&&y>=ppt)cap=null;
+  else if(paid<2)cap=v.status==='inforce'?50:40;
+  else cap=code==='736'?(v.status==='inforce'?80:70):(v.status==='inforce'?75:65);
+ }
+ if(gross===0&&ssvEligible&&!ssv)cap=null;
+ let label=ssvEligible&&ssv>gsv?'Higher gross surrender value (LIC SSV)':'Estimated gross guaranteed surrender value';
+ const rows=[['Selected UIN',selectedPlan(code).label],['Eligible base premiums paid',rupee(premiumPaid)],['Premium surrender factor',eligible?pf.toFixed(2)+'%':'Not yet eligible'],['Premium component',rupee(base)],['Vested bonus surrender factor',eligible?bf.toFixed(2)+'%':'Not yet eligible'],['Vested bonus component',rupee(bonusPart)],['Estimated gross GSV',rupee(gsv)],['LIC-confirmed gross SSV',ssv&&ssvEligible?rupee(ssv):'Not entered / not yet eligible'],['Gross recovery vs premiums paid',(100*gross/premiumPaid).toFixed(2)+'%'],['Illustrative maximum loan cap',cap===null?'Insurer confirmation required':cap+'%'],['Illustrative maximum loan',cap===null?'Insurer confirmation required':rupee(gross*cap/100)]];
+ return {label:eligible||ssvEligible&&ssv>0?label:'GSV not yet available; confirm SSV eligibility',value:rupee(gross),rows,note:'Official brochure factor lookup for this UIN. Example inputs are editable. SSV is never guessed; actual surrender payout, loan eligibility and outstanding deductions must be confirmed by LIC. Plan 745 after its premium-paying term requires a separate survival-benefit-based loan check.',table:null};
+}
+
+function field(f){let id='f-'+f.key,label=hindi?(hindiLabels[f.key]||f.label):f.label,attrs=' id="'+id+'" name="'+esc(f.key)+'" '+(f.required?'required':'')+(f.readonly?' readonly':'');
  let el=f.type==='select'?'<select'+attrs+'>'+f.opts.map(([v,l])=>'<option value="'+esc(v)+'" '+(String(v)===String(f.value)?'selected':'')+'>'+esc(l)+'</option>').join('')+'</select>':'<input type="'+f.type+'"'+attrs+' value="'+esc(f.value)+'" '+(f.type==='number'?'min="'+f.min+'" max="'+f.max+'" step="'+f.step+'" inputmode="decimal"':'')+'>';
  return '<div class="field"><label for="'+id+'">'+esc(label)+(f.required?' *':'')+'</label>'+el+(f.help?'<small>'+esc(f.help)+'</small>':'')+'</div>'
 }
@@ -365,11 +500,13 @@ function csvSafe(s){let v=String(s);if(/^[=+@\-]/.test(v)&&!/^[-+]?[\d.]+$/.test
 function showResult(box,r){box.innerHTML='<div class="result-top"><small>'+esc(r.label)+'</small><strong>'+esc(r.value)+'</strong></div><dl class="result-list">'+r.rows.map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl>'+(r.table?'<div class="table-wrap"><table><thead><tr>'+r.table.headers.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+r.table.rows.map(row=>'<tr>'+row.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'')+'<div class="notice neutral">'+esc(r.note)+'</div>'}
 function saveImage(r,title){const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');canvas.width=1200;canvas.height=250+r.rows.length*53;ctx.fillStyle='#f3f6fc';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle='#00529c';ctx.fillRect(0,0,1200,145);ctx.fillStyle='#fff';ctx.font='bold 31px system-ui';ctx.fillText(title.slice(0,68),35,52);ctx.font='bold 42px system-ui';ctx.fillText(r.value,35,112);ctx.fillStyle='#172b48';ctx.font='23px system-ui';r.rows.forEach(([l,v],i)=>{ctx.fillText(l.slice(0,54),35,185+i*53);ctx.textAlign='right';ctx.fillText(v,1165,185+i*53);ctx.textAlign='left'});ctx.font='18px system-ui';ctx.fillStyle='#526985';ctx.fillText('Illustrative estimate • Independent calculator • Verify with LIC',35,canvas.height-35);canvas.toBlob(b=>{if(b)download('bagchi-result.png',b)},'image/png')}
 function calculator(container,model){
- let defs=fields(model);let last=null;container.innerHTML='<div class="calc-layout"><section class="panel"><div class="panel-head"><h2>'+t('Calculation inputs','गणना की जानकारी')+'</h2><span class="muted">* Required</span></div><form id="calcForm"><div class="fields">'+defs.map(field).join('')+'</div>'+(model==='xirr'?'<div style="margin-top:18px"><h3>Dated cash flows</h3><p class="small">Negative for premiums, positive for benefits.</p><div id="flowRows"></div><div class="schedule-controls"><button type="button" class="secondary" id="addOut">+ Premium</button><button type="button" class="secondary" id="addIn">+ Benefit</button><button type="button" class="secondary" id="generateFlows">Generate yearly payments</button></div></div>':'')+'<div class="actions"><button class="primary" type="submit">'+t('Calculate','गणना करें')+'</button><button type="reset" class="secondary">'+t('Reset','रीसेट')+'</button></div><div id="calcError" class="error" hidden role="alert"></div></form></section><section class="panel result"><div class="panel-head"><h2>'+t('Your estimate','आपका अनुमान')+'</h2><span class="small">INR ₹</span></div><div id="resultBox" aria-live="polite"><div class="empty"><div><b>↗</b>'+t('Enter your details to see the calculation.','अपनी जानकारी भरें और गणना करें।')+'</div></div></div><div class="actions" id="resultActions" hidden><button class="secondary" id="savePNG">Save PNG</button><button class="secondary" id="exportCSV">CSV</button><button class="secondary" id="printResult">Print</button><button class="secondary" id="copyResult">Copy</button></div></section></div>';
+ let defs=setupPlanFields(fields(model));let last=null;container.innerHTML='<div class="calc-layout"><section class="panel"><div class="panel-head"><h2>'+t('Calculation inputs','गणना की जानकारी')+'</h2><span class="muted">* Required</span></div><form id="calcForm"><div class="fields">'+defs.map(field).join('')+'</div>'+(model==='xirr'?'<div style="margin-top:18px"><h3>Dated cash flows</h3><p class="small">Negative for premiums, positive for benefits.</p><div id="flowRows"></div><div class="schedule-controls"><button type="button" class="secondary" id="addOut">+ Premium</button><button type="button" class="secondary" id="addIn">+ Benefit</button><button type="button" class="secondary" id="generateFlows">Generate yearly payments</button></div></div>':'')+'<div class="actions"><button class="primary" type="submit">'+t('Calculate','गणना करें')+'</button><button type="reset" class="secondary">'+t('Reset','रीसेट')+'</button></div><div id="calcError" class="error" hidden role="alert"></div></form></section><section class="panel result"><div class="panel-head"><h2>'+t('Your estimate','आपका अनुमान')+'</h2><span class="small">INR ₹</span></div><div id="resultBox" aria-live="polite"><div class="empty"><div><b>↗</b>'+t('Enter your details to see the calculation.','अपनी जानकारी भरें और गणना करें।')+'</div></div></div><div class="actions" id="resultActions" hidden><button class="secondary" id="savePNG">Save PNG</button><button class="secondary" id="exportCSV">CSV</button><button class="secondary" id="printResult">Print</button><button class="secondary" id="copyResult">Copy</button></div></section></div>';
  const form=container.querySelector('form'),box=container.querySelector('#resultBox'),actions=container.querySelector('#resultActions'),err=container.querySelector('#calcError'),flows=container.querySelector('#flowRows');
+ attachPlanBehavior(form,defs);
+ form.addEventListener('change',e=>{if(['uin','term','ppt','loanStatus','history','stillPaying'].includes(e.target.name)&&last){last=null;actions.hidden=true;box.innerHTML='<div class="empty">Calculate again using the selected policy details.</div>';}});
  let addFlow=(amount,date='')=>{let div=document.createElement('div');div.className='cashflow';div.innerHTML='<input aria-label="Cash flow date" type="date" value="'+esc(date)+'" required><input aria-label="Cash flow amount in rupees" type="number" step="any" value="'+esc(amount)+'" required><button class="secondary" type="button" aria-label="Remove row">×</button>';div.lastChild.onclick=()=>div.remove();flows.append(div)};
  if(flows){addFlow('',today);addFlow('',today);container.querySelector('#addOut').onclick=()=>addFlow('',today);container.querySelector('#addIn').onclick=()=>addFlow('',today);let gen=container.querySelector('#generateFlows');gen.onclick=()=>{let panel=document.createElement('div');panel.className='notice neutral';panel.innerHTML='<label>Annual payment ₹ <input class="secondary" type="number" min="1" aria-label="Annual payment"></label> <label>Years <input class="secondary" type="number" min="1" max="100" aria-label="Years"></label> <label>First due <input class="secondary" type="date" value="'+today+'"></label> <button class="primary" type="button">Create</button>';gen.disabled=true;gen.parentElement.after(panel);panel.querySelector('button').onclick=()=>{let [p,n,d]=panel.querySelectorAll('input');if(!p.value||!n.value||p.value<=0||n.value<1||n.value>100||!d.value)return;flows.innerHTML='';for(let i=0;i<+n.value;i++)addFlow(-Math.abs(+p.value),E.iso(E.addMonths(new Date(d.value+'T00:00:00Z'),i*12)));addFlow('',E.iso(E.addMonths(new Date(d.value+'T00:00:00Z'),+n.value*12)));panel.remove();gen.disabled=false}}}
- form.onsubmit=e=>{e.preventDefault();err.hidden=true;try{let vals={};for(let f of defs){let raw=form.elements[f.key].value;vals[f.key]=f.type==='number'?(raw===''?'':Number(raw)):f.type==='select'&&['freq','comp'].includes(f.key)?Number(raw):raw;if(f.type==='number'&&raw!==''&&!Number.isFinite(vals[f.key]))throw Error('Enter a valid number for '+f.label)}if(vals.ppt!==undefined&&vals.term!==undefined&&vals.ppt>vals.term)throw Error('Premium-paying term cannot exceed policy term.');let cf=flows?[...flows.querySelectorAll('.cashflow')].map(row=>({date:row.children[0].value,amount:Number(row.children[1].value)})):[];last=record.extension && window.PlanExtension ? window.PlanExtension.calculate(record,vals) : E.calculate(model,vals,cf,route);showResult(box,last);actions.hidden=false;if(window.innerWidth<760)box.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){err.textContent=e.message;err.hidden=false;last=null;actions.hidden=true;box.innerHTML='<div class="empty">Correct the input to calculate an estimate.</div>'}};
+ form.onsubmit=e=>{e.preventDefault();err.hidden=true;try{let vals={};for(let f of defs){let raw=form.elements[f.key].value;vals[f.key]=f.type==='number'?(raw===''?'':Number(raw)):f.type==='select'&&['freq','comp'].includes(f.key)?Number(raw):raw;if(f.type==='number'&&raw!==''&&!Number.isFinite(vals[f.key]))throw Error('Enter a valid number for '+f.label)}if(vals.ppt!==undefined&&vals.term!==undefined&&vals.ppt>vals.term)throw Error('Premium-paying term cannot exceed policy term.');if(route==='lic-policy-loan-calculator'){let cap=loanCap(form,selectedPlan(vals.uin));if(cap!==null)vals.ltv=cap;}let cf=flows?[...flows.querySelectorAll('.cashflow')].map(row=>({date:row.children[0].value,amount:Number(row.children[1].value)})):[];last=route==='lic-surrender-value-calculator'?calculateSurrender(vals):record.extension && window.PlanExtension ? window.PlanExtension.calculate(record,vals) : E.calculate(model,vals,cf,route);showResult(box,last);actions.hidden=false;if(window.innerWidth<760)box.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){err.textContent=e.message;err.hidden=false;last=null;actions.hidden=true;box.innerHTML='<div class="empty">Correct the input to calculate an estimate.</div>'}};
  form.onreset=()=>{last=null;err.hidden=true;actions.hidden=true;box.innerHTML='<div class="empty">Enter details to calculate.</div>';if(flows){flows.innerHTML='';addFlow('',today);addFlow('',today)}};
  const resultText=()=>last?record.title+'\n'+last.label+': '+last.value+'\n'+last.rows.map(x=>x.join(': ')).join('\n')+'\n'+last.note:'';
  container.querySelector('#savePNG').onclick=()=>last&&saveImage(last,record.title);container.querySelector('#exportCSV').onclick=()=>{if(last){let rows=[[last.label,last.value],...last.rows];if(last.table)rows.push([],last.table.headers,...last.table.rows);rows.push(['Note',last.note]);download('bagchi-result.csv',new Blob(['\ufeff'+rows.map(row=>row.map(csvSafe).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}))}};container.querySelector('#printResult').onclick=()=>window.print();container.querySelector('#copyResult').onclick=async e=>{if(last){try{await navigator.clipboard.writeText(resultText());e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1200)}catch{download('bagchi-result.txt',new Blob([resultText()],{type:'text/plain'}))}}};
