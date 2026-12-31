@@ -17,7 +17,7 @@ vm.createContext(c);vm.runInContext(source,c);
 function run(code){return vm.runInContext(code,c)}
 function submit(){events.submit({preventDefault(){}})}
 assert.equal($('#qzStep').textContent,'1 of 5');assert.equal($('#qzMin').textContent,'₹45,000');
-submit();assert.match($('#qzErr').textContent,/Pick/);data.service='Website or web app';submit();assert.equal($('#qzStep').textContent,'2 of 5');
+submit();assert.match($('#qzErr').textContent,/Pick/);data.service='WordPress Web Design';submit();assert.equal($('#qzStep').textContent,'2 of 5');
 data.currency='INR';data.budget='under';submit();assert.equal($('#mStopT').textContent,'My projects start at ₹45,000');assert.equal($('#mStop').hidden,false);$('#mStopBack').onclick();assert.equal($('#qzStep').textContent,'2 of 5');
 data.currency='GBP';run("setCur('GBP')");assert.equal($('#qzMin').textContent,'£400');data.budget='2';submit();assert.equal($('#qzStep').textContent,'3 of 5');
 data.timeline='Flexible';submit();assert.equal($('#qzStep').textContent,'4 of 5');$('#mBack').click();assert.equal($('#qzStep').textContent,'3 of 5');submit();
@@ -25,3 +25,5 @@ data.client_type='Startup';submit();assert.equal($('#qzStep').textContent,'5 of 
 Object.assign(data,{company:'',name:'Test Person',email:'test@example.com',phone:'+91 99999 99999',project:'A sufficiently detailed mock project description for testing.'});
 submit();assert(downloaded);assert.equal($('#mOkT').textContent,'Enquiry prepared');assert.match($('#mOkP').textContent,/No message has been sent/);
 console.log('PASS: original 5-step flow, mandatory choice, INR minimum rejection, back and currency switch, step progression, enquiry brief download without transmission.');
+
+let opened='';c.WHATSAPP_NUMBER='919874239816';c.window.open=(url)=>{opened=url;return {opener:null}};submit();assert.ok(opened.startsWith('https://wa.me/919874239816?text='));assert.match(decodeURIComponent(opened),/WordPress Web Design/);console.log('PASS: simulated WhatsApp enquiry routing; no transmission.');

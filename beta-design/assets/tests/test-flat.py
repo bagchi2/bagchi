@@ -21,7 +21,7 @@ class Parser(HTMLParser):
   if tag=='video':check(a.get('poster'))
   if tag in ('a','link'):check(a.get('href'))
 pages=list(root.glob('*.html'))
-assert sorted(p.name for p in pages)==sorted(['index.html','web-developer.html','app-developer.html','ui-ux-designer.html','graphic-designer.html','photographer.html','ability-card.html','legal.html'])
+assert sorted(p.name for p in pages)==sorted(['index.html','wordpress-web-designer.html','video-editor.html','graphic-designer.html','ability-card.html','legal.html'])
 assert sorted(p.name for p in root.iterdir() if p.is_dir())==['assets']
 for f in pages:
  s=f.read_text();Parser().feed(s);refs.add(f.name)
@@ -37,7 +37,7 @@ for f in pages:
    t.write(b);t.flush();subprocess.run(['node','--check',t.name],check=True,capture_output=True)
   scripts+=1
 # Exact gallery data paths and the 3D engine's active layered card textures.
-for f in [root/'content.js',root/'assets/js/photos.js']:
+for f in [root/'content.js']:
  for p in re.findall(r'"(assets/media/[^"]+\.(?:webp|mp4))"',f.read_text()):check(p)
 for p in re.findall(r'\bat\("([\w.-]+\.webp)"\)',(root/'ability-card.html').read_text()):check('assets/ability-card/'+p)
 for f in (root/'assets/vendor/three').rglob('*.js'):
