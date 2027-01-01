@@ -1,0 +1,12 @@
+{
+  "html_pages": 215,
+  "calculator_pages": 204,
+  "sitemap_urls": 213,
+  "faq_total": 2448,
+  "article_words_min": 2078,
+  "article_words_max": 3884,
+  "broken_relative_links": 0,
+  "schema_json_parse": "PASS",
+  "required_calculator_schema": "PASS",
+  "duplicate_ids": 0
+}
