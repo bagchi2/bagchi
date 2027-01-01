@@ -12,7 +12,7 @@ PUBLISH
    deploy from your repository branch (or upload the files to another static
    host). Use HTTPS for the PWA and clipboard functions.
 4. IMPORTANT: the provisional base URL is
-   https://bagchi.in/tools/calculators/
+   https://bagchi.net/tools/calculators/
    It was selected as a placeholder, not verified as a deployed location.
    If you host at a different domain or path, replace the provisional base
    URL in all HTML canonicals, JSON-LD, sitemap.xml, robots.txt and 404.html.

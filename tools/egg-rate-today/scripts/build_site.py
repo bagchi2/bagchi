@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'index.html'
 CITY_DIR = ROOT / 'cities'
-BASE = 'https://bagchi.in/tools/egg-rate-today/'
+BASE = 'https://bagchi.net/tools/egg-rate-today/'
 SOURCE = 'https://www.e2necc.com/home/eggprice'
 DATA = json.loads((ROOT / 'data/latest.json').read_text(encoding='utf-8'))
 MARKETS = DATA.get('markets', [])

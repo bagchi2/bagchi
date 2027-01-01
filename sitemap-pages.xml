@@ -6,35 +6,35 @@
     http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
     <url>
-        <loc>https://bagchi.in/</loc>
+        <loc>https://bagchi.net/</loc>
         <lastmod>2026-07-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <url>
-        <loc>https://bagchi.in/about.html</loc>
+        <loc>https://bagchi.net/about.html</loc>
         <lastmod>2026-07-20</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://bagchi.in/services.html</loc>
+        <loc>https://bagchi.net/services.html</loc>
         <lastmod>2026-07-20</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://bagchi.in/portfolio.html</loc>
+        <loc>https://bagchi.net/portfolio.html</loc>
         <lastmod>2026-07-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://bagchi.in/contact.html</loc>
+        <loc>https://bagchi.net/contact.html</loc>
         <lastmod>2026-07-20</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>

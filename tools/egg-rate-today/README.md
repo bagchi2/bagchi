@@ -2,7 +2,7 @@
 
 Production-ready static Egg Rate Today website for:
 
-https://bagchi.in/tools/egg-rate-today/
+https://bagchi.net/tools/egg-rate-today/
 
 ## Project structure
 
@@ -61,7 +61,7 @@ Because this project intentionally keeps `.github/workflows/update-egg-rate.yml`
 
 The website itself remains fully compatible with the public subfolder:
 
-https://bagchi.in/tools/egg-rate-today/
+https://bagchi.net/tools/egg-rate-today/
 
 ## Historical data note
 

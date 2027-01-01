@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bagchi.in/sitemap.xml
-Sitemap: https://bagchi.in/website-designing-company.xml
-Sitemap: https://bagchi.in/domain-offer.xml
-Sitemap: https://bagchi.in/coupon-code.xml
-Sitemap: https://bagchi.in/digital-product.xml
+Sitemap: https://bagchi.net/sitemap.xml
+Sitemap: https://bagchi.net/website-designing-company.xml
+Sitemap: https://bagchi.net/domain-offer.xml
+Sitemap: https://bagchi.net/coupon-code.xml
+Sitemap: https://bagchi.net/digital-product.xml
