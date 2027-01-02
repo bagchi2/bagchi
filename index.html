@@ -1423,6 +1423,40 @@ a.doorway:focus-visible{outline:3px solid currentColor;outline-offset:6px}
 }
 </style>
 <style>.cord-fallback .cord__hit{width:44px;height:44px;top:110px;left:auto;right:14px;margin:0;background:#1a1818;color:white}.cord-fallback .cord__hit::before{content:"☾";font-size:20px}</style>
+<style id="goat-mobile">
+/* Stadium Branding Design: phone layout only (below 640px). Tablet and desktop are untouched.
+   Poster-size portrait, full-width G.O.A.T, then the tour as a vertical route the canvas draws through. */
+@media(max-width:639.98px){
+  .goat-feature > .pf-kicker,.goat-feature > .pf-title{text-align:left;padding-inline:1.25rem}
+  .goat-feature > .pf-kicker{margin-bottom:10px}
+  .goat-feature > .pf-title{font-size:clamp(34px,11.4vw,60px);line-height:.98;margin-bottom:22px;text-wrap:balance}
+  .pf-section.goat-feature{padding-top:36px}
+
+  .goat-feature .goat{--stage:clamp(250px,80vw,440px);padding:14px 0 30px}
+  .goat-feature .goat__info{display:block;width:100%;max-width:520px;margin-inline:auto;padding:0 1.25rem}
+
+  .goat-feature .goat__title{display:flex;flex-wrap:wrap;align-items:center;column-gap:12px;padding-top:calc(var(--stage)*.055)}
+  .goat-feature .goat__mark{flex:0 0 100%;width:100%;margin:0}
+  .goat-feature .goat:not(.goat-ready) .goat__mark::before{font-size:25vw}
+  .goat-feature .goat__tour,.goat-feature .goat__year{margin-top:14px;font-size:clamp(28px,9vw,46px);line-height:1;white-space:nowrap}
+  /* INDIA TOUR, saffron-to-green dots, 2025: one line, edge to edge with G.O.A.T */
+  .goat-feature .goat__year{flex:1 1 0;min-width:0;gap:0}
+  .goat-feature .goat__year::before{order:-2;flex:1 1 0;background-repeat:round}
+  .goat-feature .goat__year::after{order:-1;flex:1 1 0;margin-right:12px;background-repeat:round}
+
+  .goat-feature .goat__cities{display:block;margin-top:20px}
+  .goat-feature .goat__city{
+    display:grid;grid-template-columns:14px minmax(0,1fr) auto;grid-template-rows:auto auto;align-content:center;align-items:center;
+    column-gap:16px;min-height:74px;text-align:left;font-size:17px;line-height:1.1;
+    background:linear-gradient(currentColor,currentColor) 30px 0/100% 1px no-repeat;
+    background-image:linear-gradient(color-mix(in srgb,currentColor 18%,transparent),color-mix(in srgb,currentColor 18%,transparent))
+  }
+  .goat-feature .goat__node{grid-column:1;grid-row:1/3;width:14px;height:14px;margin:0}
+  .goat-feature .goat__city b{grid-column:2;grid-row:1/3;font-size:clamp(30px,9.4vw,44px);line-height:1;white-space:nowrap}
+  .goat-feature .goat__city time{grid-column:3;grid-row:1;margin:0;text-align:right;font-size:24px;line-height:1;white-space:nowrap}
+  .goat-feature .goat__city time + time{grid-row:2;margin-top:5px;font-size:16px;font-weight:700;letter-spacing:.02em}
+}
+</style>
 </head>
 <body>
 
