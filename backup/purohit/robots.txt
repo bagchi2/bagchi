@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /source/development/
-
-Sitemap: https://bagchi.org/sitemap.xml

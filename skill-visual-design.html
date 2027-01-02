@@ -1,0 +1,1328 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><script>
+/* Deployment settings. Page-specific settings; copied into each HTML file.
+   Fill these in before publishing your customized copy. Never put secrets here. */
+window.PORTFOLIO_CONFIG = {
+  // Public website domain.
+  siteUrl: "https://bagchi.net",
+  // WhatsApp number that receives enquiries: country code + number, digits only.
+  // Example for India: "919876543210"
+  whatsappNumber: "919874239816",
+  contactEmail: "soumadeepbagchi191@gmail.com",
+  contactName: "Soumadeep Bagchi",
+  // Add public HTTPS profile URLs here when available.
+  socialProfiles: { linkedin: "", naukri: "", indeed: "", behance: "" },
+  // Optional URL receiving URL-encoded form-name, subject, fit, budget_label, name,
+  // email, phone, service, currency, budget, timeline, client_type, website, project.
+  // e.g. "./send.php" or your own HTTPS handler. For Netlify Forms set "./".
+  enquiryEndpoint: "",
+  // Optional GA4 measurement ID. Leave blank unless you have your own GA4 ID.
+  analyticsId: "",
+  defaultCurrency: "INR", // auto, INR, USD, GBP
+  budgets: {
+    USD: ["$500", "Under $500", "$500 – $1,500", "$1,500 – $5,000", "$5,000 or more"],
+    GBP: ["£400", "Under £400", "£400 – £1,200", "£1,200 – £4,000", "£4,000 or more"],
+    INR: ["₹45,000", "Under ₹45,000", "₹45,000 – ₹1.25 lakh", "₹1.25 – ₹4 lakh", "₹4 lakh or more"]
+  }
+};
+
+</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#EEEAE6"><script>try{if(localStorage.getItem("soumadeep-mode")==="dark")document.documentElement.dataset.mode="dark"}catch(e){}</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&amp;display=swap"><title>Visual design | Soumadeep Bagchi, Kolkata</title><meta name="description" content="Explore Soumadeep Bagchi’s Visual design expertise, practical workflow, deliverables and FAQs. Based in Kolkata, India. Building a cohesive visual language across touchpoints."><meta name="keywords" content="visual designer portfolio, Visual design skills, Soumadeep Bagchi, Visual design portfolio, Visual design Kolkata, Graphic Design India"><meta name="author" content="Soumadeep Bagchi"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://bagchi.net/skill-visual-design.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Soumadeep Bagchi"><meta property="og:locale" content="en_IN"><meta property="og:title" content="Visual design | Soumadeep Bagchi, Kolkata"><meta property="og:description" content="Explore Soumadeep Bagchi’s Visual design expertise, practical workflow, deliverables and FAQs. Based in Kolkata, India. Building a cohesive visual language across touchpoints."><meta property="og:url" content="https://bagchi.net/skill-visual-design.html"><meta property="og:image" content="https://bagchi.net/assets/images/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Visual design | Soumadeep Bagchi, Kolkata"><meta name="twitter:description" content="Explore Soumadeep Bagchi’s Visual design expertise, practical workflow, deliverables and FAQs. Based in Kolkata, India. Building a cohesive visual language across touchpoints."><meta name="twitter:image" content="https://bagchi.net/assets/images/og.jpg"><link rel="icon" href="assets/images/favicon.ico"><style>
+:root{--sb-line:rgba(var(--fg-rgb,26,24,24),.16);--sb-muted:rgba(var(--fg-rgb,26,24,24),.7);--sb-soft:rgba(var(--fg-rgb,26,24,24),.055);--sb-ease:cubic-bezier(.2,.75,.2,1)}
+html[data-mode="dark"]{--sb-line:rgba(232,228,224,.18);--sb-muted:rgba(232,228,224,.72);--sb-soft:rgba(232,228,224,.055)}
+.sb-section{width:min(100%,1200px);margin:0 auto;padding:clamp(34px,6vw,86px) clamp(18px,4vw,50px);box-sizing:border-box;min-width:0;color:var(--foreground,#1a1818)}
+.sb-section h2{font-size:clamp(28px,4vw,48px);line-height:1.1;letter-spacing:-.045em;font-weight:680;margin:0 0 20px}
+.sb-section p{line-height:1.72;color:var(--sb-muted);margin:0 0 15px;font-size:clamp(14px,1.4vw,17px)}
+.sb-faq{max-width:900px}
+.sb-faq details{border-top:1px solid var(--sb-line);padding:0;transition:background .25s ease}
+.sb-faq details:last-of-type{border-bottom:1px solid var(--sb-line)}
+.sb-faq summary{cursor:pointer;padding:19px 45px 19px 2px;font-size:clamp(15px,1.55vw,19px);font-weight:620;line-height:1.5;list-style:none;position:relative}
+.sb-faq summary::-webkit-details-marker{display:none}
+.sb-faq summary:after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;transition:transform .3s var(--sb-ease)}
+.sb-faq details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+.sb-faq details p{padding:0 clamp(10px,3vw,30px) 18px 2px;margin:0}
+.sb-faq details[open] p{animation:sbIn .4s var(--sb-ease)}
+.sb-link,.sb-pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:100px;padding:12px 18px;min-height:44px;border:1px solid var(--sb-line);color:inherit;text-decoration:none;font-weight:600;font-size:14px;transition:background .3s,transform .3s var(--sb-ease),box-shadow .3s;max-width:100%}
+.sb-link:focus-visible,.sb-pill:focus-visible,.skill-tile:focus-visible,.sb-nav a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(hover:hover){.sb-link:hover,.sb-pill:hover,.pf-link:hover{transform:translateY(-3px);background:var(--sb-soft);box-shadow:0 14px 20px -18px currentColor}.sb-faq summary:hover{color:var(--foreground,#1a1818);opacity:1}.pf-card:hover{transform:translateY(-5px)}}
+@keyframes sbIn{from{opacity:.15;transform:translateY(9px)}to{opacity:1;transform:none}}
+.sb-inview{animation:sbIn .65s var(--sb-ease) both}
+.sb-profile-map{display:flex;gap:15px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:23px 0;border-block:1px solid var(--sb-line)}
+.sb-profile-map p{margin:3px 0 0;font-size:14px;color:var(--sb-muted)}
+.sb-profile-map a{flex:none}
+.sb-map-title{font-size:20px;letter-spacing:-.02em}
+@media(prefers-reduced-motion:reduce){.sb-inview,.sb-faq details[open] p{animation:none!important}.sb-link,.sb-pill,.skill-tile,.pf-link{transition:none!important;transform:none!important}}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px;overflow-x:clip}:root{--background:#EEEAE6;--foreground:#1A1818;--fg-rgb:26,24,24;--cord-shadow:.2;--accent:#785a45;color-scheme:light}html[data-mode="dark"]{--background:#1A1818;--foreground:#E8E4E0;--fg-rgb:232,228,224;--cord-shadow:.45;--accent:#d0b19a;color-scheme:dark}
+body{margin:0;color:var(--foreground);background:var(--background);font-family:Onest,system-ui,sans-serif;line-height:1.5;transition:background .35s,color .35s}a{color:inherit}button{font:inherit}
+.sb-nav{position:sticky;top:0;z-index:60;padding:12px clamp(17px,4vw,55px);display:flex;align-items:center;gap:16px;justify-content:space-between;background:color-mix(in srgb,var(--background) 90%,transparent);backdrop-filter:blur(15px);border-bottom:1px solid var(--sb-line);min-height:68px;padding-right:82px}
+.sb-brand{display:flex;align-items:center;gap:9px;font-weight:680;letter-spacing:-.04em;text-decoration:none;min-width:0}.sb-brand img{height:36px;width:36px;border-radius:50%;object-fit:cover}.sb-nav nav{display:flex;gap:18px;align-items:center}.sb-nav nav a{font-size:13px;font-weight:630;text-decoration:none;white-space:nowrap;transition:opacity .3s,transform .3s}.sb-nav nav a:hover{opacity:.66;transform:translateY(-2px)}
+.sb-wrap{width:min(100%,1150px);padding:clamp(30px,6vw,80px) clamp(17px,5vw,62px);margin:auto}.sb-crumb{font-size:13px;color:var(--sb-muted);display:flex;gap:7px;flex-wrap:wrap}.sb-crumb a{text-decoration:underline;text-underline-offset:3px}.sb-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,260px);gap:clamp(24px,4vw,70px);align-items:center;padding:clamp(30px,5vw,66px) 0 35px;border-bottom:1px solid var(--sb-line)}
+.sb-hero h1{margin:0 0 18px;font-size:clamp(37px,7.4vw,88px);line-height:.99;letter-spacing:-.075em;font-weight:660;overflow-wrap:anywhere}.sb-hero p{font-size:clamp(17px,2.1vw,22px);color:var(--sb-muted);line-height:1.55;margin:0 0 23px;max-width:65ch}.sb-hero .sb-photo{object-fit:cover;width:100%;aspect-ratio:4/5;border-radius:42% 42% 22px 22px;filter:grayscale(1);transition:filter .4s,transform .4s}.sb-hero .sb-photo:hover{filter:grayscale(0);transform:translateY(-5px)}.sb-actions{display:flex;flex-wrap:wrap;gap:8px}.sb-overview{padding:18px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-bottom:1px solid var(--sb-line)}.sb-overview span{display:block;font-size:12px;color:var(--sb-muted);margin:0 0 5px}.sb-overview strong{font-size:16px;font-weight:620;line-height:1.45;display:block;overflow-wrap:anywhere}
+.sb-article{padding:clamp(30px,5vw,70px) 0;max-width:790px;margin:auto}.sb-article h2,.sb-related h2{font-size:clamp(27px,4.4vw,45px);letter-spacing:-.045em;line-height:1.13;font-weight:650;margin:0 0 28px}.sb-article section{margin:0 0 30px;padding:0 0 15px;border-bottom:1px solid var(--sb-line)}.sb-article h3{font-size:clamp(19px,2.5vw,27px);font-weight:650;letter-spacing:-.035em;line-height:1.3;margin:0 0 13px}.sb-article p{font-size:clamp(15px,1.6vw,17px);line-height:1.8;color:var(--sb-muted);margin:0 0 15px}
+.sb-related{padding:20px 0 40px;border-bottom:1px solid var(--sb-line)}.sb-related-links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}.sb-footer{border-top:1px solid var(--sb-line);padding:35px clamp(17px,5vw,62px);display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.sb-footer nav{display:flex;gap:14px;flex-wrap:wrap}.sb-footer a{text-decoration:none;font-size:14px}.sb-footer a:hover{text-decoration:underline}.sb-section.sb-faq{padding:30px 0 65px;width:100%;margin:auto}.sb-footer p{margin:0;font-weight:650}
+@media(max-width:680px){.sb-nav{gap:8px;min-height:60px;padding-right:65px}.sb-brand span{display:none}.sb-nav nav{gap:12px;flex-wrap:wrap}.sb-nav nav a{font-size:12px}.sb-hero{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.sb-hero .sb-photo{width:100%;max-width:165px;align-self:center;aspect-ratio:1/1;border-radius:50%}.sb-overview{grid-template-columns:1fr;gap:10px}.sb-overview>div{border-bottom:1px solid var(--sb-line);padding:9px 0}.sb-overview>div:last-child{border-bottom:0}.sb-article section{margin-bottom:20px}.sb-hero h1{padding-right:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sb-hero .sb-photo,.sb-nav nav a{transition:none}}
+.cord{position:fixed;top:0;right:0;width:min(100%,340px);height:520px;z-index:70;pointer-events:none;overflow:hidden}
+.cord__cv{position:absolute;inset:0;width:100%;height:100%}
+.cord__hit{position:absolute;left:0;top:0;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;pointer-events:auto;touch-action:none;cursor:grab;-webkit-tap-highlight-color:transparent}
+.cord__hit:active,.cord.dragging .cord__hit{cursor:grabbing}
+.cord__hit:focus-visible{outline:2px solid var(--accent);outline-offset:-10px}
+.cord.dragging{cursor:grabbing}
+
+
+.cord__hit{background:transparent;border:0;color:inherit}.cord__hit:focus-visible{outline:2px solid var(--foreground,#666);outline-offset:-8px}.cord-fallback .cord__hit{width:44px;height:44px;top:110px;left:auto;right:14px;margin:0;background:#1a1818;color:white}.cord-fallback .cord__hit::before{content:"☾";font-size:20px}.cord{z-index:110;view-transition-name:cord}::view-transition-old(cord){display:none}::view-transition-new(cord){animation:none}.embed .cord{display:none}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://bagchi.net/#website","url":"https://bagchi.net/","name":"Soumadeep Bagchi Portfolio","publisher":{"@id":"https://bagchi.net/#soumadeep"},"inLanguage":"en-IN"},{"@type":"Person","@id":"https://bagchi.net/#soumadeep","name":"Soumadeep Bagchi","jobTitle":"Senior Creative Graphic Designer & Web Designer","description":"Kolkata-based graphic and web designer with 8+ years of experience, including stadium branding and campaign creatives for G.O.A.T. India Tour 2025.","image":"https://bagchi.net/assets/portraits/soumadeep-color.webp","url":"https://bagchi.net/","email":"soumadeepbagchi191@gmail.com","telephone":"+91 98742 39816","address":{"@type":"PostalAddress","addressLocality":"Kolkata","addressRegion":"West Bengal","addressCountry":"IN"},"knowsAbout":[{"@type":"DefinedTerm","name":"Graphic design","url":"https://bagchi.net/skill-graphic-design.html"},{"@type":"DefinedTerm","name":"Visual design","url":"https://bagchi.net/skill-visual-design.html"},{"@type":"DefinedTerm","name":"Adobe Photoshop","url":"https://bagchi.net/skill-adobe-photoshop.html"},{"@type":"DefinedTerm","name":"Adobe Illustrator","url":"https://bagchi.net/skill-adobe-illustrator.html"},{"@type":"DefinedTerm","name":"CorelDRAW","url":"https://bagchi.net/skill-coreldraw.html"},{"@type":"DefinedTerm","name":"Canva","url":"https://bagchi.net/skill-canva.html"},{"@type":"DefinedTerm","name":"Brand identity","url":"https://bagchi.net/skill-brand-identity.html"},{"@type":"DefinedTerm","name":"Social media creatives","url":"https://bagchi.net/skill-social-media-creatives.html"},{"@type":"DefinedTerm","name":"Printing & banner design","url":"https://bagchi.net/skill-printing-banner-design.html"},{"@type":"DefinedTerm","name":"Stadium branding","url":"https://bagchi.net/skill-stadium-branding.html"},{"@type":"DefinedTerm","name":"WordPress","url":"https://bagchi.net/skill-wordpress.html"},{"@type":"DefinedTerm","name":"Elementor","url":"https://bagchi.net/skill-elementor.html"},{"@type":"DefinedTerm","name":"Divi","url":"https://bagchi.net/skill-divi.html"},{"@type":"DefinedTerm","name":"WooCommerce","url":"https://bagchi.net/skill-woocommerce.html"},{"@type":"DefinedTerm","name":"eCommerce development","url":"https://bagchi.net/skill-ecommerce-development.html"},{"@type":"DefinedTerm","name":"Responsive web design","url":"https://bagchi.net/skill-responsive-web-design.html"},{"@type":"DefinedTerm","name":"User interface design","url":"https://bagchi.net/skill-user-interface-design.html"},{"@type":"DefinedTerm","name":"HTML","url":"https://bagchi.net/skill-html.html"},{"@type":"DefinedTerm","name":"CSS","url":"https://bagchi.net/skill-css.html"},{"@type":"DefinedTerm","name":"JavaScript","url":"https://bagchi.net/skill-javascript.html"},{"@type":"DefinedTerm","name":"PHP","url":"https://bagchi.net/skill-php.html"},{"@type":"DefinedTerm","name":"MySQL","url":"https://bagchi.net/skill-mysql.html"},{"@type":"DefinedTerm","name":"Video editing","url":"https://bagchi.net/skill-video-editing.html"},{"@type":"DefinedTerm","name":"Adobe Premiere Pro","url":"https://bagchi.net/skill-adobe-premiere-pro.html"},{"@type":"DefinedTerm","name":"Adobe After Effects","url":"https://bagchi.net/skill-adobe-after-effects.html"},{"@type":"DefinedTerm","name":"Wondershare Filmora","url":"https://bagchi.net/skill-wondershare-filmora.html"},{"@type":"DefinedTerm","name":"Visual effects","url":"https://bagchi.net/skill-visual-effects.html"},{"@type":"DefinedTerm","name":"Reels & promotional videos","url":"https://bagchi.net/skill-reels-promotional-videos.html"},{"@type":"DefinedTerm","name":"Search engine optimization (SEO)","url":"https://bagchi.net/skill-search-engine-optimization-seo.html"},{"@type":"DefinedTerm","name":"Keyword research","url":"https://bagchi.net/skill-keyword-research.html"},{"@type":"DefinedTerm","name":"Google Analytics","url":"https://bagchi.net/skill-google-analytics.html"},{"@type":"DefinedTerm","name":"Google Maps","url":"https://bagchi.net/skill-google-maps.html"},{"@type":"DefinedTerm","name":"Google AdSense","url":"https://bagchi.net/skill-google-adsense.html"},{"@type":"DefinedTerm","name":"Digital marketing","url":"https://bagchi.net/skill-digital-marketing.html"},{"@type":"DefinedTerm","name":"Social media marketing","url":"https://bagchi.net/skill-social-media-marketing.html"},{"@type":"DefinedTerm","name":"Blogging","url":"https://bagchi.net/skill-blogging.html"},{"@type":"DefinedTerm","name":"Website management","url":"https://bagchi.net/skill-website-management.html"},{"@type":"DefinedTerm","name":"Website troubleshooting","url":"https://bagchi.net/skill-website-troubleshooting.html"},{"@type":"DefinedTerm","name":"Website optimization","url":"https://bagchi.net/skill-website-optimization.html"},{"@type":"DefinedTerm","name":"Website analysis","url":"https://bagchi.net/skill-website-analysis.html"},{"@type":"DefinedTerm","name":"cPanel","url":"https://bagchi.net/skill-cpanel.html"},{"@type":"DefinedTerm","name":"Linux server management","url":"https://bagchi.net/skill-linux-server-management.html"},{"@type":"DefinedTerm","name":"Cloudflare","url":"https://bagchi.net/skill-cloudflare.html"},{"@type":"DefinedTerm","name":"DNS management","url":"https://bagchi.net/skill-dns-management.html"},{"@type":"DefinedTerm","name":"Google Workspace","url":"https://bagchi.net/skill-google-workspace.html"},{"@type":"DefinedTerm","name":"Email migration","url":"https://bagchi.net/skill-email-migration.html"},{"@type":"DefinedTerm","name":"WordPress hacked website recovery","url":"https://bagchi.net/skill-wordpress-hacked-website-recovery.html"},{"@type":"DefinedTerm","name":"Team leadership","url":"https://bagchi.net/skill-team-leadership.html"},{"@type":"DefinedTerm","name":"Team management","url":"https://bagchi.net/skill-team-management.html"},{"@type":"DefinedTerm","name":"Teamwork","url":"https://bagchi.net/skill-teamwork.html"},{"@type":"DefinedTerm","name":"Team building","url":"https://bagchi.net/skill-team-building.html"},{"@type":"DefinedTerm","name":"Teaching","url":"https://bagchi.net/skill-teaching.html"},{"@type":"DefinedTerm","name":"Interviewing","url":"https://bagchi.net/skill-interviewing.html"},{"@type":"DefinedTerm","name":"Quality checking","url":"https://bagchi.net/skill-quality-checking.html"},{"@type":"DefinedTerm","name":"Virtual assistance","url":"https://bagchi.net/skill-virtual-assistance.html"}],"knowsLanguage":["Bengali","Hindi","English"],"worksFor":{"@type":"Organization","name":"RT Network Solutions Pvt. Ltd."},"alumniOf":[{"@type":"EducationalOrganization","name":"Govt. ITI Daspur-II Running under PTP"},{"@type":"EducationalOrganization","name":"Arena Animation Kankurgachi"},{"@type":"EducationalOrganization","name":"Belghoria Bhairab Ganguly"},{"@type":"EducationalOrganization","name":"Belghoria Deshapriya Vidyaniketan Boys High School"},{"@type":"EducationalOrganization","name":"Usumpur Adarsha Uchcha Vidyalaya (Estd. 1950)"}],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Web Designer","credentialCategory":"Certificate","recognizedBy":{"@type":"Organization","name":"Arena Multimedia"},"dateCreated":"2017-12"},{"@type":"EducationalOccupationalCredential","name":"Graphics Design Certification","credentialCategory":"Certificate","recognizedBy":{"@type":"Organization","name":"Arena Multimedia"},"dateCreated":"2017-12"}],"mainEntityOfPage":{"@id":"https://bagchi.net/#profile"}},{"@type":"WebPage","@id":"https://bagchi.net/skill-visual-design.html#page","url":"https://bagchi.net/skill-visual-design.html","name":"Visual design | Soumadeep Bagchi, Kolkata","description":"Explore Soumadeep Bagchi’s Visual design expertise, practical workflow, deliverables and FAQs. Based in Kolkata, India. Building a cohesive visual language across touchpoints.","isPartOf":{"@id":"https://bagchi.net/#website"},"about":{"@id":"https://bagchi.net/#soumadeep"},"inLanguage":"en-IN","breadcrumb":{"@id":"https://bagchi.net/skill-visual-design.html#breadcrumb"}},{"@type":"Article","@id":"https://bagchi.net/skill-visual-design.html#article","headline":"Practical guide to Visual design","description":"Explore Soumadeep Bagchi’s Visual design expertise, practical workflow, deliverables and FAQs. Based in Kolkata, India. Building a cohesive visual language across touchpoints.","mainEntityOfPage":{"@id":"https://bagchi.net/skill-visual-design.html#page"},"publisher":{"@id":"https://bagchi.net/#soumadeep"},"image":"https://bagchi.net/assets/images/og.jpg","inLanguage":"en-IN","wordCount":1417,"about":{"@type":"DefinedTerm","name":"Visual design","url":"https://bagchi.net/skill-visual-design.html"}},{"@type":"DefinedTerm","@id":"https://bagchi.net/skill-visual-design.html#capability","name":"Visual design","description":"Building a cohesive visual language across touchpoints","url":"https://bagchi.net/skill-visual-design.html"},{"@type":"BreadcrumbList","@id":"https://bagchi.net/skill-visual-design.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bagchi.net/"},{"@type":"ListItem","position":2,"name":"Visual design","item":"https://bagchi.net/skill-visual-design.html"}]},{"@type":"FAQPage","@id":"https://bagchi.net/skill-visual-design.html#faq","mainEntity":[{"@type":"Question","name":"What does Visual design involve?","acceptedAnswer":{"@type":"Answer","text":"It focuses on building a cohesive visual language across touchpoints. Depending on the project, it may involve interface visuals, campaign systems and design guides. The exact scope is agreed from the brief."}},{"@type":"Question","name":"What information is needed before starting Visual design work?","acceptedAnswer":{"@type":"Answer","text":"Provide existing brand palette, type system, audience and references. Clear requirements and permission to use any supplied material make the initial review more effective."}},{"@type":"Question","name":"How do you approach Visual design?","acceptedAnswer":{"@type":"Answer","text":"The workflow covers color relationships and tonal contrast, then consistent spacing and rhythm, and finally image direction and layout conventions. The order may change according to the assignment."}},{"@type":"Question","name":"What can I expect to receive?","acceptedAnswer":{"@type":"Answer","text":"The expected deliverable is visual system with reusable components and usage notes. The final format, ownership and any editable files should be agreed in advance."}},{"@type":"Question","name":"Can Visual design be combined with your other skills?","acceptedAnswer":{"@type":"Answer","text":"Yes, where useful it can be combined with related design, web, video or operational skills. For projects involving interface visuals, campaign systems and design guides, the scope should clarify how each part fits together."}},{"@type":"Question","name":"What is a practical example of Visual design?","acceptedAnswer":{"@type":"Answer","text":"An illustrative example is a corporate site and its campaign need to feel connected without repeating identical layouts. This requires careful requirements, output review and alignment with the actual use context."}},{"@type":"Question","name":"How is the quality of the work checked?","acceptedAnswer":{"@type":"Answer","text":"I would use agreed criteria such as recognition, navigation clarity and consistency. The check should examine the final result in its intended context."}},{"@type":"Question","name":"What common mistake should be avoided?","acceptedAnswer":{"@type":"Answer","text":"Visual polish without clear hierarchy creates confusion; verify contrast and direction. Keep the original brief available and check the result before delivery."}},{"@type":"Question","name":"Can existing assets or systems be used?","acceptedAnswer":{"@type":"Answer","text":"Usually, if their format, permissions and quality are suitable. I would review them against the needs of interface visuals, campaign systems and design guides rather than assume every existing asset is ready."}},{"@type":"Question","name":"How long will the work take?","acceptedAnswer":{"@type":"Answer","text":"Timing depends on completeness of existing brand palette, type system, audience and references, complexity, revision needs and availability. An estimate should be agreed after reviewing the actual requirements."}},{"@type":"Question","name":"How do I request a quote?","acceptedAnswer":{"@type":"Answer","text":"Contact me through the portfolio with a concise brief for Visual design, required deliverables and preferred deadline. Pricing depends on the confirmed scope."}}]}]}</script>
+<style id="sb-microinteractions">
+/* Shared, lightweight motion layer — leaves the canvas, doors and original scene animations independent. */
+:where(.chip,.pill,.rn__menu,.rn__pclose,.sf__btn,.sf__ghost,.pf-link,.pf-tabs button,.skill-controls button,.tour__city,.sb-link,.sb-pill){transition:transform .34s cubic-bezier(.2,.75,.22,1),box-shadow .34s ease,background-color .32s ease,color .32s ease,border-color .32s ease}
+.pf-card,.pf-preview,.pf-detail-list article,.pf-social article,.sb-faq summary,.sb-overview>div{transition:background-color .3s ease,color .3s ease,transform .38s cubic-bezier(.2,.75,.22,1),box-shadow .38s ease}
+.pf-preview{overflow:hidden}
+:where(.chip,.pill,.rn__menu,.rn__pclose,.sf__btn,.sf__ghost,.pf-link,.pf-tabs button,.skill-controls button,.tour__city,.sb-link,.sb-pill):focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:where(.sb-crumb,.sb-footer nav,.sf__legal) a{text-underline-offset:4px;text-decoration-thickness:1px}
+@media(hover:hover) and (pointer:fine){
+  :where(.chip,.pill,.rn__menu,.rn__pclose,.sf__btn,.sf__ghost,.pf-tabs button,.tour__city):hover{transform:translateY(-3px);box-shadow:0 12px 24px -18px currentColor}
+  :where(.chip,.pill,.rn__menu,.sf__btn,.pf-link,.pf-tabs button,.sb-link,.sb-pill):hover svg{transform:translate(2px,-2px)}
+  :where(.chip,.pill,.rn__menu,.sf__btn,.pf-link,.pf-tabs button,.sb-link,.sb-pill) svg{transition:transform .34s cubic-bezier(.2,.75,.22,1)}
+  .pf-card:hover .pf-preview{transform:scale(1.018)}
+  .pf-detail-list article:hover,.pf-social article:hover,.sb-overview>div:hover,.sb-faq summary:hover{background-color:color-mix(in srgb,currentColor 4%,transparent)}
+  .pf-detail-list article:hover h4,.pf-social article:hover h3{transform:translateX(3px)}
+  .pf-detail-list h4,.pf-social h3{transition:transform .32s cubic-bezier(.2,.75,.22,1)}
+  :where(.sb-footer nav,.sb-crumb,.sf__legal) a:hover{text-decoration:underline;text-underline-offset:5px;opacity:.8}
+}
+@media(prefers-reduced-motion:reduce){
+  :where(.chip,.pill,.rn__menu,.rn__pclose,.sf__btn,.sf__ghost,.pf-link,.pf-tabs button,.skill-controls button,.tour__city,.sb-link,.sb-pill,.pf-card,.pf-preview,.pf-detail-list article,.pf-social article,.sb-faq summary,.sb-overview>div,.pf-detail-list h4,.pf-social h3){transition:none!important;transform:none!important}
+}
+</style>
+<style id="homepage-chrome">:root{
+  --background:#E8E4E0; --foreground:#1A1818; --ink:#1A1818;
+  --muted:#857878; --subtle:#B5A8A8; --line:#D5CDCA;
+  --surface:#DED8D4; --surface-2:#D3CBC8;
+  --accent:#6B5C5C; --accent-from:#C4B0B0; --accent-to:#6B5C5C;
+  --hero-from:#EEEAE6; --hero-mid:#E8E4E0; --hero-to:#D8CDCA;
+  --radius-pill:9999px; --radius-card:2rem; --radius-card-sm:1.25rem; --radius-control:.875rem;
+  --text-watermark:13rem; --container-shell:88rem;
+  --font:'Onest',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --e-line:cubic-bezier(.215,.61,.355,1);
+  --e-spring:cubic-bezier(.22,1,.36,1);
+  --e-soft:cubic-bezier(.16,1,.3,1);
+  --e-snap:cubic-bezier(.2,.8,.2,1);
+  --bar-h:3.5rem;
+  --gut-lg:5.5rem;   /* one side margin for nav, headline, chips and portrait */
+  /* mode-dependent tokens (light) */
+  --fg-rgb:26,24,24;
+  --chip-bg:rgba(242,238,235,.5); --chip-bg-h:rgba(242,238,235,.85); --chip-line:rgba(196,176,176,.45);
+  --btn-bg:#1A1818; --btn-fg:#E8E4E0; --btn-badge-bg:#E8E4E0; --btn-badge-fg:#1A1818;
+  --outline-h:rgba(196,176,176,.18);
+  --vig:rgba(240,236,232,.35);
+  --panel:#F0ECE9; --field:rgba(196,176,176,.12); --scrim:rgba(var(--fg-rgb),.3);
+  --cord-shadow:.2;
+  color-scheme:light;
+}
+/* dark mode: charcoal, a step above pure black */
+html[data-mode="dark"]{
+  --background:#1A1818; --foreground:#E8E4E0; --fg-rgb:232,228,224;
+  --line:rgba(196,176,176,.16); --surface:#252121; --surface-2:#302A2A;
+  --chip-bg:rgba(196,176,176,.06); --chip-bg-h:rgba(196,176,176,.12); --chip-line:rgba(196,176,176,.16);
+  --btn-bg:#E8E4E0; --btn-fg:#1A1818; --btn-badge-bg:#1A1818; --btn-badge-fg:#E8E4E0;
+  --outline-h:rgba(196,176,176,.08);
+  --vig:rgba(0,0,0,.22);
+  --panel:#221F1F; --field:rgba(196,176,176,.06); --scrim:rgba(0,0,0,.55);
+  --cord-shadow:.55;
+  color-scheme:dark;
+}
+
+/* Identical homepage chrome, independent of existing room-specific CSS. */
+:where(.hdr,.navm,.modal,.xp-faq,.sfw,.totop){font-family:var(--font);line-height:normal}
+:where(.hdr,.navm,.modal,.xp-faq,.sfw,.totop) *{box-sizing:border-box;margin:0;padding:0}
+:where(.hdr,.navm,.modal,.xp-faq,.sfw,.totop) a{color:inherit;text-decoration:none}
+:where(.hdr,.navm,.modal,.xp-faq,.sfw,.totop) button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:where(.hdr,.navm,.modal,.xp-faq,.sfw,.totop) ul{list-style:none}
+:where(.hdr,.navm,.modal,.xp-faq,.sfw,.totop) svg{display:block;width:1em;height:1em;flex:none}
+[hidden]{display:none!important}
+.tnum{font-variant-numeric:tabular-nums}
+body.portfolio-inner{font-family:var(--font);background:var(--background);color:var(--foreground);padding-top:var(--header-space,90px);overflow-x:clip}
+html{font-size:16px;scroll-padding-top:calc(var(--nav-h,72px) + 12px)}
+/* ---------- adaptive rem grid ---------- */
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}}
+
+.shell{max-width:var(--container-shell);margin-inline:auto;padding-inline:1.25rem;width:100%}
+@media (min-width:640px){.shell{padding-inline:2rem}}
+@media (min-width:1024px){.shell{padding-inline:var(--gut-lg)}}
+
+/* ---------- skip link ---------- */
+.skip{position:absolute;left:-9999px;top:auto}
+.skip:focus{position:fixed;left:1rem;top:1rem;z-index:60;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius-control);background:var(--ink);padding:.5rem 1rem;font-size:.875rem;color:#fff}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;inset-inline:0;top:0;z-index:50;transition:background .35s ease,box-shadow .35s ease,opacity .35s ease,translate .45s var(--e-soft);--from:translateY(-14px);--d:150ms;--ease:var(--e-spring)}
+.hdr.stuck{background:var(--background);box-shadow:0 1px 0 rgba(var(--fg-rgb),.08)}
+.hdr.stuck .hdr__in{padding-block:.85rem}
+.hdr.away{opacity:0;translate:0 -100%;pointer-events:none}
+.hdr__in{transition:padding .35s ease;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1.25rem}
+@media (min-width:640px){.hdr__in{padding-block:1.5rem}}
+.brand{display:flex;align-items:center;gap:.5rem;font-size:1.375rem;font-weight:600;letter-spacing:-.01em}
+.brand svg{font-size:1.5rem;color:var(--accent)}
+.hdr nav{flex:1;min-width:0}
+.nav{display:none}
+@media (min-width:1200px){.nav{display:flex;gap:1.4rem;font-size:1rem;white-space:nowrap}.menu-btn{display:none}}
+
+/* small screens: clock on the left, menu on the right, the pull cord hangs between them */
+@media (max-width:1199.98px){.hdr nav{display:none}.hdr__right{flex:1;justify-content:space-between}}
+
+.nav button{display:block}
+.nav button>span{display:inline-flex;align-items:center;gap:.25rem;opacity:.8}
+.caret{font-size:.75rem;opacity:.6}
+.hdr__right{display:flex;align-items:center;gap:.75rem}
+.chip{border:1px solid var(--chip-line);background:var(--chip-bg);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border-radius:var(--radius-control)}
+.clock{display:flex;flex:none;white-space:nowrap;align-items:center;gap:.75rem;padding:.6rem .9rem;font-size:.875rem;color:rgba(var(--fg-rgb),.7)}
+.clock__ds{display:none;font-weight:500}
+
+@media (max-width:767.98px){.clock{gap:.5rem;padding:.55rem .8rem;font-size:.8125rem}.clock__date,.clock__sep{display:none}.clock .clock__time{min-width:0}}
+/* phones and tablets: menu on the left, local time on the right */
+@media (max-width:1199.98px){.menu-btn{order:-1}}
+.clock__lbl{color:rgba(var(--fg-rgb),.66)}
+.clock__time{min-width:4rem;font-weight:500;color:var(--foreground)}
+.clock__sep{color:rgba(var(--fg-rgb),.3)}
+.clock__date{font-weight:500}
+.menu-btn{transition:background .25s}
+.menu-btn:hover{background:var(--chip-bg-h)}
+.menu-btn>span{display:flex;align-items:center;gap:.5rem;padding:.6rem 1.1rem;font-size:.875rem;font-weight:500;text-transform:uppercase;letter-spacing:.05em}
+.menu-btn svg{font-size:1rem}
+.menu-btn .word{display:none}
+@media (min-width:640px){.menu-btn .word{display:inline}}
+
+.pill{display:inline-block;border-radius:9999px}
+.pill__in{display:inline-flex;align-items:center;gap:.75rem;border-radius:9999px;font-size:.875rem;font-weight:500;padding:.875rem 1.75rem;white-space:nowrap}
+.pill--arrow .pill__in{padding:.375rem .375rem .375rem 1.5rem}
+.pill--dark .pill__in{background:var(--btn-bg);color:var(--btn-fg)}
+.pill--light .pill__in{background:var(--surface);color:var(--foreground)}
+.pill--outline .pill__in{border:1px solid var(--line);background:transparent;color:var(--foreground)}
+.pill--outline:hover .pill__in{background:var(--outline-h)}
+.pill__badge{width:2.25rem;height:2.25rem;display:grid;place-items:center;border-radius:9999px;font-size:1rem;background:var(--ink);color:#fff}
+.pill--dark .pill__badge{background:var(--btn-badge-bg);color:var(--btn-badge-fg)}
+
+/* ---------- nav overlay ---------- */
+.navm{position:fixed;inset:0;z-index:115;display:flex;flex-direction:column;background:var(--ink);color:#fff;opacity:0;transition:opacity .45s var(--e-spring)}
+.navm.open{opacity:1}
+.navm__top{display:flex;align-items:center;justify-content:space-between;padding-block:1.25rem}
+@media (min-width:640px){.navm__top{padding-block:1.5rem}}
+.navm__top .brand svg{color:var(--accent-from)}
+.close-btn{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.15);border-radius:var(--radius-control);padding:.5rem 1rem;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.05em;color:rgba(255,255,255,.7);transition:border-color .25s,color .25s}
+.close-btn:hover{border-color:rgba(255,255,255,.4);color:#fff}
+.close-btn svg{font-size:.875rem}
+.navm__nav{flex:1;display:flex;flex-direction:column;justify-content:center}
+.navm__nav ul{display:flex;flex-direction:column;gap:.25rem}
+.navm__item{display:flex;align-items:baseline;gap:1rem;width:100%;padding-block:.5rem;text-align:left;font-size:2.25rem;font-weight:600;letter-spacing:-.02em;transform:translateY(1rem);opacity:0;transition:all .5s ease-out;transition-delay:var(--d,0ms)}
+.navm.open .navm__item{transform:none;opacity:1}
+.navm__item small{font-size:1rem;font-weight:400;color:rgba(255,255,255,.3);transition:color .3s}
+.navm__item span{color:rgba(255,255,255,.7);transition:color .3s}
+.navm__item:hover small{color:var(--accent-from)}
+.navm__item:hover span{color:#fff}
+@media (min-width:640px){.navm__item{font-size:3.75rem}}
+.navm__bot{display:flex;flex-direction:column;gap:.75rem;border-top:1px solid rgba(255,255,255,.1);padding-block:1.5rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.025em;color:rgba(255,255,255,.45)}
+@media (min-width:640px){.navm__bot{flex-direction:row;justify-content:space-between;align-items:center}}
+.navm__bot button{text-align:left;text-transform:uppercase;letter-spacing:.025em;color:rgba(255,255,255,.7)}
+.navm__bot button:hover{color:#fff;text-decoration:underline}
+
+/* ---------- request modal ---------- */
+.modal{position:fixed;inset:0;z-index:110;display:flex;align-items:flex-end;justify-content:center;padding:1rem;background:var(--scrim);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);opacity:0;transition:opacity .4s var(--e-spring)}
+@media (min-width:640px){.modal{align-items:center}}
+.modal.open{opacity:1}
+.modal__panel{position:relative;width:100%;max-width:32rem;max-height:calc(100dvh - 2rem);overflow:auto;border-radius:var(--radius-card);background:var(--panel);padding:1.5rem;
+  box-shadow:0 0 0 1px var(--line),0 25px 50px -12px rgba(0,0,0,.25);transform:translateY(28px);opacity:0;transition:transform .55s var(--e-spring),opacity .45s var(--e-spring)}
+.modal.open .modal__panel{transform:none;opacity:1}
+.modal.closing .modal__panel{transform:translateY(18px);opacity:0}
+@media (min-width:640px){.modal__panel{padding:2rem}}
+.x-btn{position:absolute;right:1rem;top:1rem;width:2.25rem;height:2.25rem;display:grid;place-items:center;border-radius:9999px;background:var(--surface);color:rgba(var(--fg-rgb),.6);font-size:.9rem;transition:background .2s,color .2s}
+.x-btn:hover{background:var(--surface-2);color:var(--foreground)}
+.mhead{margin-bottom:1.5rem;display:flex;flex-direction:column;gap:.375rem}
+.mhead p{display:inline-flex;align-items:center;gap:.5rem;font-size:.875rem;font-weight:500;color:rgba(var(--fg-rgb),.6)}
+.mhead p::before{content:"";width:.375rem;height:.375rem;border-radius:9999px;background:var(--accent)}
+.mhead h2,.msuccess h2{font-size:1.5rem;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+@media (min-width:640px){.mhead h2{font-size:1.875rem}}
+.mform{display:flex;flex-direction:column;gap:1rem}
+.mform label{display:flex;flex-direction:column;gap:.4rem}
+.mform label>span{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.025em;color:rgba(var(--fg-rgb),.5)}
+.mform input,.mform textarea{width:100%;border:1px solid var(--line);background:var(--field);border-radius:var(--radius-control);padding:.75rem 1rem;font:inherit;font-size:.875rem;color:var(--foreground);outline:none;transition:border-color .2s,background .2s}
+.mform textarea{resize:none}
+.mform input:focus,.mform textarea:focus{border-color:rgba(var(--fg-rgb),.3);background:var(--panel)}
+.mform__bot{margin-top:.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.mform__bot small{font-size:.75rem;color:rgba(var(--fg-rgb),.45)}
+.msuccess{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem;padding-block:2rem}
+.msuccess__badge{width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:9999px;background:var(--ink);color:var(--accent-from);font-size:1.5rem}
+.msuccess p{max-width:34ch;font-size:.875rem;color:rgba(var(--fg-rgb),.72)}
+.msuccess__alt{font-size:.8125rem!important}.msuccess__alt a{color:var(--foreground);text-decoration:underline;text-underline-offset:.2em}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.mform__hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+/* enquiry questionnaire */
+.qz__min{font-size:.8125rem;color:rgba(var(--fg-rgb),.62)}.qz__min b{color:var(--foreground);font-weight:600}
+.qz__top{display:flex;align-items:center;gap:.75rem;font-size:.75rem;font-weight:600;color:rgba(var(--fg-rgb),.55);font-variant-numeric:tabular-nums}
+.qz__bar{flex:1;height:.25rem;border-radius:99px;background:var(--line);overflow:hidden}
+.qz__bar i{display:block;height:100%;width:20%;background:var(--foreground);border-radius:inherit;transition:width .45s var(--e-spring)}
+.qz{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:.5rem}
+.qz[hidden]{display:none}
+.qz legend{padding:0;margin-bottom:.75rem;font-size:1.125rem;font-weight:600;letter-spacing:-.01em;outline:none}
+.mform label.qc{position:relative;flex-direction:row;align-items:center;gap:.75rem;min-height:3rem;padding:.7rem 1rem;border:1px solid var(--line);border-radius:var(--radius-control);background:var(--field);cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s}
+.mform label.qc:hover{border-color:rgba(var(--fg-rgb),.3)}
+.mform label.qc>span{font-size:.9375rem;font-weight:500;text-transform:none;letter-spacing:0;color:var(--foreground)}
+.mform label.qc::before{content:"";flex:none;width:1.125rem;height:1.125rem;border-radius:50%;border:1.5px solid rgba(var(--fg-rgb),.45);box-sizing:border-box;transition:border .2s}
+.mform label.qc input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.mform label.qc:has(input:checked){border-color:var(--foreground);background:var(--panel);box-shadow:0 0 0 1px var(--foreground)}
+.mform label.qc:has(input:checked)::before{border:5px solid var(--foreground)}
+.mform label.qc:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.mform label.qc--q>span{color:rgba(var(--fg-rgb),.7);font-weight:400}
+.cur{display:flex;gap:.25rem;align-self:flex-start;padding:.25rem;margin-bottom:.25rem;border-radius:99px;background:var(--surface)}
+.mform .cur label{position:relative;flex-direction:row;gap:0}
+.mform .cur input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.mform .cur span{display:inline-flex;align-items:center;min-height:2.25rem;padding:0 .9rem;border-radius:99px;font-size:.8125rem;font-weight:600;text-transform:none;letter-spacing:0;color:rgba(var(--fg-rgb),.62);cursor:pointer;transition:background .2s,color .2s}
+.mform .cur input:checked+span{background:var(--panel);color:var(--foreground);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.mform .cur input:focus-visible+span{outline:2px solid var(--accent);outline-offset:1px}
+.mform label>span em{font-style:normal;text-transform:none;letter-spacing:0;opacity:.75}
+.qz__err{margin:0;min-height:1.25rem;font-size:.8125rem;font-weight:500;color:#B3412F}
+html[data-mode="dark"] .qz__err{color:#F08A78}
+.qz__err:empty{min-height:0}
+.qz__back{min-height:2.75rem;padding:0 1.1rem;border-radius:99px;border:1px solid var(--line);font-size:.875rem;font-weight:600;color:var(--foreground);transition:background .2s}
+.qz__back:hover{background:var(--surface)}
+.qz__back[hidden]{display:none}
+#mBack:not([hidden])+small{display:none}
+.qz__stopbtns{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+
+/* ---------- footer ---------- */
+/* the footer slides up over the last 32px of the section above, so its rounded corners show that
+   section's real background (gradients and glows included) instead of a flat patch of colour */
+.sfw{position:relative;z-index:2;background:transparent;margin-top:-32px}
+.sfw--dark .sf{box-shadow:inset 0 1px 0 rgba(232,228,224,.12)}
+.sf{--sf-bg:#1A1818;--sf-fg:#E8E4E0;--sf-rgb:232,228,224;--sf-acc:#C4B0B0;position:relative;z-index:2;background:var(--sf-bg);color:var(--sf-fg);
+  border-radius:2rem 2rem 0 0;overflow:hidden;font-family:'Onest',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
+html[data-mode="dark"] .sf{--sf-bg:#0F0E0E;box-shadow:inset 0 1px 0 rgba(232,228,224,.1)}
+.sf__in{max-width:88rem;margin:0 auto;padding:5.5rem 1.25rem 1.5rem}
+@media (min-width:1024px){.sf__in{padding:7rem 5.5rem 1.75rem}}
+html,body{overscroll-behavior-y:none}
+html{background:#1A1818}html[data-mode="dark"]{background:#0F0E0E}
+body{margin:0}
+.sf{margin-bottom:0}
+.sf__eye{display:inline-flex;align-items:center;gap:.6rem;font-size:.8125rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(var(--sf-rgb),.6)}
+.sf__eye i{width:.5rem;height:.5rem;border-radius:50%;background:#8FBF7A;box-shadow:0 0 0 0 rgba(143,191,122,.6);animation:sfPulse 2.2s ease-out infinite}
+@keyframes sfPulse{70%{box-shadow:0 0 0 .55rem rgba(143,191,122,0)}100%{box-shadow:0 0 0 0 rgba(143,191,122,0)}}
+.sf__h{margin:1.4rem 0 1.25rem;font-size:clamp(2.75rem,7.5vw,6.5rem);font-weight:600;line-height:.95;letter-spacing:-.035em}
+.sf__h span{display:block;color:rgba(var(--sf-rgb),.42)}
+.sf__p{max-width:46ch;font-size:1.0625rem;line-height:1.6;color:rgba(var(--sf-rgb),.7)}
+.sf__cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.25rem}
+.sf__btn{display:inline-flex;align-items:center;gap:.8rem;height:3.5rem;padding:0 .55rem 0 1.6rem;border:0;border-radius:999px;background:var(--sf-fg);color:var(--sf-bg);
+  font:inherit;font-size:1rem;font-weight:600;cursor:pointer;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.sf__btn b{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--sf-bg);color:var(--sf-fg)}
+.sf__btn svg{width:1.05rem;height:1.05rem;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.sf__btn:hover{transform:translateY(-2px)}.sf__btn:hover svg{transform:translateX(3px)}
+.sf__ghost{display:inline-flex;align-items:center;height:3.5rem;padding:0 1.5rem;border-radius:999px;border:1px solid rgba(var(--sf-rgb),.2);background:none;color:var(--sf-fg);
+  font:inherit;font-size:1rem;font-weight:500;cursor:pointer;transition:background .25s}
+.sf__ghost:hover{background:rgba(var(--sf-rgb),.07)}
+.sf__cols a{overflow-wrap:anywhere}
+.sf__cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.25rem 1.5rem;margin-top:5rem;padding-top:2.5rem;border-top:1px solid rgba(var(--sf-rgb),.12)}
+@media (min-width:768px){.sf__cols{grid-template-columns:2fr 1fr 1fr}}
+.sf__cols h3{margin-bottom:1rem;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(var(--sf-rgb),.66)}
+.sf__cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+@media (pointer:coarse),(max-width:767.98px){.sf__cols ul{gap:0}.sf__cols button,.sf__cols a,.sf__bot button{min-height:44px;min-width:44px;display:inline-flex;align-items:center}.sf__cols li.st{min-height:32px;display:flex;align-items:center}}
+.sf__cols button,.sf__cols a{padding:0;border:0;background:none;color:rgba(var(--sf-rgb),.85);font:inherit;font-size:.9375rem;font-weight:500;cursor:pointer;text-align:left;text-decoration:none;transition:color .2s}
+.sf__cols button:hover,.sf__cols a:hover{color:#fff}
+.sf__cols li.st{font-size:.9375rem;color:rgba(var(--sf-rgb),.85)}
+.sf__cols .work{display:grid;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr));gap:.6rem 1.5rem}
+.sf__in{position:relative;z-index:1}
+/* the name runs the full width of the footer, edge to edge, behind the links and the bottom line */
+.sf__word{position:absolute;left:0;right:0;bottom:0;z-index:0;margin:0;padding:0 1.2vw;font-size:var(--wf,15vw);font-weight:700;line-height:.74;letter-spacing:-.055em;
+  color:rgba(var(--sf-rgb),.17);user-select:none;pointer-events:none;white-space:nowrap;text-align:center;transform:translateY(.05em)}
+.sf__word span{display:inline-block}
+.sf__word .short{display:none}
+@media (max-width:767.98px){.sf__word .full{display:none}.sf__word .short{display:inline-block}}
+
+.sf__bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;margin-top:1.75rem;font-size:.8125rem;color:rgba(var(--sf-rgb),.68)}
+.sf__bot button{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}.sf__bot button:hover{color:var(--sf-fg)}
+.sf__legal a{color:inherit;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:rgba(var(--sf-rgb),.35)}.sf__legal a:hover{color:var(--sf-fg)}
+@media (pointer:coarse),(max-width:767.98px){.sf__legal a{min-height:44px;display:inline-flex;align-items:center}}
+@media (prefers-reduced-motion:reduce){.sf__eye i{animation:none}}
+/* ---------- floating back-to-top ---------- */
+.totop{--tt-bg:#1A1818;--tt-fg:#E8E4E0;--tt-ring:232,228,224;position:fixed;right:max(1.25rem,env(safe-area-inset-right));bottom:max(1.25rem,env(safe-area-inset-bottom));z-index:60;
+  display:grid;place-items:center;width:3.25rem;height:3.25rem;padding:0;border:0;border-radius:50%;background:var(--tt-bg);color:var(--tt-fg);cursor:pointer;
+  box-shadow:0 10px 30px -10px rgba(0,0,0,.45),0 0 0 1px rgba(var(--tt-ring),.14);
+  opacity:0;visibility:hidden;transform:translateY(.75rem) scale(.9);
+  transition:opacity .35s ease,visibility 0s linear .35s,transform .45s cubic-bezier(.16,1,.3,1),background .3s ease,color .3s ease,box-shadow .3s ease}
+.totop.show{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.totop[data-on="dark"]{--tt-bg:#E8E4E0;--tt-fg:#1A1818;--tt-ring:26,24,24}
+.totop svg.ar{width:1.15rem;height:1.15rem;transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.totop svg.ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}
+.totop .ring circle{fill:none;stroke:currentColor;stroke-width:2;opacity:.85;stroke-dasharray:var(--len);stroke-dashoffset:calc(var(--len) * (1 - var(--p,0)));transition:stroke-dashoffset .12s linear}
+.totop .lbl{position:absolute;right:calc(100% + .6rem);top:50%;padding:.4rem .75rem;border-radius:999px;background:var(--tt-bg);color:var(--tt-fg);font:500 .8125rem/1 'Onest',ui-sans-serif,system-ui,sans-serif;
+  white-space:nowrap;pointer-events:none;opacity:0;transform:translate(.4rem,-50%);transition:opacity .25s ease,transform .35s cubic-bezier(.16,1,.3,1);box-shadow:0 0 0 1px rgba(var(--tt-ring),.14)}
+@media (hover:hover){.totop:hover{transform:translateY(-3px)}.totop:hover svg.ar{transform:translateY(-3px)}.totop:hover .lbl{opacity:1;transform:translate(0,-50%)}}
+.totop:focus-visible{outline:2px solid #C4B0B0;outline-offset:3px}
+@media (max-width:767.98px){.totop{width:3rem;height:3rem}}
+@media (prefers-reduced-motion:reduce){.totop,.totop svg.ar{transition:opacity .2s ease,visibility 0s linear .2s}}
+/* FAQ */
+.xp-faq{position:relative;z-index:2;background:#F4F1EE;border-top:1px solid rgba(var(--fg-rgb),.1);padding-block:clamp(56px,8vw,124px) calc(clamp(56px,8vw,124px) + 32px)}
+html[data-mode="dark"] .xp-faq{background:#171515}
+.xp-faq__g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,6vw,100px);align-items:start}
+.xp-faq__l{position:sticky;top:120px}
+.xp-faq__l p{margin:20px 0 24px;max-width:34ch;font-size:17px;line-height:1.55;color:rgba(var(--fg-rgb),.74)}
+.xp-faq__l .pill__in{font-size:15px}
+.xp-faq details{border-top:1px solid rgba(var(--fg-rgb),.16);interpolate-size:allow-keywords}
+.xp-faq details:last-child{border-bottom:1px solid rgba(var(--fg-rgb),.16)}
+.xp-faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;padding:16px 0;cursor:pointer;list-style:none;font-size:clamp(17px,1.5vw,22px);font-weight:600;letter-spacing:-.025em;line-height:1.3}
+.xp-faq summary::-webkit-details-marker{display:none}
+.xp-faq summary i{flex:none;position:relative;width:36px;height:36px;border-radius:50%;border:1px solid rgba(var(--fg-rgb),.22);transition:background .25s,color .25s}
+.xp-faq summary i::before,.xp-faq summary i::after{content:"";position:absolute;left:11px;right:11px;top:16px;height:2px;background:currentColor;transition:transform .4s var(--e-soft)}
+.xp-faq summary i::after{transform:rotate(90deg)}
+.xp-faq details[open] summary i{background:var(--foreground);color:var(--background)}
+.xp-faq details[open] summary i::after{transform:rotate(0)}
+.xp-faq details p{max-width:62ch;padding:0 56px 26px 0;font-size:clamp(16px,1.15vw,17px);line-height:1.65;color:rgba(var(--fg-rgb),.76)}
+.xp-faq details::details-content{height:0;overflow:clip;transition:height .4s var(--e-soft),content-visibility .4s allow-discrete}
+.xp-faq details[open]::details-content{height:auto}
+
+.xp-h{font-size:clamp(34px,5.2vw,76px);font-weight:650;letter-spacing:-.045em;line-height:1;text-wrap:balance}
+@media(max-width:899.98px){.xp-faq__g{grid-template-columns:1fr}.xp-faq__l{position:static}}
+@media(max-width:639.98px){.xp-faq details p{padding-right:12px}}
+/* footer contact column: room for the email address on small screens */
+.sf__cols li.st{column-gap:.35em}
+@media(max-width:767.98px){.sf__cols>div:last-child{grid-column:1/-1}}
+@media(min-width:768px) and (max-width:1023.98px){.sf__cols{grid-template-columns:1.3fr .7fr 1.3fr}}
+
+/* Do not let service-room button dimensions override the homepage clock/menu. */
+.hdr .chip{height:auto;padding:0;border-radius:var(--radius-control);font-weight:400;line-height:normal}
+.hdr .clock{height:auto;padding:.6rem .9rem;font-size:.875rem;font-weight:400}
+.hdr .clock__time{font-weight:500}
+.hdr .clock__date{font-weight:500}
+.hdr .menu-btn{height:auto;padding:0}
+.hdr .nav button{padding:0;color:inherit}
+.hdr .nav button[aria-current="page"] span{font-weight:650}
+.hdr.rv{opacity:1;transform:none}
+@media(max-width:767.98px){.hdr .clock{gap:.5rem;padding:.55rem .8rem;font-size:.8125rem}}
+@media(min-width:1200px){.hdr .menu-btn{display:none}}
+.navm__nav{min-height:0;overflow-y:auto;overscroll-behavior:contain;justify-content:safe center}
+.navm__item{overflow-wrap:anywhere}
+.modal__panel{overscroll-behavior:contain}
+.xp-faq details p{margin:0}
+.xp-faq summary:after{content:none}
+.sf .sf__cols .work{grid-template-columns:repeat(auto-fill,minmax(min(10rem,100%),1fr))}
+.sf .sf__cols a{overflow-wrap:anywhere}
+.sf__cols li.st{column-gap:.35em}
+.cord{z-index:70}
+.modal{z-index:110}.navm{z-index:115}
+@media(max-width:360px){.hdr__in{gap:.5rem;padding-inline:12px}.hdr .clock{gap:.35rem;padding-inline:.6rem}.hdr .clock__lbl{display:none}}
+@media(hover:hover){.xp-faq summary:hover i{border-color:var(--foreground)}}
+@media(prefers-reduced-motion:reduce){.hdr,.navm,.modal,.xp-faq details,.xp-faq details::details-content{transition:none!important}.navm__item{transition:none!important}}
+
+/* Inner article / service content: use the viewport efficiently, not a narrow centered column. */
+body.portfolio-inner .sb-wrap{width:100%;max-width:1520px;margin-inline:auto;padding:clamp(22px,3.5vw,48px) clamp(16px,3.1vw,46px) clamp(32px,4vw,60px)}
+body.portfolio-inner .sb-hero{display:block;padding:clamp(25px,4vw,54px) 0 30px}
+body.portfolio-inner .sb-hero h1{max-width:100%;padding-right:0}
+body.portfolio-inner .sb-hero p{max-width:95ch}
+body.portfolio-inner .sb-article{width:100%;max-width:none;margin:0;padding:clamp(26px,4vw,62px) 0}
+body.portfolio-inner .sb-article p{max-width:none;line-height:1.75}
+body.portfolio-inner .sb-related{max-width:none}
+body.portfolio-inner .wrap{width:100%;max-width:1520px;padding-inline:clamp(16px,3.1vw,46px)}
+body.portfolio-inner .wrap .intro p{max-width:92ch}
+body.portfolio-inner .pf-section:not(.goat-feature){width:100%;max-width:1520px;padding-inline:clamp(16px,3.1vw,46px)}
+body.portfolio-inner .wrap .pf-section{padding-inline:0}
+body.portfolio-inner .sb-section:not(.sb-faq){width:100%;max-width:1520px;padding-inline:clamp(16px,3.1vw,46px)}
+body.portfolio-inner .wrap .sb-section{padding-inline:0}
+body.portfolio-inner .w-head{max-width:1520px;padding-inline:clamp(16px,3.1vw,46px);column-gap:clamp(15px,3vw,44px)}
+body.portfolio-inner .top{padding-bottom:clamp(20px,3vw,40px)}
+body.portfolio-inner .top .chip{max-width:100%;height:auto;min-height:44px}
+body.portfolio-inner .sb-crumb{max-width:100%;overflow-wrap:anywhere}
+body.portfolio-inner .sb-overview strong{overflow-wrap:anywhere}
+@media(max-width:680px){body.portfolio-inner .sb-hero{padding-top:24px;padding-bottom:24px}body.portfolio-inner .sb-wrap{padding-inline:16px}.sb-overview{grid-template-columns:1fr}}
+</style></head><body class="portfolio-inner"><a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr rv">
+  <div class="shell hdr__in">
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><button data-go="home"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Home</span></button></li>
+        <li><button data-door="0"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Graphic Design</span></button></li><li><button data-door="1"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Video Editing</span></button></li><li><button data-door="2"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">WordPress Web Design</span></button></li>
+        <li><button data-go="about"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">My story</span></button></li>
+        <li><button data-contact><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Contact</span></button></li>
+      </ul>
+    </nav>
+    <div class="hdr__right">
+      <div class="chip clock" aria-label="Local time">
+        <span class="clock__lbl">Local time</span>
+        <span class="clock__time tnum" data-time>9:41am</span>
+        <span class="clock__sep" aria-hidden="true">•</span>
+        <span class="clock__date" data-date>12 March, 2025</span><span class="clock__ds" data-dshort>12 Mar</span>
+      </div>
+      <button class="chip menu-btn" id="menuBtn" style="min-height:44px;min-width:44px" aria-haspopup="dialog" aria-controls="navm" aria-label="Menu" aria-expanded="false">
+        <span data-h="s 1 1.05" data-hs="320 18" data-ht=".menu-btn"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg><span class="word">Menu</span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="cord" id="cord"><canvas class="cord__cv" aria-hidden="true"></canvas><button class="cord__hit" id="cordHit" role="switch" aria-checked="false" aria-label="Dark mode (pull the cord)"></button></div><main class="sb-wrap" id="main"><nav class="sb-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#profile">Graphic Design</a> / <span aria-current="page">Visual design</span></nav><div class="sb-hero"><div><h1>Visual design</h1><p>Building a cohesive visual language across touchpoints. Explore my approach, practical considerations and deliverables.</p><div class="sb-actions"><a class="sb-link" href="#article">Read guide ↓</a><a class="sb-link" href="#contact-footer" data-contact="">Discuss a project ↗</a></div></div></div><div class="sb-overview"><div><span>Focus</span><strong>Graphic Design</strong></div><div><span>Typical output</span><strong>Interface visuals, campaign systems and design guides</strong></div><div><span>Quality criteria</span><strong>Recognition, navigation clarity and consistency</strong></div></div><article class="sb-article" id="article"><h2>Practical guide to Visual design</h2><section><h3>Where Visual design fits in a real project</h3><p>Visual design is part of my visual design skill set. Its practical purpose is building a cohesive visual language across touchpoints. In a portfolio, a tool name alone tells very little about the quality of the work. The important questions are what the work needs to accomplish, who will use it and what a good handover looks like. In this guide, I explain how this capability connects to everyday creative and digital projects without treating a tool or technique as a shortcut to quality.</p><p>A typical application involves interface visuals, campaign systems and design guides. The first decision is which part of the assignment this skill is supposed to solve. If the request is not yet clear, a small discovery step is more valuable than rushing into production. The goal is to make a result that is useful in context, not only attractive or impressive in isolation.</p></section><section><h3>Build a vocabulary of visual decisions before making isolated screens.</h3><p>Choose an actual spacing scale, text styles and an image treatment. Check repeated elements side by side; changing a border radius or font size for no reason makes an interface feel less coherent. A hero, a card list and a footer have different jobs, but can share the same design language. Maintain meaningful contrast in both themes, particularly muted text, focus rings and active states.</p></section><section><h3>A brief that prevents avoidable rework</h3><p>Before beginning, I would establish the starting information: existing brand palette, type system, audience and references. These details affect both the choices during production and what the recipient can reasonably expect at the end. A useful brief describes the existing situation, the desired result, the intended audience and any non-negotiable requirement. Missing information is not a license to invent details. It is an opportunity to ask a focused question and decide what can be tested before moving forward.</p><p>Be precise about what the viewer should understand before choosing a layout. A creative might need to work on a small screen, a presentation or a printed surface, so the viewing context affects the size of type, the composition and the amount of detail. For Visual design, I would agree a clear review point instead of assuming that a first attempt is the final solution.</p></section><section><h3>How the workflow begins: Color relationships and tonal contrast</h3><p>The opening stage focuses on color relationships and tonal contrast. I start by identifying the existing material and the condition in which it was supplied. That could mean checking source quality, reviewing an existing configuration, reading a brief or confirming the scope of responsibility. I prefer a small, reversible working version before committing to a larger set of changes. This exposes gaps early and makes it easier to explain the reasoning behind the proposed approach.</p></section><section><h3>The next stage: Consistent spacing and rhythm</h3><p>After the direction is established, attention moves to consistent spacing and rhythm. This stage calls for deliberate choices rather than stacking features because they are available. The outcome should be aligned with the brief and with the other parts of the project. I would compare alternatives using the same criteria, note trade-offs, and retain the editable working material so that approved decisions can be carried forward without repeating unnecessary work.</p><p>For a result involving interface visuals, campaign systems and design guides, changes should be grouped logically. A reviewer should be able to understand why a particular change was made, what it improves and which constraint it addresses. This is especially helpful when a project is handed to someone else or needs to be adapted later. Clear choices make revisions faster, not less creative.</p></section><section><h3>Finishing the work: Image direction and layout conventions</h3><p>The final production stage is about image direction and layout conventions. This is where expectations need to match the actual deliverable. Checking the work in its intended context is more informative than relying on a preview alone. I would compare the implementation with the originally agreed requirements, resolve obvious inconsistencies, and separately document any issue that needs input rather than silently guessing what the client meant.</p><p>The expected handover is visual system with reusable components and usage notes. To make the outcome practical, the final version should be identifiable, with essential source or setup information retained where appropriate. The recipient should know which item is ready to use and which belongs to the working process. That distinction avoids accidental publication of unfinished or experimental material.</p></section><section><h3>Example: a realistic assignment</h3><p>Consider this illustrative situation: a corporate site and its campaign need to feel connected without repeating identical layouts. This scenario shows why Visual design is useful beyond its label in a résumé. A successful result would depend on a clear decision at the beginning, a controlled implementation and an honest check before delivery. Start with the objective and constraints; apply the techniques above to the relevant materials. At review, compare the result to the intended use rather than to an unrelated example.</p><p>In this case, the important evaluation criteria would include recognition, navigation clarity and consistency. If the first version misses one of those targets, revise that specific aspect instead of changing every part simultaneously. A real project may also have limitations such as missing assets, stakeholder availability or platform constraints. Those limitations should be discussed and accounted for, not turned into claims of guaranteed results.</p></section><section><h3>What can go wrong, and how to avoid it</h3><p>A recurring concern is that visual polish without clear hierarchy creates confusion; verify contrast and direction. A careful workflow creates opportunities to catch that problem before delivery. Begin by identifying the symptom or mismatch, then check the most relevant input. Isolate changes so it is possible to tell what corrected an issue. When a decision affects an important existing function, keep a safe route back to the previous working state when possible.</p><p>Review a proof at its intended size. Look at the piece at a glance, then at full resolution; confirm margins, logos, spelling and the delivery format. Creative judgment includes knowing what to remove. The purpose of quality checking for Visual design is not to create a lengthy report for its own sake. It is to prevent an avoidable issue from reaching the person who will use the result.</p></section><section><h3>Quality, collaboration and acceptance</h3><p>To evaluate Visual design work, agree acceptance criteria in terms of recognition, navigation clarity and consistency. These are more useful than a vague promise that a project will be perfect. In a review, separate confirmed problems from subjective preferences. A preference can guide a revision when it is part of the brief, while an identifiable error deserves a direct correction. Keep the discussion anchored to the purpose of the work.</p></section><section><h3>Making the handover useful after launch</h3><p>Artwork should be reusable for the client, with documented typography, colors and assets where appropriate. A practical designer keeps approved content separate from optional visual experiments. For this capability, the handover centers on visual system with reusable components and usage notes. I would keep essential instructions concise and identify dependencies that could affect future edits. If an action requires access to an external account, that access should be managed through the owner rather than by placing secrets in shared project files.</p><p>The job is easier to maintain when there is an agreed place for the current version and a way to distinguish it from previous drafts. If the requirements evolve after delivery, that record helps the next person understand the original decisions. The right amount of documentation depends on the project; it should help the recipient act, not bury the important information in unnecessary notes.</p></section><section><h3>How to discuss a potential project with me</h3><p>If you are considering a project related to Visual design, a useful first message explains what you want to achieve and provides the available existing brand palette, type system, audience and references. Share any constraints before work begins, such as delivery format, brand guidelines or an existing system that must be preserved. This helps define a sensible scope and gives us a shared way to judge progress. Sensitive access details should be exchanged only through an appropriate secure method.</p><p>My background spans graphic design, WordPress and web design, video editing, digital marketing, and website operations. I use that cross-disciplinary perspective to connect building a cohesive visual language across touchpoints with the wider objective of a project. The best next step is to discuss your particular requirements rather than assume the same solution fits every situation. You can explore related skills in my portfolio, review the career information and résumé, or contact me with your brief.</p></section></article><section class="sb-related"><h2>Related skills</h2><div class="sb-related-links"><a class="sb-pill" href="skill-graphic-design.html">Graphic design ↗</a><a class="sb-pill" href="skill-adobe-photoshop.html">Adobe Photoshop ↗</a><a class="sb-pill" href="skill-adobe-illustrator.html">Adobe Illustrator ↗</a><a class="sb-pill" href="skill-coreldraw.html">CorelDRAW ↗</a><a class="sb-pill" href="skill-canva.html">Canva ↗</a><a class="sb-pill" href="skill-brand-identity.html">Brand identity ↗</a><a class="sb-pill" href="skill-social-media-creatives.html">Social media creatives ↗</a><a class="sb-pill" href="skill-printing-banner-design.html">Printing &amp; banner design ↗</a><a class="sb-pill" href="skill-stadium-branding.html">Stadium branding ↗</a></div><a class="sb-link" href="index.html#profile">Explore all 55 skills →</a></section><div class="sb-profile-map"><div><h3 class="sb-map-title">Google Maps</h3><p>Open the public listing supplied by Soumadeep.</p></div><a class="sb-link" href="https://share.google/oPm7h2wgXmo2bVikT" target="_blank" rel="noopener noreferrer">View on Google Maps ↗</a></div></main><section class="xp-faq" id="faq" aria-labelledby="faqTitle">
+  <div class="shell xp-faq__g">
+    <div class="xp-faq__l"><h2 class="xp-h" id="faqTitle">Frequently asked questions</h2><p>Have a project in mind? Send me the requirements and delivery date.</p><button class="pill pill--dark pill--arrow" type="button" data-contact><span class="pill__in" data-h="s 1 1.04" data-hs="320 18" data-ht=".pill">Hire me<span class="pill__badge"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></button></div>
+    <div>
+      <details open=""><summary>What does Visual design involve?<i aria-hidden="true"></i></summary><p>It focuses on building a cohesive visual language across touchpoints. Depending on the project, it may involve interface visuals, campaign systems and design guides. The exact scope is agreed from the brief.</p></details><details><summary>What information is needed before starting Visual design work?<i aria-hidden="true"></i></summary><p>Provide existing brand palette, type system, audience and references. Clear requirements and permission to use any supplied material make the initial review more effective.</p></details><details><summary>How do you approach Visual design?<i aria-hidden="true"></i></summary><p>The workflow covers color relationships and tonal contrast, then consistent spacing and rhythm, and finally image direction and layout conventions. The order may change according to the assignment.</p></details><details><summary>What can I expect to receive?<i aria-hidden="true"></i></summary><p>The expected deliverable is visual system with reusable components and usage notes. The final format, ownership and any editable files should be agreed in advance.</p></details><details><summary>Can Visual design be combined with your other skills?<i aria-hidden="true"></i></summary><p>Yes, where useful it can be combined with related design, web, video or operational skills. For projects involving interface visuals, campaign systems and design guides, the scope should clarify how each part fits together.</p></details><details><summary>What is a practical example of Visual design?<i aria-hidden="true"></i></summary><p>An illustrative example is a corporate site and its campaign need to feel connected without repeating identical layouts. This requires careful requirements, output review and alignment with the actual use context.</p></details><details><summary>How is the quality of the work checked?<i aria-hidden="true"></i></summary><p>I would use agreed criteria such as recognition, navigation clarity and consistency. The check should examine the final result in its intended context.</p></details><details><summary>What common mistake should be avoided?<i aria-hidden="true"></i></summary><p>Visual polish without clear hierarchy creates confusion; verify contrast and direction. Keep the original brief available and check the result before delivery.</p></details><details><summary>Can existing assets or systems be used?<i aria-hidden="true"></i></summary><p>Usually, if their format, permissions and quality are suitable. I would review them against the needs of interface visuals, campaign systems and design guides rather than assume every existing asset is ready.</p></details><details><summary>How long will the work take?<i aria-hidden="true"></i></summary><p>Timing depends on completeness of existing brand palette, type system, audience and references, complexity, revision needs and availability. An estimate should be agreed after reviewing the actual requirements.</p></details><details><summary>How do I request a quote?<i aria-hidden="true"></i></summary><p>Contact me through the portfolio with a concise brief for Visual design, required deliverables and preferred deadline. Pricing depends on the confirmed scope.</p></details></div>
+  </div>
+</section>
+<div class="sfw">
+<footer class="sf" id="contact-footer" aria-labelledby="sfTitle">
+  <div class="sf__in">
+    <p class="sf__eye"><i></i>Available for project enquiries</p>
+    <h2 class="sf__h" id="sfTitle">Need something designed?<span>Let's make it happen.</span></h2>
+    <p class="sf__p">I'm available for freelance work: graphic design, video editing and WordPress websites. Tell me what you need and I'll get back to you.</p>
+    <div class="sf__cta">
+      <button class="sf__btn" data-contact>Hire me <b><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></b></button>
+      <button class="sf__ghost" data-go="works">See my work</button>
+    </div>
+    <div class="sf__cols">
+      <div><h3>Work</h3><ul class="work"><li><a href="graphic-designer.html" data-door="0">Graphic Design</a></li><li><a href="video-editor.html" data-door="1">Video Editing</a></li><li><a href="wordpress-web-designer.html" data-door="2">WordPress Web Design</a></li></ul></div>
+      <div><h3>Navigate</h3><ul><li><a href="index.html" data-go="home">Home</a></li><li><a href="index.html#about" data-go="about">My story</a></li><li><button data-contact>Contact</button></li></ul></div>
+      <div><h3>Status</h3><ul><li class="st">Available for project enquiries</li><li class="st">Based in Kolkata, India</li><li class="st">Local time <span data-ftime>—</span></li><li><a href="mailto:soumadeepbagchi191@gmail.com">soumadeepbagchi191@gmail.com</a></li><li><a href="tel:+919874239816">+91 98742 39816</a></li><li><a href="https://bagchi.net" target="_blank" rel="noopener">bagchi.net</a></li></ul></div>
+    </div>
+    <div class="sf__bot"><span>© <span data-fyear>2026</span> Soumadeep Bagchi. Personal portfolio.</span><span class="sf__legal"><a href="legal.html" target="_top">Privacy &amp; credits</a></span><button data-go="top">Back to top ↑</button></div>
+  </div>
+</footer>
+</div>
+<button class="totop" data-go="top" aria-label="Back to top"><svg class="ring" viewbox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"></circle></svg><svg class="ar" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg><span class="lbl">Back to top</span></button>
+
+<script>(()=>{const root=document.documentElement, $=(s,r=document)=>r.querySelector(s), reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;/* ---------- Mode (light / dark) ---------- */
+const MODE_KEY = 'soumadeep-mode';
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+let modeAnimT = 0;
+function getMode(){ return root.dataset.mode === 'dark' ? 'dark' : 'light'; }
+function setMode(m, animate = true){
+  if (animate && !reduced && document.startViewTransition){
+    document.startViewTransition(() => setMode(m, false));
+    return;
+  }
+  if (m === 'dark') root.dataset.mode = 'dark'; else delete root.dataset.mode;
+  themeMeta?.setAttribute('content', m === 'dark' ? '#1A1818' : '#EEEAE6');
+  $('#cordHit')?.setAttribute('aria-checked', String(m === 'dark'));
+  try { localStorage.setItem(MODE_KEY, m); } catch (e) {}
+}
+setMode(getMode(), false);
+const toggleMode = () => setMode(getMode() === 'dark' ? 'light' : 'dark');
+
+/* ---------- Pull cord: verlet rope you can grab, swing and pull ----------
+   The rope hangs from above the top edge. Pulling it past the switch's spring travel
+   clicks the switch (toggles the mode) the way a ceiling pull-cord does; letting go
+   lets the spring snap the cord back up and the rope settles under gravity. */
+(function pullCord(){
+  const wrap = $('#cord'), cv = $('.cord__cv', wrap), hit = $('#cordHit');
+  const ctx = cv.getContext('2d'); if(!ctx){wrap.classList.add('cord-fallback');hit.addEventListener('click',toggleMode);return;}
+  const N = 26;                         // segments
+  const G = 4600;                       // gravity, px/s² (tuned so a ~30 cm cord swings at a lifelike ~1.2 s period)
+  const STEP = 1 / 120;                 // fixed physics step
+  const ITER = 16;                      // constraint passes
+  let dpr = 1, W = 300, H = 500;
+  let L = 220, EXT_MAX = 46, HIDDEN = 70, seg = 10, ax = 200, thick = 3.2, knobS = 1;
+  let pts = [];                         // {x,y,px,py,w}
+  let ext = 0, extV = 0, armed = true;
+  let grab = -1, grabOff = { x:0, y:0 }, target = null, ptr = null, ptrPrev = null;
+  let downAt = 0, downPos = null, moved = 0;
+  let acc = 0, lastT = 0, t = 0;
+  let dropped = false, live = false;
+
+  function layout(){
+    const rem = parseFloat(getComputedStyle(root).fontSize) || 16;
+    const vw = innerWidth, vh = innerHeight;
+    let offset;                          // anchor distance from the viewport's right edge
+    if (vw >= 1024){ offset = 2.8 * rem; L = Math.min(270, Math.max(190, vh * .3)); EXT_MAX = 72; thick = 3.7; knobS = 1.3; }
+    else if (vw >= 640){ offset = 2.8 * rem; L = Math.min(220, Math.max(160, vh * .2)); EXT_MAX = 62; thick = 3.4; knobS = 1.2; }
+    else { offset = 5.7 * rem; L = 70; EXT_MAX = 54; thick = 3.1; knobS = 1.1; }
+    HIDDEN = EXT_MAX + 18;
+    W = Math.min(vw, 340);
+    H = Math.round(L + EXT_MAX + 170);
+    wrap.style.height = H + 'px';
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    // small screens: hang just left of the local-time badge
+    const ck = document.querySelector('.hdr .clock');
+    if (ck && ck.offsetWidth){
+      // desktop: hang right beside the local-time badge; small screens: near the right edge (over the badge is fine)
+      offset = vw >= 1200 ? Math.max(1.2 * rem, vw - ck.getBoundingClientRect().right - 1.4 * rem) : 2.4 * rem;
+    }
+    const newAx = W - offset;
+    const total = L + HIDDEN;
+    seg = total / N;
+    if (!pts.length){
+      for (let i = 0; i <= N; i++){
+        const x = newAx, y = -HIDDEN + i * seg;
+        pts.push({ x, y, px: x, py: y, w: i === 0 ? 0 : i === N ? .28 : 1 });
+      }
+    } else {
+      const dx = newAx - ax;
+      for (const p of pts){ p.x += dx; p.px += dx; }
+    }
+    ax = newAx;
+  }
+
+  /* ----- physics ----- */
+  function step(dt){
+    if (!dropped) return;
+    t += dt;
+    // switch spring (anchor travel) — free when nobody is pulling
+    if (grab < 0){
+      const K = 760, C = 21;
+      extV += (-K * ext - C * extV) * dt;
+      ext += extV * dt;
+    }
+    if (ext > EXT_MAX * .8 && armed && live){ armed = false; toggleMode(); try { navigator.vibrate?.(12); } catch (e) {} }
+    if (ext < EXT_MAX * .22) armed = true;
+
+    const a = pts[0];
+    a.x = a.px = ax; a.y = a.py = -HIDDEN + ext;
+
+    const wind = reduced ? 0 : (Math.sin(t * .63) * 16 + Math.sin(t * 1.71 + 1.3) * 7);
+    const damp = grab >= 0 ? .992 : .9875;
+    for (let i = 1; i <= N; i++){
+      if (i === grab) continue;
+      const p = pts[i];
+      const vx = (p.x - p.px) * damp, vy = (p.y - p.py) * damp;
+      p.px = p.x; p.py = p.y;
+      p.x += vx + wind * dt * dt * (i / N);
+      p.y += vy + G * dt * dt;
+    }
+    if (grab >= 0 && target){
+      const g = pts[grab];
+      g.px = g.x; g.py = g.y;
+      g.x = target.x; g.y = target.y;
+    }
+    for (let k = 0; k < ITER; k++){
+      for (let i = 0; i < N; i++){
+        const p1 = pts[i], p2 = pts[i + 1];
+        const w1 = (i === grab) ? 0 : p1.w, w2 = (i + 1 === grab) ? 0 : p2.w;
+        const sw = w1 + w2; if (!sw) continue;
+        const dx = p2.x - p1.x, dy = p2.y - p1.y;
+        const d = Math.hypot(dx, dy) || 1e-6;
+        const diff = (d - seg) / d / sw;
+        p1.x += dx * diff * w1; p1.y += dy * diff * w1;
+        p2.x -= dx * diff * w2; p2.y -= dy * diff * w2;
+      }
+    }
+    // keep the knob inside the drawing area
+    for (let i = 1; i <= N; i++){
+      const p = pts[i];
+      if (p.x < 14){ p.x = 14; } else if (p.x > W - 14){ p.x = W - 14; }
+      if (p.y > H - 46){ p.y = H - 46; }
+    }
+  }
+
+  // while dragging: the pointer sets the grabbed point; the switch spring gives way
+  function updateDrag(){
+    if (grab < 0 || !ptr) return;
+    let tx = ptr.x - grabOff.x, ty = ptr.y - grabOff.y;
+    const bx = ax, by = -HIDDEN;
+    const reach = grab * seg;                         // rope length from switch to grabbed point
+    let dx = tx - bx, dy = ty - by, d = Math.hypot(dx, dy) || 1e-6;
+    let need = d - reach;
+    if (need > EXT_MAX){                              // past the end stop: heavy rubbery resistance
+      const over = need - EXT_MAX;
+      const allowed = reach + EXT_MAX + over * .14 / (1 + over / 160);
+      tx = bx + dx / d * allowed; ty = by + dy / d * allowed;
+      need = EXT_MAX;
+    }
+    const targetExt = Math.max(0, need);
+    const prevExt = ext;
+    ext += (targetExt - ext) * .55;
+    extV = (ext - prevExt) * 60;
+    target = { x: Math.max(14, Math.min(W - 14, tx)), y: Math.min(H - 46, ty) };
+  }
+
+  /* ----- input ----- */
+  const local = e => { const r = wrap.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+  function startDrag(e_, i_){ wake(); return startDrag_(e_, i_); }
+  function startDrag_(e, idx){
+    grab = idx;
+    const p = local(e), g = pts[idx];
+    grabOff = { x: p.x - g.x, y: p.y - g.y };
+    ptr = ptrPrev = p; target = { x: g.x, y: g.y };
+    downAt = performance.now(); downPos = p; moved = 0;
+    wrap.classList.add('dragging');
+    addEventListener('pointermove', onMove, { passive: false });
+    addEventListener('pointerup', endDrag);
+    addEventListener('pointercancel', endDrag);
+  }
+  function onMove(e){
+    if (grab < 0) return;
+    e.preventDefault();
+    ptrPrev = ptr; ptr = local(e);
+    moved = Math.max(moved, Math.hypot(ptr.x - downPos.x, ptr.y - downPos.y));
+  }
+  function endDrag(){
+    if (grab < 0) return;
+    const g = pts[grab];
+    // fling: carry the hand's last velocity into the rope
+    if (ptr && ptrPrev){
+      const vx = (ptr.x - ptrPrev.x), vy = (ptr.y - ptrPrev.y);
+      g.px = g.x - vx * .5; g.py = g.y - vy * .5;
+    }
+    const tap = moved < 6 && performance.now() - downAt < 300;
+    grab = -1; target = null; ptr = ptrPrev = null;
+    wrap.classList.remove('dragging');
+    removeEventListener('pointermove', onMove);
+    removeEventListener('pointerup', endDrag);
+    removeEventListener('pointercancel', endDrag);
+    if (tap) tug();
+  }
+  // a quick tug (tap, click or keyboard) yanks the cord just past the click point
+  function tug(){ wake(); extV = EXT_MAX * 44; pts[N].px = pts[N].x + 1.5; }
+
+  hit.addEventListener('pointerdown', e => {
+    if (!dropped) return;
+    e.preventDefault();
+    try { hit.setPointerCapture(e.pointerId); } catch (_) {}
+    startDrag(e, N);
+  });
+  hit.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); tug(); } });
+  hit.addEventListener('click', e => e.preventDefault());
+
+  // desktop: the rope itself can be grabbed anywhere along its length
+  document.addEventListener('pointerdown', e => {
+    if (!dropped || e.pointerType !== 'mouse' || e.button !== 0 || grab >= 0 || e.target === hit) return;
+    const p = local(e);
+    if (p.x < 0 || p.y < 0 || p.x > W || p.y > H) return;
+    let best = -1, bd = 11;
+    for (let i = 2; i <= N; i++){
+      if (pts[i].y < 0) continue;
+      const d = Math.hypot(pts[i].x - p.x, pts[i].y - p.y);
+      if (d < bd){ bd = d; best = i; }
+    }
+    if (best > 0){ e.preventDefault(); startDrag(e, best); }
+  });
+  // brushing past the rope with the mouse nudges it
+  addEventListener('pointermove', e => {
+    if (grab >= 0 || e.pointerType !== 'mouse') return;
+    const p = local(e);
+    if (p.x < -20 || p.y < -20 || p.x > W + 20 || p.y > H + 20){ brush.last = null; return; }
+    if (brush.last){
+      wake();
+      const vx = p.x - brush.last.x, vy = p.y - brush.last.y;
+      for (let i = 2; i <= N; i++){
+        const q = pts[i], d = Math.hypot(q.x - p.x, q.y - p.y);
+        if (d < 16){ const f = (1 - d / 16) * .35; q.x += vx * f; q.y += vy * f * .5; }
+      }
+    }
+    brush.last = p;
+  }, { passive: true });
+  const brush = { last: null };
+
+  /* ----- drawing ----- */
+  function pathThrough(c, ps){
+    c.beginPath();
+    c.moveTo(ps[0].x, ps[0].y);
+    for (let i = 1; i < ps.length - 1; i++){
+      const mx = (ps[i].x + ps[i + 1].x) / 2, my = (ps[i].y + ps[i + 1].y) / 2;
+      c.quadraticCurveTo(ps[i].x, ps[i].y, mx, my);
+    }
+    const l = ps[ps.length - 1]; c.lineTo(l.x, l.y);
+  }
+  // sample the smoothed rope densely for the braid texture
+  function samples(ps, spacing){
+    const out = [];
+    let carry = 0;
+    for (let i = 0; i < ps.length - 1; i++){
+      const a = ps[i], b = ps[i + 1];
+      const dx = b.x - a.x, dy = b.y - a.y, len = Math.hypot(dx, dy) || 1e-6;
+      let s = carry;
+      while (s < len){ out.push({ x: a.x + dx * s / len, y: a.y + dy * s / len, tx: dx / len, ty: dy / len }); s += spacing; }
+      carry = s - len;
+    }
+    return out;
+  }
+  function knobPath(c){
+    c.beginPath();
+    c.moveTo(-3.1, 6.2);
+    c.bezierCurveTo(-3.6, 10.5, -9.6, 13.5, -9.6, 22.5);
+    c.bezierCurveTo(-9.6, 30.5, -5.4, 35, 0, 35);
+    c.bezierCurveTo(5.4, 35, 9.6, 30.5, 9.6, 22.5);
+    c.bezierCurveTo(9.6, 13.5, 3.6, 10.5, 3.1, 6.2);
+    c.closePath();
+  }
+  function drawKnob(c, x, y, ang, shadowOnly){
+    c.save();
+    c.translate(x, y); c.rotate(ang - Math.PI / 2); c.scale(knobS, knobS);
+    if (shadowOnly){
+      knobPath(c); c.fill();
+      c.fillRect(-3.4, -.5, 6.8, 7.5);
+      c.restore(); return;
+    }
+    // brass ferrule where the cord is crimped
+    const fg = c.createLinearGradient(-3.6, 0, 3.6, 0);
+    fg.addColorStop(0, '#5b4a2c'); fg.addColorStop(.3, '#e8d59e'); fg.addColorStop(.55, '#b0924f'); fg.addColorStop(1, '#4a3a1f');
+    c.fillStyle = fg;
+    c.beginPath(); c.roundRect ? c.roundRect(-3.5, -.6, 7, 7.6, 1.2) : c.rect(-3.5, -.6, 7, 7.6); c.fill();
+    c.fillStyle = 'rgba(0,0,0,.25)'; c.fillRect(-3.5, 2.6, 7, .7); c.fillRect(-3.5, 4.4, 7, .6);
+    // turned walnut body
+    knobPath(c);
+    const bg = c.createLinearGradient(-9.6, 0, 9.6, 0);
+    bg.addColorStop(0, '#24150c'); bg.addColorStop(.22, '#6b3f22'); bg.addColorStop(.4, '#a8693d');
+    bg.addColorStop(.58, '#7c4828'); bg.addColorStop(.85, '#3b2213'); bg.addColorStop(1, '#1d110a');
+    c.fillStyle = bg; c.fill();
+    c.save(); knobPath(c); c.clip();
+    // grain
+    c.strokeStyle = 'rgba(30,14,6,.28)'; c.lineWidth = .55;
+    for (let k = -3; k <= 3; k++){
+      c.beginPath(); c.moveTo(k * 2.4 - .6, 8); c.bezierCurveTo(k * 2.9 + 1, 16, k * 2.2 - 1, 26, k * 1.6, 35); c.stroke();
+    }
+    // soft top-left key light + bottom occlusion
+    const hl = c.createRadialGradient(-3.6, 17, .5, -3.6, 17, 9);
+    hl.addColorStop(0, 'rgba(255,226,190,.42)'); hl.addColorStop(1, 'rgba(255,226,190,0)');
+    c.fillStyle = hl; c.fillRect(-10, 6, 20, 30);
+    const bo = c.createLinearGradient(0, 24, 0, 35.5);
+    bo.addColorStop(0, 'rgba(0,0,0,0)'); bo.addColorStop(1, 'rgba(0,0,0,.35)');
+    c.fillStyle = bo; c.fillRect(-10, 6, 20, 30);
+    c.restore();
+    // crisp specular streak
+    c.fillStyle = 'rgba(255,240,220,.38)';
+    c.beginPath(); c.ellipse(-4.4, 20.5, 1.1, 5.2, -.08, 0, Math.PI * 2); c.fill();
+    c.restore();
+  }
+  function draw(){
+    const c = ctx;
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.clearRect(0, 0, W, H);
+    const ps = pts;
+    const last = ps[N], prev = ps[N - 1];
+    const ang = Math.atan2(last.y - prev.y, last.x - prev.x);
+
+    // cast shadow on the wall behind
+    const sa = parseFloat(getComputedStyle(root).getPropertyValue('--cord-shadow')) || .2;
+    c.save();
+    c.translate(7, 11);
+    if ('filter' in c) c.filter = 'blur(3px)';
+    c.strokeStyle = `rgba(0,0,0,${sa * .8})`; c.lineWidth = thick + 1; c.lineCap = 'round';
+    pathThrough(c, ps); c.stroke();
+    c.fillStyle = `rgba(0,0,0,${sa})`;
+    drawKnob(c, last.x, last.y, ang, true);
+    c.restore();
+
+    // braided cotton cord: dark edge, body, light side, twist
+    c.lineCap = 'round'; c.lineJoin = 'round';
+    pathThrough(c, ps);
+    c.strokeStyle = '#6f6455'; c.lineWidth = thick + 1.3; c.stroke();
+    c.strokeStyle = '#d6ccba'; c.lineWidth = thick; c.stroke();
+    const sm = samples(ps, thick * 1.05);
+    c.lineWidth = Math.max(.6, thick * .24);
+    c.strokeStyle = 'rgba(96,82,64,.55)';
+    c.beginPath();
+    for (const q of sm){
+      if (q.y < -2) continue;
+      const nx = -q.ty, ny = q.tx, h = thick * .5;
+      c.moveTo(q.x - nx * h - q.tx * h * .7, q.y - ny * h - q.ty * h * .7);
+      c.lineTo(q.x + nx * h + q.tx * h * .7, q.y + ny * h + q.ty * h * .7);
+    }
+    c.stroke();
+    // highlight along the lit side
+    c.save();
+    c.translate(-thick * .2, -thick * .05);
+    pathThrough(c, ps);
+    c.strokeStyle = 'rgba(255,252,244,.55)'; c.lineWidth = thick * .28; c.stroke();
+    c.restore();
+
+    drawKnob(c, last.x, last.y, ang, false);
+
+    // keep the hit target on the knob
+    const kx = last.x + Math.cos(ang) * 20 * knobS, ky = last.y + Math.sin(ang) * 20 * knobS;
+    hit.style.transform = `translate(${kx}px, ${ky}px)`;
+  }
+
+  // the rope sleeps once it hangs still, so it costs nothing while you scroll; touching, pulling or resizing wakes it
+  let sleeping = false, still = 0;
+  let touchedAt = 0;
+  function wake(){ still = 0; touchedAt = performance.now(); if (!sleeping) return; sleeping = false; lastT = 0; acc = 0; requestAnimationFrame(loop); }
+  window.__cordWake = wake;
+  function loop(now){
+    if (!lastT) lastT = now;
+    let dt = Math.min((now - lastT) / 1000, 1 / 20); lastT = now;
+    updateDrag();
+    acc += dt;
+    while (acc >= STEP){ step(STEP); acc -= STEP; }
+    // left alone, the swing calms a little faster so the rope comes to rest (and stops costing anything) sooner
+    if (dropped && live && grab < 0 && now - touchedAt > 2500) for (const q of pts){ q.px += (q.x - q.px) * .06; q.py += (q.y - q.py) * .06; }
+    draw();
+    let motion = Math.abs(extV) + Math.abs(ext);
+    for (const q of pts) motion = Math.max(motion, Math.abs(q.x - q.px) + Math.abs(q.y - q.py));
+    if (dropped && live && grab < 0 && motion < .06){ if (++still > 30){ for (const q of pts){ q.px = q.x; q.py = q.y; } sleeping = true; return; } } else still = 0;
+    requestAnimationFrame(loop);
+  }
+
+  layout();
+  // start pulled up out of view; it drops in once the intro has finished
+  // folded up above the switch, out of view: it drops and swings into place after the intro
+  pts.forEach((p, i) => { p.y = p.py = -HIDDEN - i * seg * .98; p.x = p.px = ax + Math.sin(i * .5) * 1.5; });
+  const drop = () => {
+    dropped = true;
+    for (const p of pts){ p.px = p.x - .45; }       // a slight sideways swing as it falls
+    setTimeout(() => { live = true; }, 900);
+  };
+  drop();
+  addEventListener('resize', () => { wake(); clearTimeout(layout._t); layout._t = setTimeout(() => { layout(); wake(); }, 100); });
+  new MutationObserver(wake).observe(root, { attributes: true, attributeFilter: ['data-mode'] });
+  requestAnimationFrame(loop);
+})();
+
+
+})();</script>
+<script>
+(()=>{const reduce=matchMedia("(prefers-reduced-motion: reduce)");
+if("IntersectionObserver" in window&&!reduce.matches){const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("sb-inview");seen.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll("#profile .skill-band,#profile .pf-detail-list article,#profile .pf-lang,#profile .pf-social article,.sb-section h2,.sb-article section").forEach(x=>seen.observe(x))}
+document.querySelectorAll(".skill-band").forEach((band,i)=>{const track=band.querySelector(".skill-track");let pause=0,visible=false,dir=i%2?-1:1;
+const stop=()=>pause=Date.now()+12000;["pointerdown","pointerenter","focusin","touchstart","wheel"].forEach(x=>track.addEventListener(x,stop,{passive:true}));
+band.querySelectorAll("[data-skill-step]").forEach(b=>b.addEventListener("click",()=>{stop();track.scrollBy({left:Number(b.dataset.skillStep)*Math.max(track.clientWidth*.72,170),behavior:reduce.matches?"instant":"smooth"})}));
+if("IntersectionObserver" in window){new IntersectionObserver(es=>visible=es[0].isIntersecting,{threshold:.25}).observe(band)}
+if(!reduce.matches)setInterval(()=>{if(!visible||document.hidden||Date.now()<pause||track.matches(":hover")||track.contains(document.activeElement))return;const end=track.scrollWidth-track.clientWidth;if(end<15)return;if(track.scrollLeft>=end-4)dir=-1;if(track.scrollLeft<=4)dir=1;track.scrollBy({left:dir*Math.min(180,track.clientWidth*.52),behavior:"smooth"})},4100+i*330)
+});
+window.addEventListener("storage",e=>{if(e.key==="soumadeep-mode"){if(e.newValue==="dark")document.documentElement.dataset.mode="dark";else delete document.documentElement.dataset.mode;document.getElementById("cordHit")?.setAttribute("aria-checked",String(e.newValue==="dark"))}});
+})();
+</script><div class="navm" id="navm" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="shell navm__top">
+    <span class="brand"><svg aria-hidden="true" focusable="false" viewbox="0 0 48 48" fill="currentColor"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"></path></svg>Soumadeep</span>
+    <button class="close-btn" id="navClose"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l16 16M20 4 4 20"></path></svg>Close</button>
+  </div>
+  <nav class="shell navm__nav" aria-label="Menu"><ul id="navList"></ul></nav>
+  <div class="shell navm__bot">
+    <span>Local time<span data-navtime></span></span>
+    <button id="navStart" style="min-height:44px">Hire me →</button>
+  </div>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="modal__panel" id="mPanel">
+    <button class="x-btn" id="mClose" aria-label="Close"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l16 16M20 4 4 20"></path></svg></button>
+    <div id="mForm">
+      <div class="mhead"><p>Hire me</p><h2 id="mTitle">Tell me what you need built.</h2><small class="qz__min">Five quick questions. Projects start at <b id="qzMin">$500</b>.</small></div>
+      <!-- a short questionnaire: paid projects only, with a minimum budget; anything else is turned away kindly before it is sent -->
+      <form class="mform" id="reqForm" name="contact" method="POST" action="./" data-netlify="true" netlify-honeypot="company" novalidate>
+        <input type="hidden" name="form-name" value="contact">
+        <input type="hidden" name="subject" id="f-subject" value="New enquiry">
+        <input type="hidden" name="fit" id="f-fit">
+        <input type="hidden" name="budget_label" id="f-budget-label">
+        <p class="mform__hp" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+        <div class="qz__top" aria-hidden="true"><span id="qzStep">1 of 5</span><span class="qz__bar"><i id="qzBar"></i></span></div>
+
+        <fieldset class="qz" data-step="1">
+          <legend tabindex="-1">What do you need?</legend>
+          <label class="qc"><input type="radio" name="service" value="Graphic Design"><span>Graphic Design</span></label><label class="qc"><input type="radio" name="service" value="Video Editing"><span>Video Editing</span></label><label class="qc"><input type="radio" name="service" value="WordPress Web Design"><span>WordPress Web Design</span></label>
+          <label class="qc qc--q"><input type="radio" name="service" value="question"><span>I have a question about this website</span></label>
+        </fieldset>
+
+        <fieldset class="qz" data-step="2" hidden>
+          <legend tabindex="-1">What's your budget for this project?</legend>
+          <div class="cur" role="radiogroup" aria-label="Currency">
+            <label><input type="radio" name="currency" value="USD"><span>USD $</span></label>
+            <label><input type="radio" name="currency" value="GBP"><span>GBP £</span></label>
+            <label><input type="radio" name="currency" value="INR"><span>INR ₹</span></label>
+          </div>
+          <label class="qc"><input type="radio" name="budget" value="under"><span data-b="0">Under $500</span></label>
+          <label class="qc"><input type="radio" name="budget" value="1"><span data-b="1">$500 – $1,500</span></label>
+          <label class="qc"><input type="radio" name="budget" value="2"><span data-b="2">$1,500 – $5,000</span></label>
+          <label class="qc"><input type="radio" name="budget" value="3"><span data-b="3">$5,000 or more</span></label>
+        </fieldset>
+
+        <fieldset class="qz" data-step="3" hidden>
+          <legend tabindex="-1">When do you want to start?</legend>
+          <label class="qc"><input type="radio" name="timeline" value="Within a month"><span>Within a month</span></label>
+          <label class="qc"><input type="radio" name="timeline" value="In 1 to 3 months"><span>In 1 to 3 months</span></label>
+          <label class="qc"><input type="radio" name="timeline" value="Flexible"><span>I'm flexible</span></label>
+          <label class="qc"><input type="radio" name="timeline" value="Just exploring"><span>Just exploring for now</span></label>
+        </fieldset>
+
+        <fieldset class="qz" data-step="4" hidden>
+          <legend tabindex="-1">Who is this for?</legend>
+          <label class="qc"><input type="radio" name="client_type" value="Established business"><span>An established business</span></label>
+          <label class="qc"><input type="radio" name="client_type" value="Startup"><span>A startup</span></label>
+          <label class="qc"><input type="radio" name="client_type" value="Agency"><span>An agency, for one of its clients</span></label>
+          <label class="qc"><input type="radio" name="client_type" value="Personal project"><span>A personal project</span></label>
+        </fieldset>
+
+        <fieldset class="qz" data-step="5" hidden>
+          <legend tabindex="-1">Last step: how do I reach you?</legend>
+          <label for="f-name"><span>Name</span><input id="f-name" name="name" type="text" required maxlength="80" placeholder="Your name" autocomplete="name"></label>
+          <label for="f-email"><span>Work email</span><input id="f-email" name="email" type="email" required maxlength="120" placeholder="you@company.com" autocomplete="email"></label>
+          <label for="f-phone"><span>Phone</span><input id="f-phone" name="phone" type="tel" required maxlength="20" minlength="7" pattern="[\d\s\-\+\(\)]{7,20}" placeholder="+1 555 123 4567" autocomplete="tel" title="Phone number with country code"></label>
+          <label for="f-site"><span>Company or website <em>(optional)</em></span><input id="f-site" name="website" type="text" maxlength="160" placeholder="northwind.studio" autocomplete="organization"></label>
+          <label for="f-project"><span>About the project</span><textarea id="f-project" name="project" rows="4" required minlength="40" maxlength="1500" placeholder="What are you building, and what should it achieve? Links help."></textarea></label>
+        </fieldset>
+
+        <p class="qz__err" id="qzErr" role="alert"></p>
+        <div class="mform__bot">
+          <button type="button" class="qz__back" id="mBack" hidden>Back</button>
+          <small id="mReply">I reply within 5 hours.</small>
+          <button type="submit" class="pill pill--dark pill--arrow" id="mSend">
+            <span class="pill__in" data-h="s 1 1.04" data-hs="320 18" data-ht=".pill"><span id="mSendLbl">Write the email</span>
+              <span class="pill__badge"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-h="x 0 2|y 0 -2" data-hs="320 18" data-ht=".pill"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+            </span>
+          </button>
+        </div>
+      </form>
+    </div>
+    <div class="msuccess" id="mSuccess" role="status" aria-live="polite" hidden>
+      <div class="msuccess__badge"><svg aria-hidden="true" focusable="false" viewbox="0 0 48 48" fill="currentColor"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"></path></svg></div>
+      <h2 id="mOkT">Almost there</h2>
+      <p id="mOkP">Your email app has opened with your message ready to go. Press send there and I'll get back to you.</p>
+      <p class="msuccess__alt">Email app didn't open? Write to <a data-mail href="#contact-footer">my email</a>.</p>
+      <button class="pill pill--dark" id="mDone"><span class="pill__in" data-h="s 1 1.04" data-hs="320 18" data-ht=".pill">Close</span></button>
+    </div>
+    <div class="msuccess" id="mStop" role="status" aria-live="polite" hidden>
+      <h2 id="mStopT" tabindex="-1">Thanks for asking</h2>
+      <p id="mStopP"></p>
+      <div class="qz__stopbtns">
+        <button type="button" class="qz__back" id="mStopBack">Change my answer</button>
+        <button class="pill pill--dark" id="mStopClose"><span class="pill__in" data-h="s 1 1.04" data-hs="320 18" data-ht=".pill">Close</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script id="homepage-chrome-js">
+(()=>{"use strict";
+if(document.documentElement.classList.contains('card-embedded'))return;
+const root=document.documentElement,$=(s,r=document)=>r.querySelector(s);
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,canHover=matchMedia('(hover: hover) and (pointer: fine)').matches;
+let locks=0,priorOverflow='';
+function stopScroll(){if(locks++===0){priorOverflow=root.style.overflow;root.style.overflow='hidden';}}
+function startScroll(){locks=Math.max(0,locks-1);if(!locks)root.style.overflow=priorOverflow;}
+/* ---------- spring helper (mass 1, semi-implicit Euler) ---------- */
+function spring({ tension, friction }, render){
+  let x = 0, v = 0, target = 0, raf = 0;
+  const step = () => {
+    const dt = 1 / 60, a = tension * (target - x) - friction * v;
+    v += a * dt; x += v * dt; render(x);
+    if (Math.abs(target - x) < 0.001 && Math.abs(v) < 0.001){ x = target; v = 0; render(x); raf = 0; return; }
+    raf = requestAnimationFrame(step);
+  };
+  render(0);
+  return { set(t){ target = t; if (!raf) raf = requestAnimationFrame(step); } };
+}
+// declarative hovers: data-h="s 1 1.04|y 0 -2|o .8 1"  data-hs="tension friction"  data-ht="closest trigger"
+function bindHovers(scope = document){
+  scope.querySelectorAll('[data-h]').forEach(el => {
+    if (el._h) return; el._h = 1;
+    const props = el.dataset.h.split('|').map(p => { const [k, a, b] = p.trim().split(/\s+/); return { k, a:+a, b:+b }; });
+    const [tension, friction] = (el.dataset.hs || '320 18').split(/\s+/).map(Number);
+    const trig = el.dataset.ht ? el.closest(el.dataset.ht) || el : el;
+    const render = p => {
+      const v = { s:1, x:0, y:0, r:0 };
+      let o = null;
+      props.forEach(({ k, a, b }) => { const val = a + (b - a) * p; if (k === 'o') o = val; else v[k] = val; });
+      el.style.transform = `translate(${v.x}px,${v.y}px) rotate(${v.r}deg) scale(${v.s})`;
+      if (o !== null) el.style.opacity = o;
+    };
+    const s = spring({ tension, friction }, render);
+    if (!canHover || reduced) return;
+    trig.addEventListener('mouseenter', () => s.set(1));
+    trig.addEventListener('mouseleave', () => s.set(0));
+    trig.addEventListener('focusin', () => s.set(1));
+    trig.addEventListener('focusout', () => s.set(0));
+  });
+}
+
+
+
+/* ---------- sticky header: gets a soft backing once the page scrolls ---------- */
+{ const hdr = $('.hdr'); const upd = () => hdr.classList.toggle('stuck', scrollY > 24); addEventListener('scroll', upd, { passive: true }); upd(); }
+/* ---------- live clock ---------- */
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+function tickClock(){
+  const d = new Date(), h = d.getHours();
+  const time = `${h % 12 || 12}:${String(d.getMinutes()).padStart(2,'0')}${h < 12 ? 'am' : 'pm'}`;
+  const date = `${d.getDate()} ${MONTHS[d.getMonth()]}, ${d.getFullYear()}`;
+  document.querySelectorAll('[data-time]').forEach(e => e.textContent = time);
+  document.querySelectorAll('[data-date]').forEach(e => e.textContent = date);
+  document.querySelectorAll('[data-dshort]').forEach(e => e.textContent = `${d.getDate()} ${MONTHS[d.getMonth()].slice(0, 3)}`);
+  document.querySelectorAll('[data-navtime]').forEach(e => e.textContent = ' — ' + time);
+}
+tickClock(); setInterval(tickClock, 1000);
+
+/* ---------- overlays ---------- */
+const FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+function openLayer(el, onKey){
+  if (!el.hidden) return;
+  el.hidden = false; stopScroll();
+  requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('open')));
+  el._key = e => {
+    if (e.key === 'Escape'){ onKey(); return; }
+    // keep Tab inside the open layer: without this the keyboard walks onto the page behind it
+    if (e.key !== 'Tab') return;
+    const f = [...el.querySelectorAll(FOCUSABLE)].filter(n => n.offsetWidth || n.offsetHeight || n.getClientRects().length);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (!el.contains(document.activeElement)){ e.preventDefault(); first.focus(); return; }
+    if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  };
+  addEventListener('keydown', el._key);
+}
+function closeLayer(el, after){
+  if (el.hidden || el.classList.contains('closing')) return;
+  el.classList.remove('open'); el.classList.add('closing');
+  removeEventListener('keydown', el._key);
+  setTimeout(() => { el.hidden = true; el.classList.remove('closing'); startScroll(); after?.(); }, 460);
+}
+// nav menu
+const NAV = [["Home","home"],["Graphic Design",0],["Video Editing",1],["WordPress Web Design",2],["My story","about"],["Contact",null]];
+const navm = $('#navm');
+$('#navList').innerHTML = NAV.map(([l, id], i) =>
+  `<li><button class="navm__item" style="--d:${i * 45 + 80}ms" data-i="${i}"><small>0${i + 1}</small><span>${l}</span></button></li>`).join('');
+const openNav = () => { if(!navm.hidden)return; openLayer(navm, closeNav); setTimeout(() => $('#navClose').focus(), 60); };
+const closeNav = (after) => {$('#menuBtn').setAttribute('aria-expanded','false');closeLayer(navm, typeof after === 'function' ? after : () => $('#menuBtn').focus());};
+$('#menuBtn').addEventListener('click', () => {$('#menuBtn').setAttribute('aria-expanded','true');openNav();});
+$('#navClose').addEventListener('click', closeNav);
+$('#navList').addEventListener('click', e => {
+  const b = e.target.closest('.navm__item'); if (!b) return;
+  const id = NAV[+b.dataset.i][1];
+  closeNav(() => id===null ? openModal() : route(id));
+});
+$('#navStart').addEventListener('click', () => closeNav(() => openModal()));
+// request modal
+const CONTACT_EMAIL = (window.PORTFOLIO_CONFIG.contactEmail || '').trim();   // where project requests go (assembled here so address-harvesting bots don't find it in the page)
+const WHATSAPP_NUMBER = String(window.PORTFOLIO_CONFIG.whatsappNumber || '').replace(/\D/g, '');   // enquiries open in WhatsApp when this is set
+document.querySelectorAll('[data-mail]').forEach(a => { a.textContent = CONTACT_EMAIL || 'contact not configured'; if (CONTACT_EMAIL) a.href = 'mailto:' + CONTACT_EMAIL; else a.removeAttribute('href'); });
+const modal = $('#modal'), form = $('#reqForm');
+let lastFocus = null;
+function openModal(){ if(!modal.hidden)return; lastFocus = document.activeElement; openLayer(modal, closeModal); setTimeout(() => qzFocus(), 120); }
+let lastInput = 'mouse';
+addEventListener('pointerdown', () => { lastInput = 'mouse'; }, true);
+addEventListener('keydown', e => { if (e.key === 'Tab' || e.key === 'Enter' || e.key === ' ' || e.key.startsWith('Arrow')) lastInput = 'key'; }, true);
+function closeModal(){
+  closeLayer(modal, () => {
+    // give focus back only to keyboard users, so a mouse click doesn't leave the nav item looking hovered
+    if (lastInput === 'key') lastFocus?.focus?.({ preventScroll:true }); else document.activeElement?.blur?.();
+    setTimeout(() => { form.reset(); setCur(CUR0); qzGo(1); $('#mForm').hidden = false; $('#mSuccess').hidden = true; $('#mStop').hidden = true; }, 300);
+  });
+}
+modal.addEventListener('click', closeModal);
+$('#mPanel').addEventListener('click', e => e.stopPropagation());
+$('#mClose').addEventListener('click', closeModal);
+$('#mDone').addEventListener('click', closeModal);
+// the form sends for real only on the live website (Netlify receives it); anywhere else it opens an email
+const FORM_ENDPOINT = window.PORTFOLIO_CONFIG.enquiryEndpoint;
+const FORM_LIVE = Boolean(FORM_ENDPOINT);
+const SEND_LABEL = WHATSAPP_NUMBER || FORM_LIVE || CONTACT_EMAIL ? 'Send enquiry' : 'Prepare enquiry';
+
+// ── the questionnaire: one question at a time; only paid projects at or above the minimum get through ──
+const STEPS = 5;
+const BUDGETS = window.PORTFOLIO_CONFIG.budgets || {
+  USD: ['$500', 'Under $500', '$500 – $1,500', '$1,500 – $5,000', '$5,000 or more'],
+  GBP: ['£400', 'Under £400', '£400 – £1,200', '£1,200 – £4,000', '£4,000 or more'],
+  INR: ['₹45,000', 'Under ₹45,000', '₹45,000 – ₹1.25 lakh', '₹1.25 – ₹4 lakh', '₹4 lakh or more'],
+};
+const CUR0 = (() => { if (BUDGETS[window.PORTFOLIO_CONFIG.defaultCurrency]) return window.PORTFOLIO_CONFIG.defaultCurrency; try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+  return /Calcutta|Kolkata/.test(z) ? 'INR' : /^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man)/.test(z) ? 'GBP' : 'USD'; } catch (e) { return 'USD'; } })();
+let step = 1;
+const qzSteps = [...form.querySelectorAll('.qz')];
+const qzFocus = () => { const s = qzSteps[step - 1]; (s.querySelector('.qc input:checked') || s.querySelector('.qc input') || s.querySelector('input'))?.focus({ preventScroll: true }); };
+function setCur(c){
+  const b = BUDGETS[c] || BUDGETS.USD;
+  form.querySelector(`input[name=currency][value=${c}]`).checked = true;
+  form.querySelectorAll('[data-b]').forEach(s => { s.textContent = b[+s.dataset.b + 1]; });
+  $('#qzMin').textContent = b[0];
+}
+function qzGo(n, focus){
+  step = n; $('#qzErr').textContent = '';
+  qzSteps.forEach((s, i) => { s.hidden = i !== n - 1; });
+  $('#qzStep').textContent = `${n} of ${STEPS}`;
+  $('#qzBar').style.width = (n / STEPS * 100) + '%';
+  $('#mBack').hidden = n === 1;
+  $('#mSendLbl').textContent = n === STEPS ? SEND_LABEL : 'Next';
+  if (focus) qzFocus();
+}
+function qzStop(title, text, backTo){
+  $('#mStopT').textContent = title; $('#mStopP').textContent = text;
+  $('#mStopBack').onclick = () => { $('#mStop').hidden = true; $('#mForm').hidden = false; if (backTo === 2) form.querySelectorAll('input[name=budget]').forEach(x => x.checked = false); qzGo(backTo, true); };
+  $('#mForm').hidden = true; $('#mStop').hidden = false; $('#mStopT').focus();
+}
+// returns true if this step's answer lets them carry on
+function qzCheck(){
+  const d = new FormData(form);
+  if (step === 1){
+    if (!d.get('service')) return $('#qzErr').textContent = 'Pick the option closest to what you need.', false;
+    if (d.get('service') === 'question'){ qzStop('This form is for hiring me',
+      'I keep it for paid client projects, so I can’t answer questions about how this site was made or general advice here. Thanks for stopping by, and for the interest in the work.', 1); return false; }
+  }
+  if (step === 2){
+    if (!d.get('budget')) return $('#qzErr').textContent = 'Choose a budget range.', false;
+    if (d.get('budget') === 'under'){ qzStop('My projects start at ' + BUDGETS[d.get('currency')][0],
+      'That’s the smallest budget I can do good work for. If your budget changes, I’d be glad to hear from you then.', 2); return false; }
+  }
+  if (step === 3 && !d.get('timeline')) return $('#qzErr').textContent = 'Choose when you’d like to start.', false;
+  if (step === 4 && !d.get('client_type')) return $('#qzErr').textContent = 'Choose who the project is for.', false;
+  if (step === 5){
+    for (const el of qzSteps[4].querySelectorAll('input,textarea')){
+      if (!el.checkValidity()){
+        $('#qzErr').textContent = el.id === 'f-project' ? 'Tell me a little more about the project (at least a sentence or two).'
+          : el.id === 'f-phone' ? 'Add a phone number with its country code.' : el.id === 'f-email' ? 'Check your email address.' : 'Fill in your name.';
+        el.focus(); return false;
+      }
+    }
+  }
+  return true;
+}
+setCur(CUR0); qzGo(1);
+form.querySelectorAll('input[name=currency]').forEach(r => r.addEventListener('change', () => { form.querySelectorAll('input[name=budget]').forEach(x => x.checked = false); setCur(r.value); }));
+// a choice moves straight on to the next question
+form.addEventListener('change', e => {
+  const n = e.target.name;
+  if (!['service', 'budget', 'timeline', 'client_type'].includes(n)) return;
+  if (lastInput !== 'mouse') return;   // arrow keys move between choices; keyboard users go on with Enter
+  const fromStep = step;
+  setTimeout(() => { if (step === fromStep && qzCheck()) qzGo(step + 1, true); }, 180);
+});
+form.addEventListener('input', () => { $('#qzErr').textContent = ''; });
+$('#mBack').addEventListener('click', () => qzGo(Math.max(1, step - 1), true));
+$('#mStopClose').addEventListener('click', closeModal);
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  if (!qzCheck()) return;
+  if (step < STEPS){ qzGo(step + 1, true); return; }
+  const g = k => (new FormData(form).get(k) || '').toString().trim();
+  if (g('company')) { $('#qzErr').textContent = 'Please leave the hidden field empty.'; return; }
+  const cur = g('currency'), tier = +g('budget'), budget = BUDGETS[cur][tier + 1];
+  // a quick read on the lead for my inbox: strong budget, a real business and a near start come first
+  const fit = (tier >= 2 ? 2 : 1) + (g('client_type') === 'Personal project' ? 0 : 1) + (g('timeline') === 'Just exploring' ? 0 : 1);
+  const grade = fit >= 4 ? 'A' : fit === 3 ? 'B' : 'C';
+  $('#f-fit').value = grade; $('#f-budget-label').value = budget;
+  $('#f-subject').value = `[${grade}] ${g('service')} · ${budget} · ${g('name')}`;
+  const d = new FormData(form), name = g('name'), mail = g('email'), phone = g('phone'), proj = g('project');
+  const subject = $('#f-subject').value;
+  const body = `Hi ${window.PORTFOLIO_CONFIG.contactName || "there"},\n\n${proj}\n\nService: ${g('service')}\nBudget: ${budget}\nStart: ${g('timeline')}\nFor: ${g('client_type')}${g('website') ? '\nCompany: ' + g('website') : ''}\n\n— ${name}\n${mail}\n${phone}`;
+  const viaMail = () => {
+    if (!CONTACT_EMAIL) {
+      const blob = new Blob([subject + '\n\n' + body], {type:'text/plain;charset=utf-8'});
+      const u = URL.createObjectURL(blob), a = document.createElement('a');
+      a.href = u; a.download = 'project-enquiry.txt'; document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(u), 1000);
+      $('#mOkT').textContent = 'Enquiry prepared';
+      $('#mOkP').textContent = 'Your project brief has been downloaded. No message has been sent; the portfolio owner must configure their own contact details.';
+      $('.msuccess__alt').hidden = true;
+      $('#mForm').hidden = true; $('#mSuccess').hidden = false; $('#mDone').focus();
+      return;
+    }
+    location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    $('#mOkT').textContent = 'Almost there';
+    $('#mOkP').textContent = "Your email app has opened with your message ready to go. Press send there and I'll get back to you.";
+    $('.msuccess__alt').hidden = false;
+    $('#mForm').hidden = true; $('#mSuccess').hidden = false; $('#mDone').focus();
+  };
+  if (WHATSAPP_NUMBER){
+    // the visitor's own WhatsApp opens with the enquiry filled in; they press send there
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(body)}`;
+    const w = window.open(url, '_blank');
+    if (w) w.opener = null; else location.href = url;   // popup blocked: use this tab instead
+    $('#mOkT').textContent = 'Almost there';
+    $('#mOkP').textContent = "WhatsApp has opened with your message ready to go. Press send there and I'll get back to you.";
+    const alt = $('.msuccess__alt'), link = document.createElement('a');
+    link.href = url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'Open WhatsApp';
+    alt.textContent = "WhatsApp didn't open? "; alt.append(link); alt.hidden = false;
+    $('#mForm').hidden = true; $('#mSuccess').hidden = false; $('#mDone').focus();
+    return;
+  }
+  if (!FORM_LIVE){ viaMail(); return; }
+  // on the real site the message goes straight to my inbox through Netlify Forms; if that fails for any reason, fall back to email
+  const btn = $('#mSend'); btn.disabled = true; $('#mSendLbl').textContent = 'Sending…';
+  fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(d).toString() })
+    .then(r => {
+      if (!r.ok) throw new Error(r.status);
+      $('#mOkT').textContent = 'Message sent';
+      $('#mOkP').textContent = `Thanks, ${name}. I'll get back to you at ${mail}.`;
+      $('.msuccess__alt').hidden = true;
+      $('#mForm').hidden = true; $('#mSuccess').hidden = false; $('#mDone').focus();
+    })
+    .catch(viaMail)
+    .finally(() => { btn.disabled = false; $('#mSendLbl').textContent = SEND_LABEL; });
+});
+
+const routes=['graphic-designer.html','video-editor.html','wordpress-web-designer.html'];
+function route(id){
+ if(id==='top'){window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});return;}
+ const page=typeof id==='number'?routes[id]:id==='about'?'index.html#about':id==='works'?'index.html#works':'index.html';
+ if(!page)return;
+ if(page===location.pathname.split('/').pop()){window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});return;}
+ if(window.top!==window.self && document.documentElement.classList.contains('embed')){
+    parent.postMessage({wall:'go',to:typeof id==='number'?'door:'+id:id},location.origin==='null'?'*':location.origin);return;
+ }
+ location.href=page;
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-contact],[data-door],[data-go]'); if(!b)return;
+ if(b.tagName==='A'&&(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button))return;
+ e.preventDefault();
+ if(b.hasAttribute('data-contact')){openModal();return;}
+ if(b.hasAttribute('data-door')){route(+b.dataset.door);return;}
+ route(b.dataset.go);
+});
+const hdr=$('.hdr');
+function measureHeader(initial=false){
+ const height=hdr.getBoundingClientRect().height;
+ if(height<=0)return;
+ root.style.setProperty('--nav-h',height+'px');root.style.setProperty('--rn-h',height+'px');
+ if(initial||!root.style.getPropertyValue('--header-space'))root.style.setProperty('--header-space',height+'px');
+}
+measureHeader(true);
+if('ResizeObserver' in window)new ResizeObserver(()=>measureHeader()).observe(hdr);
+addEventListener('resize',()=>measureHeader(true));
+document.fonts?.ready.then(()=>measureHeader(true));
+bindHovers();
+
+})();
+</script><script id="homepage-footer-clock">
+(() => {
+  const M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const tick = () => { const d = new Date(), h = d.getHours();
+    document.querySelectorAll('[data-ftime]').forEach(e => e.textContent = `${h % 12 || 12}:${String(d.getMinutes()).padStart(2, '0')}${h < 12 ? 'am' : 'pm'}`);
+    document.querySelectorAll('[data-fyear]').forEach(e => e.textContent = d.getFullYear()); };
+  tick(); setInterval(tick, 20000);
+  // size the footer name so it spans the full width with only a sliver of margin
+  const fit = () => document.querySelectorAll('.sf').forEach(f => {
+    const w = f.querySelector('.sf__word'); if (!w) return;
+    const span = [...w.children].find(s => getComputedStyle(s).display !== 'none'); if (!span) return;
+    w.style.setProperty('--wf', '100px');
+    const k = (f.clientWidth * .955) / span.getBoundingClientRect().width;
+    f.style.setProperty('--wf', (100 * k).toFixed(2) + 'px'); w.style.removeProperty('--wf');
+  });
+  fit(); addEventListener('resize', fit); document.fonts?.ready.then(fit);
+  // the footer's rounded corners show whatever sits directly above it: find that section's colour and paint it behind them
+  const sfw = document.querySelector('.sfw');
+  const above = () => {
+    if (!sfw) return;
+    const solid = e => { const c = getComputedStyle(e).backgroundColor; const m = c.match(/[\d.]+/g); return m && !(m.length > 3 && +m[3] < .05) ? c : ''; };
+    let col = '', e = sfw.previousElementSibling;
+    while (e){ if (e.getBoundingClientRect().width >= innerWidth * .9){ const c = solid(e); if (c) col = c; } e = e.lastElementChild; }
+    const bg = col || solid(document.body) || getComputedStyle(document.documentElement).backgroundColor;
+    sfw.style.setProperty('--above', bg);
+    // a dark section above: a hairline keeps the footer reading as its own section
+    const m = (bg.match(/[\d.]+/g) || [255, 255, 255]).map(Number);
+    sfw.classList.toggle('sfw--dark', (.2126 * m[0] + .7152 * m[1] + .0722 * m[2]) / 255 < .25);
+  };
+  above(); addEventListener('load', above); addEventListener('resize', above);
+  new MutationObserver(above).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode'] });
+  // floating back-to-top: appears after the first screen, shows scroll progress, flips colour over dark backgrounds
+  const tt = document.querySelector('.totop');
+  if (tt) {
+    const c = tt.querySelector('.ring circle'); tt.style.setProperty('--len', (2 * Math.PI * 24).toFixed(2));
+    const lum = el => { for (let e = el; e && e !== document.documentElement; e = e.parentElement) {
+        const m = getComputedStyle(e).backgroundColor.match(/[\d.]+/g); if (!m) continue;
+        if (m.length > 3 && +m[3] < .5) continue; return (.2126 * m[0] + .7152 * m[1] + .0722 * m[2]) / 255; }
+      const m = getComputedStyle(document.body).backgroundColor.match(/[\d.]+/g) || [255,255,255];
+      return (m.length > 3 && +m[3] < .5) ? (document.documentElement.dataset.mode === 'dark' ? 0 : 1) : (.2126 * m[0] + .7152 * m[1] + .0722 * m[2]) / 255; };
+    let raf = 0;
+    const upd = () => { raf = 0;
+      const max = document.documentElement.scrollHeight - innerHeight, y = scrollY;
+      const bot = document.querySelector('.sf__bot');  // the footer has its own 'Back to top', so step aside once it's on screen
+      tt.classList.toggle('show', y > innerHeight * .9 && !(bot && bot.getBoundingClientRect().top < innerHeight - 8));
+      tt.style.setProperty('--p', max > 0 ? Math.min(1, y / max).toFixed(4) : 0);
+      const r = tt.getBoundingClientRect();
+      tt.style.pointerEvents = 'none';
+      const under = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+      tt.style.pointerEvents = '';
+      if (under) tt.dataset.on = lum(under) < .45 ? 'dark' : 'light'; };
+    const q = () => { if (!raf) raf = requestAnimationFrame(upd); };
+    addEventListener('scroll', q, { passive: true }); addEventListener('resize', q);
+    new MutationObserver(q).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode', 'class'] });
+    upd();
+  }
+})();
+</script><script>(()=>{if(document.documentElement.classList.contains('card-embedded'))return;const r=document.documentElement;function fit(){const w=innerWidth;if(w>1920)r.style.fontSize=(16+(w-1920)*16*.6666/1920)+'px';else r.style.removeProperty('font-size')}fit();addEventListener('resize',fit)})();</script></body></html>
